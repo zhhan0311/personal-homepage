@@ -72,9 +72,10 @@ img { max-width: 100%; display: block; }
 }
 .nav-links a:hover { color: var(--text-primary); }
 .nav-cta {
-  font-size: 0.82rem; padding: 8px 20px;
+  font-size: 0.82rem; padding: 10px 24px;
   background: var(--text-primary); color: var(--bg);
   border-radius: 100px; transition: opacity 0.2s;
+  font-weight: 600;
 }
 .nav-cta:hover { opacity: 0.85; }
 
@@ -95,7 +96,7 @@ img { max-width: 100%; display: block; }
    ═══════════════════════════════════════════ */
 .hero {
   min-height: 100vh; display: flex; align-items: center;
-  padding: 100px 40px 80px;
+  padding: 120px 40px 80px;
   background: var(--bg-hero);
   position: relative; overflow: hidden;
 }
@@ -160,7 +161,7 @@ img { max-width: 100%; display: block; }
   display: flex; justify-content: center; align-items: center;
 }
 .hero-card {
-  width: 320px; padding: 40px;
+  width: 380px; padding: 48px 40px;
   background: var(--bg-card); border-radius: 20px;
   box-shadow: var(--shadow-lg);
   border: 1px solid var(--border-light);
@@ -185,7 +186,7 @@ img { max-width: 100%; display: block; }
   padding: 12px; background: var(--bg); border-radius: var(--radius-sm);
 }
 .hero-stat-value {
-  font-size: 1.3rem; font-weight: 700; color: var(--accent);
+  font-size: 1.5rem; font-weight: 700; color: var(--accent);
   font-family: var(--font-mono);
 }
 .hero-stat-label {
@@ -567,7 +568,7 @@ img { max-width: 100%; display: block; }
       </h1>
       <p class="hero-subtitle" data-editable data-edit-id="hero-subtitle">
         华东理工大学硕士在读，河南大学本科毕业。<br>
-        对技术有好奇心，对产品有执念，对世界有问不完的问题。
+        对技术有好奇心，对产品有执念。
       </p>
       <div class="hero-actions">
         <a href="#projects" class="btn-primary">查看项目</a>
@@ -576,9 +577,9 @@ img { max-width: 100%; display: block; }
     </div>
     <div class="hero-visual">
       <div class="hero-card">
-        <div class="hero-card-avatar" style="background:none;padding:0;overflow:hidden;"><img src="photo.jpg" alt="个人照片" style="width:80px;height:80px;object-fit:cover;border-radius:50%;"></div>
+        <div class="hero-card-avatar" style="background:none;padding:0;overflow:hidden;"><img src="photo.jpg" alt="个人照片" style="width:100px;height:100px;object-fit:cover;border-radius:50%;"></div>
         <div class="hero-card-name" data-editable data-edit-id="card-name">张涵</div>
-        <div class="hero-card-role" data-editable data-edit-id="card-role">电子信息技术 · 在读</div>
+        <div class="hero-card-role" data-editable data-edit-id="card-role" style="line-height:1.7;">仪器类-测控技术与仪器<br>电子信息-新一代电子信息技术</div>
         <div class="hero-card-stats">
           <div class="hero-stat">
             <div class="hero-stat-value">26</div>
