@@ -1,1537 +1,1670 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="zh-CN" data-theme="light">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>张涵 | 个人主页与简历 · 硬件产品 / 系统工程 / 解决方案</title>
-<meta name="description" content="张涵，华东理工大学新一代电子信息技术硕士在读，河南大学测控技术与仪器本科。求职意向：硬件产品、技术支持、解决方案、售前工程师。">
+<title>张涵 · 个人简历网站 | 硬件产品 · 系统工程 · 解决方案</title>
+<meta name="description" content="张涵，华东理工大学（211/双一流）新一代电子信息技术硕士在读。福瑞泰克智能驾驶、海康威视萤石网络、聚光科技实习经历，专注硬件产品、技术支持、解决方案与售前工程师方向。">
 <style>
-/* ═══════════════════════════════════════════
-   CSS Variables & Reset
-   ═══════════════════════════════════════════ */
+/* ═══════════════════════════════════════════════════
+   Theme Tokens — Apple Bento × Linear Craftsmanship
+   ═══════════════════════════════════════════════════ */
 :root {
-  --bg: #FAFAF8;
-  --bg-card: #FFFFFF;
-  --bg-hero: #F5F3EF;
-  --text-primary: #1A1A1A;
-  --text-secondary: #5C5C5C;
-  --text-muted: #8C8C8C;
-  --accent: #2D5AE0;
-  --accent-dark: #1E44B8;
-  --accent-light: #E8EEFB;
-  --success: #0F766E;
-  --success-light: #E6F4F1;
-  --border: #E8E6E1;
-  --border-light: #F0EDE8;
-  --tag-bg: #F2F0EC;
-  --shadow-sm: 0 1px 3px rgba(0,0,0,0.04);
-  --shadow-md: 0 4px 16px rgba(0,0,0,0.06);
-  --shadow-lg: 0 8px 32px rgba(0,0,0,0.08);
-  --radius: 14px;
-  --radius-sm: 8px;
-  --max-w: 1120px;
-  --font-display: 'Georgia', 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', serif;
-  --font-body: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
-  --font-mono: 'SF Mono', 'Fira Code', 'Consolas', monospace;
+  --bg: #F5F5F7;
+  --bg-mesh-1: rgba(37, 99, 235, 0.08);
+  --bg-mesh-2: rgba(16, 185, 129, 0.06);
+  --surface: rgba(255, 255, 255, 0.88);
+  --surface-solid: #FFFFFF;
+  --surface-subtle: #F1F2F6;
+  --surface-hover: #FFFFFF;
+  --text: #111827;
+  --text-secondary: #4B5563;
+  --text-muted: #6B7280;
+  --border: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.14);
+  --accent: #2563EB;
+  --accent-2: #0EA5E9;
+  --accent-soft: rgba(37, 99, 235, 0.10);
+  --emerald: #059669;
+  --emerald-soft: rgba(5, 150, 105, 0.10);
+  --amber: #D97706;
+  --amber-soft: rgba(217, 119, 6, 0.10);
+  --violet: #7C3AED;
+  --violet-soft: rgba(124, 58, 237, 0.10);
+  --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-hover: 0 16px 36px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --nav-bg: rgba(255, 255, 255, 0.78);
+  --radius-xl: 24px;
+  --radius-lg: 18px;
+  --radius-md: 12px;
+  --max-w: 1180px;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  --font-mono: 'SF Mono', 'JetBrains Mono', 'Fira Code', 'Consolas', monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #090A0F;
+  --bg-mesh-1: rgba(59, 130, 246, 0.14);
+  --bg-mesh-2: rgba(16, 185, 129, 0.10);
+  --surface: rgba(20, 22, 30, 0.86);
+  --surface-solid: #14161E;
+  --surface-subtle: #1C1F2B;
+  --surface-hover: #1A1D28;
+  --text: #F3F4F6;
+  --text-secondary: #B4BCC8;
+  --text-muted: #8B93A3;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --accent: #60A5FA;
+  --accent-2: #38BDF8;
+  --accent-soft: rgba(96, 165, 250, 0.14);
+  --emerald: #34D399;
+  --emerald-soft: rgba(52, 211, 153, 0.14);
+  --amber: #FBBF24;
+  --amber-soft: rgba(251, 191, 36, 0.14);
+  --violet: #A78BFA;
+  --violet-soft: rgba(167, 139, 250, 0.14);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-hover: 0 20px 44px rgba(0, 0, 0, 0.50);
+  --nav-bg: rgba(17, 19, 26, 0.78);
 }
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
 html { scroll-behavior: smooth; font-size: 16px; }
-
 body {
-  font-family: var(--font-body);
+  font-family: var(--font-sans);
   background: var(--bg);
-  color: var(--text-primary);
-  line-height: 1.7;
+  color: var(--text);
+  line-height: 1.68;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Ambient Subtle Mesh Background */
+.ambient-bg {
+  position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(800px circle at 12% 8%, var(--bg-mesh-1), transparent 60%),
+    radial-gradient(700px circle at 88% 18%, var(--bg-mesh-2), transparent 55%),
+    radial-gradient(600px circle at 50% 85%, var(--bg-mesh-1), transparent 60%);
 }
 
 a { color: inherit; text-decoration: none; }
-img { max-width: 100%; display: block; }
+img { display: block; max-width: 100%; }
+button { font-family: inherit; }
 
-/* ═══════════════════════════════════════════
-   Navigation
-   ═══════════════════════════════════════════ */
-.nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-  padding: 0 40px; height: 64px;
-  display: flex; align-items: center; justify-content: space-between;
-  background: rgba(250,250,248,0.88);
-  backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border-light);
-  transition: box-shadow 0.3s;
+/* ═══════════════════════════════════════════════════
+   Floating Pill Navigation
+   ═══════════════════════════════════════════════════ */
+.nav-wrap {
+  position: fixed; top: 14px; left: 0; right: 0; z-index: 100;
+  display: flex; justify-content: center; padding: 0 16px;
+  pointer-events: none;
 }
-.nav.scrolled { box-shadow: var(--shadow-sm); }
-.nav-logo {
-  font-family: var(--font-display);
-  font-size: 1.15rem; font-weight: 700; letter-spacing: -0.02em;
+.nav {
+  pointer-events: auto;
+  width: 100%; max-width: var(--max-w);
+  height: 58px; padding: 0 14px 0 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  background: var(--nav-bg);
+  backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  box-shadow: var(--shadow-card);
+  transition: all 0.25s ease;
+}
+.nav-brand {
+  display: flex; align-items: center; gap: 10px;
+  font-weight: 800; font-size: 0.96rem; letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+.brand-dot {
+  width: 9px; height: 9px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--emerald));
+  box-shadow: 0 0 12px var(--accent);
+}
+.nav-links {
+  display: flex; align-items: center; gap: 4px;
+}
+.nav-links a {
+  font-size: 0.83rem; font-weight: 500; color: var(--text-secondary);
+  padding: 6px 13px; border-radius: 999px; transition: all 0.2s;
+  white-space: nowrap;
+}
+.nav-links a:hover, .nav-links a.active {
+  color: var(--text); background: var(--surface-subtle);
+}
+.nav-right {
   display: flex; align-items: center; gap: 8px;
 }
-.nav-logo-dot {
-  width: 7px; height: 7px; border-radius: 50%; background: var(--accent);
+.icon-btn {
+  width: 36px; height: 36px; border-radius: 50%;
+  border: 1px solid var(--border); background: var(--surface-solid);
+  color: var(--text); cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+  font-size: 0.95rem; transition: all 0.2s;
 }
-.nav-links { display: flex; gap: 28px; align-items: center; }
-.nav-links a {
-  font-size: 0.85rem; color: var(--text-secondary);
-  transition: color 0.2s; letter-spacing: 0.02em; font-weight: 500;
+.icon-btn:hover { border-color: var(--accent); transform: scale(1.04); }
+.nav-pill-btn {
+  padding: 8px 16px; border-radius: 999px; font-size: 0.8rem; font-weight: 600;
+  background: var(--text); color: var(--bg); transition: all 0.2s;
+  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
 }
-.nav-links a:hover, .nav-links a.active { color: var(--accent); }
-.nav-actions { display: flex; align-items: center; gap: 10px; }
-.nav-resume-btn {
-  font-size: 0.8rem; padding: 8px 18px;
-  border: 1px solid var(--border); color: var(--text-primary);
-  border-radius: 100px; transition: all 0.2s; font-weight: 600;
-  background: var(--bg-card);
-}
-.nav-resume-btn:hover { border-color: var(--accent); color: var(--accent); }
-.nav-cta {
-  font-size: 0.8rem; padding: 8px 20px;
-  background: var(--text-primary); color: var(--bg);
-  border-radius: 100px; transition: opacity 0.2s;
-  font-weight: 600;
-}
-.nav-cta:hover { opacity: 0.85; }
+.nav-pill-btn:hover { background: var(--accent); color: #fff; transform: translateY(-1px); }
 
 .mobile-menu-btn {
-  display: none; background: none; border: none; cursor: pointer;
-  width: 36px; height: 36px; position: relative; border-radius: 8px;
+  display: none; width: 36px; height: 36px; border-radius: 50%;
+  border: 1px solid var(--border); background: var(--surface-solid);
+  cursor: pointer; position: relative;
 }
 .mobile-menu-btn span {
-  display: block; width: 20px; height: 2px; background: var(--text-primary);
-  position: absolute; left: 8px; transition: all 0.25s;
+  display: block; width: 16px; height: 1.8px; background: var(--text);
+  position: absolute; left: 9px; transition: all 0.25s;
 }
-.mobile-menu-btn span:nth-child(1) { top: 11px; }
+.mobile-menu-btn span:nth-child(1) { top: 12px; }
 .mobile-menu-btn span:nth-child(2) { top: 17px; }
-.mobile-menu-btn span:nth-child(3) { top: 23px; }
+.mobile-menu-btn span:nth-child(3) { top: 22px; }
 .mobile-menu-btn.open span:nth-child(1) { top: 17px; transform: rotate(45deg); }
 .mobile-menu-btn.open span:nth-child(2) { opacity: 0; }
 .mobile-menu-btn.open span:nth-child(3) { top: 17px; transform: rotate(-45deg); }
 
-/* ═══════════════════════════════════════════
-   Hero
-   ═══════════════════════════════════════════ */
-.hero {
-  min-height: 92vh; display: flex; align-items: center;
-  padding: 112px 40px 76px;
-  background: var(--bg-hero);
-  position: relative; overflow: hidden;
-  border-bottom: 1px solid var(--border-light);
+/* ═══════════════════════════════════════════════════
+   Container & Bento Card Base
+   ═══════════════════════════════════════════════════ */
+.container {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 20px;
 }
-.hero::before {
-  content: ''; position: absolute; top: -180px; right: -160px;
-  width: 620px; height: 620px; border-radius: 50%;
-  background: radial-gradient(circle, rgba(45,90,224,0.06) 0%, transparent 70%);
+.bento-card {
+  background: var(--surface);
+  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+}
+.bento-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-hover);
+}
+
+/* ═══════════════════════════════════════════════════
+   Hero Bento Grid (Above the fold)
+   ═══════════════════════════════════════════════════ */
+.hero-section {
+  padding: 96px 0 36px;
+}
+.hero-bento {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 16px;
+}
+.tile-intro {
+  grid-column: span 8;
+  padding: 36px 38px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  position: relative; overflow: hidden;
+}
+.tile-intro::after {
+  content: ''; position: absolute; right: -80px; top: -80px;
+  width: 280px; height: 280px; border-radius: 50%;
+  background: radial-gradient(circle, var(--accent-soft), transparent 70%);
   pointer-events: none;
 }
-.hero-inner {
-  max-width: var(--max-w); margin: 0 auto; width: 100%;
-  display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 64px;
-  align-items: center; position: relative; z-index: 1;
+.status-pill {
+  display: inline-flex; align-items: center; gap: 8px; align-self: flex-start;
+  padding: 6px 14px; border-radius: 999px;
+  background: var(--emerald-soft); color: var(--emerald);
+  font-size: 0.78rem; font-weight: 600; margin-bottom: 18px;
 }
-.hero-tag {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 6px 16px; background: var(--accent-light);
-  color: var(--accent); border-radius: 100px;
-  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.03em;
-  margin-bottom: 22px;
-}
-.hero-tag::before {
-  content: ''; width: 6px; height: 6px; border-radius: 50%;
-  background: var(--accent); animation: pulse 2s infinite;
+.status-dot {
+  width: 7px; height: 7px; border-radius: 50%; background: var(--emerald);
+  box-shadow: 0 0 0 4px var(--emerald-soft);
+  animation: pulse 2s infinite;
 }
 @keyframes pulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.35; }
-}
-.hero h1 {
-  font-family: var(--font-display);
-  font-size: clamp(2.4rem, 4.8vw, 3.5rem);
-  font-weight: 700; line-height: 1.16;
-  letter-spacing: -0.03em;
-  margin-bottom: 18px;
-}
-.hero h1 em { font-style: normal; color: var(--accent); }
-.hero-subtitle {
-  font-size: 1.04rem; color: var(--text-secondary);
-  line-height: 1.85; max-width: 540px; margin-bottom: 24px;
-}
-.hero-roles {
-  display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px;
-}
-.hero-role-pill {
-  padding: 5px 14px; border-radius: 100px;
-  background: var(--bg-card); border: 1px solid var(--border);
-  font-size: 0.8rem; font-weight: 500; color: var(--text-primary);
-}
-.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
-.btn-primary {
-  padding: 12px 26px; background: var(--text-primary);
-  color: var(--bg); border-radius: 100px; font-size: 0.88rem;
-  font-weight: 600; transition: all 0.25s; border: none; cursor: pointer;
-  display: inline-flex; align-items: center; gap: 8px;
-}
-.btn-primary:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); background: var(--accent); }
-.btn-secondary {
-  padding: 12px 24px; background: var(--bg-card);
-  color: var(--text-primary); border-radius: 100px; font-size: 0.88rem;
-  font-weight: 600; border: 1.5px solid var(--border);
-  transition: all 0.25s; cursor: pointer;
-  display: inline-flex; align-items: center; gap: 8px;
-}
-.btn-secondary:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
-
-.hero-visual { display: flex; justify-content: center; align-items: center; }
-.hero-card {
-  width: 100%; max-width: 390px; padding: 36px 32px;
-  background: var(--bg-card); border-radius: 20px;
-  box-shadow: var(--shadow-lg);
-  border: 1px solid var(--border-light);
-  position: relative;
-}
-.hero-card-header {
-  display: flex; align-items: center; gap: 18px; margin-bottom: 22px;
-}
-.hero-card-avatar {
-  width: 82px; height: 82px; border-radius: 50%; flex-shrink: 0;
-  overflow: hidden; border: 3px solid var(--accent-light);
-  background: var(--bg-hero);
-}
-.hero-card-avatar img {
-  width: 100%; height: 100%; object-fit: cover; object-position: top center;
-}
-.hero-card-name {
-  font-family: var(--font-display);
-  font-size: 1.45rem; font-weight: 700; margin-bottom: 4px;
-}
-.hero-card-role {
-  font-size: 0.83rem; color: var(--text-secondary); line-height: 1.55;
-}
-.hero-card-location {
-  display: inline-flex; align-items: center; gap: 6px;
-  margin-top: 6px; font-size: 0.76rem; color: var(--text-muted);
-}
-.hero-card-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-.hero-stat {
-  padding: 13px 14px; background: var(--bg); border-radius: var(--radius-sm);
-  border: 1px solid var(--border-light);
-}
-.hero-stat-value {
-  font-size: 1.18rem; font-weight: 700; color: var(--accent);
-  font-family: var(--font-mono); line-height: 1.3;
-}
-.hero-stat-label {
-  font-size: 0.73rem; color: var(--text-muted); margin-top: 3px;
-}
-
-/* ═══════════════════════════════════════════
-   Sections (shared)
-   ═══════════════════════════════════════════ */
-.section {
-  padding: 88px 40px;
-  max-width: var(--max-w); margin: 0 auto;
-}
-.section + .section {
-  border-top: 1px solid var(--border-light);
-}
-.section-label {
-  font-size: 0.72rem; font-weight: 700;
-  letter-spacing: 0.14em; text-transform: uppercase;
-  color: var(--accent); margin-bottom: 10px;
-}
-.section-title {
-  font-family: var(--font-display);
-  font-size: clamp(1.75rem, 3.2vw, 2.3rem);
-  font-weight: 700; letter-spacing: -0.02em;
-  margin-bottom: 14px; line-height: 1.2;
-}
-.section-desc {
-  font-size: 0.98rem; color: var(--text-secondary);
-  max-width: 620px; line-height: 1.8; margin-bottom: 42px;
-}
-
-/* ═══════════════════════════════════════════
-   About & Education
-   ═══════════════════════════════════════════ */
-.about-grid {
-  display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 48px;
-  align-items: start;
-}
-.about-text p {
-  font-size: 0.98rem; color: var(--text-secondary);
-  line-height: 1.9; margin-bottom: 18px;
-}
-.about-text p strong { color: var(--text-primary); font-weight: 600; }
-
-.edu-stack { display: flex; flex-direction: column; gap: 16px; }
-.edu-card {
-  padding: 24px 26px; background: var(--bg-card);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius); transition: all 0.25s;
-}
-.edu-card:hover {
-  border-color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-light);
-}
-.edu-top {
-  display: flex; justify-content: space-between; align-items: flex-start;
-  gap: 12px; margin-bottom: 8px; flex-wrap: wrap;
-}
-.edu-school {
-  font-size: 1.06rem; font-weight: 700; color: var(--text-primary);
-}
-.edu-badges { display: inline-flex; gap: 6px; flex-wrap: wrap; margin-left: 6px; vertical-align: middle; }
-.edu-badge {
-  font-size: 0.68rem; padding: 2px 8px; border-radius: 100px;
-  background: var(--accent-light); color: var(--accent); font-weight: 600;
-}
-.edu-period {
-  font-family: var(--font-mono); font-size: 0.78rem; color: var(--text-muted);
-  white-space: nowrap;
-}
-.edu-major {
-  font-size: 0.9rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 8px;
-}
-.edu-detail {
-  font-size: 0.84rem; color: var(--text-secondary); line-height: 1.7;
-}
-.course-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
-.course-tag {
-  padding: 3px 10px; background: var(--tag-bg); border-radius: 100px;
-  font-size: 0.73rem; color: var(--text-secondary); font-weight: 500;
-}
-
-/* ═══════════════════════════════════════════
-   Internships (Featured Cards)
-   ═══════════════════════════════════════════ */
-.internship-list { display: flex; flex-direction: column; gap: 24px; }
-.internship-card {
-  background: var(--bg-card);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius);
-  padding: 34px 36px;
-  transition: all 0.3s;
-  position: relative;
-}
-.internship-card:hover {
-  border-color: var(--border);
-  box-shadow: var(--shadow-lg);
-  transform: translateY(-2px);
-}
-.internship-card::before {
-  content: ''; position: absolute; left: 0; top: 24px; bottom: 24px;
-  width: 4px; border-radius: 0 4px 4px 0; background: var(--accent);
-}
-.internship-header {
-  display: flex; justify-content: space-between; align-items: flex-start;
-  gap: 16px; margin-bottom: 14px; flex-wrap: wrap;
-}
-.internship-company {
-  font-family: var(--font-display);
-  font-size: 1.32rem; font-weight: 700; color: var(--text-primary);
-  margin-bottom: 4px;
-}
-.internship-role {
-  font-size: 0.94rem; font-weight: 600; color: var(--accent);
-}
-.internship-period {
-  font-family: var(--font-mono); font-size: 0.82rem;
-  padding: 5px 14px; border-radius: 100px;
-  background: var(--bg-hero); color: var(--text-secondary);
-  border: 1px solid var(--border-light); white-space: nowrap;
-}
-.internship-highlight-strip {
-  display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px;
-}
-.highlight-pill {
-  padding: 4px 12px; border-radius: 100px; font-size: 0.75rem; font-weight: 600;
-  background: var(--accent-light); color: var(--accent);
-}
-.highlight-pill.metric {
-  background: var(--success-light); color: var(--success);
-}
-.internship-body-grid {
-  display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start;
-}
-.internship-body-grid.has-media {
-  grid-template-columns: 1.4fr 0.8fr;
-}
-.internship-bullets {
-  list-style: none; display: flex; flex-direction: column; gap: 11px;
-}
-.internship-bullets li {
-  position: relative; padding-left: 18px;
-  font-size: 0.92rem; color: var(--text-secondary); line-height: 1.75;
-}
-.internship-bullets li::before {
-  content: ''; position: absolute; left: 0; top: 11px;
-  width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
-}
-.internship-bullets li strong { color: var(--text-primary); }
-.internship-media {
-  background: var(--bg-hero); border-radius: var(--radius-sm);
-  padding: 14px; border: 1px solid var(--border-light);
-  text-align: center;
-}
-.internship-media img {
-  width: 100%; max-height: 280px; object-fit: contain;
-  border-radius: 6px; background: #fff; cursor: zoom-in;
-  transition: transform 0.25s;
-}
-.internship-media img:hover { transform: scale(1.02); }
-.media-caption {
-  font-size: 0.74rem; color: var(--text-muted); margin-top: 8px;
-}
-
-/* ═══════════════════════════════════════════
-   Projects (Case Study Cards)
-   ═══════════════════════════════════════════ */
-.projects-list { display: flex; flex-direction: column; gap: 24px; }
-.project-card {
-  display: grid; grid-template-columns: 0.95fr 1.25fr;
-  background: var(--bg-card);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius); overflow: hidden;
-  transition: all 0.3s;
-}
-.project-card:hover {
-  box-shadow: var(--shadow-lg);
-  transform: translateY(-2px);
-}
-.project-card:nth-child(even) { direction: rtl; }
-.project-card:nth-child(even) > * { direction: ltr; }
-.project-visual {
-  background: var(--bg-hero); padding: 28px;
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  min-height: 290px; gap: 12px; position: relative;
-}
-.project-visual img {
-  border-radius: 8px; box-shadow: 0 2px 14px rgba(0,0,0,0.09);
-  cursor: zoom-in; transition: transform 0.25s;
-}
-.project-visual img:hover { transform: scale(1.02); }
-.project-content {
-  padding: 34px 36px; display: flex; flex-direction: column; justify-content: center;
-}
-.project-top-row {
-  display: flex; justify-content: space-between; align-items: center;
-  gap: 10px; margin-bottom: 10px; flex-wrap: wrap;
-}
-.project-label {
-  font-size: 0.72rem; font-weight: 700;
-  letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--accent);
-}
-.project-period {
-  font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);
-}
-.project-name {
-  font-family: var(--font-display);
-  font-size: 1.35rem; font-weight: 700; margin-bottom: 10px;
-  letter-spacing: -0.01em;
-}
-.project-summary {
-  font-size: 0.91rem; color: var(--text-secondary);
-  line-height: 1.75; margin-bottom: 18px;
-}
-.project-meta { margin-bottom: 18px; }
-.project-meta-row {
-  display: flex; gap: 10px; margin-bottom: 8px;
-  font-size: 0.84rem; line-height: 1.65;
-}
-.project-meta-label {
-  color: var(--text-primary); font-weight: 600; min-width: 64px; flex-shrink: 0;
-}
-.project-meta-value { color: var(--text-secondary); }
-.project-stack { display: flex; flex-wrap: wrap; gap: 6px; }
-.project-stack span {
-  padding: 4px 12px; background: var(--tag-bg);
-  border-radius: 100px; font-size: 0.73rem;
-  color: var(--text-secondary); font-weight: 500;
-}
-.project-link {
-  display: inline-flex; align-items: center; gap: 6px;
-  margin-top: 14px; font-size: 0.84rem; font-weight: 600; color: var(--accent);
-  transition: gap 0.2s;
-}
-.project-link:hover { gap: 10px; }
-
-/* Architecture SVG card inside project 1 */
-.arch-diagram {
-  width: 100%; max-width: 400px;
-  background: #FFFFFF; border-radius: 10px;
-  padding: 16px; border: 1px solid var(--border);
-  box-shadow: var(--shadow-sm);
-}
-
-/* ═══════════════════════════════════════════
-   Skills & Awards Grid
-   ═══════════════════════════════════════════ */
-.skills-grid {
-  display: grid; grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
-.awards-grid {
-  display: grid; grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
-.skill-card {
-  padding: 28px 30px; background: var(--bg-card);
-  border: 1px solid var(--border-light);
-  border-radius: var(--radius); transition: all 0.3s;
-  position: relative; overflow: hidden;
-}
-.skill-card::before {
-  content: ''; position: absolute; top: 0; left: 0;
-  width: 3px; height: 0; background: var(--accent);
-  transition: height 0.35s;
-}
-.skill-card:hover::before { height: 100%; }
-.skill-card:hover {
-  border-color: var(--accent);
-  box-shadow: var(--shadow-md);
-  transform: translateY(-2px);
-}
-.skill-category {
-  font-size: 0.71rem; font-weight: 700;
-  letter-spacing: 0.1em; text-transform: uppercase;
-  color: var(--accent); margin-bottom: 10px;
-}
-.skill-name {
-  font-size: 1.08rem; font-weight: 700; margin-bottom: 8px;
-}
-.skill-desc {
-  font-size: 0.87rem; color: var(--text-secondary);
-  line-height: 1.72; margin-bottom: 16px;
-}
-.skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-.skill-tag {
-  padding: 4px 11px; background: var(--tag-bg);
-  border-radius: 100px; font-size: 0.72rem;
-  color: var(--text-secondary); font-weight: 500;
-}
-.skill-tag.accent {
-  background: var(--accent-light); color: var(--accent); font-weight: 600;
-}
-
-/* ═══════════════════════════════════════════
-   Experience Timeline
-   ═══════════════════════════════════════════ */
-.timeline { position: relative; padding-left: 32px; max-width: 820px; }
-.timeline::before {
-  content: ''; position: absolute; left: 7px; top: 8px;
-  width: 2px; height: calc(100% - 16px);
-  background: var(--border);
-}
-.timeline-item { position: relative; padding-bottom: 34px; }
-.timeline-item:last-child { padding-bottom: 0; }
-.timeline-dot {
-  position: absolute; left: -32px; top: 6px;
-  width: 16px; height: 16px; border-radius: 50%;
-  background: var(--bg); border: 3px solid var(--accent);
-}
-.timeline-item:first-child .timeline-dot { background: var(--accent); }
-.timeline-period {
-  font-size: 0.76rem; color: var(--text-muted);
-  font-family: var(--font-mono); margin-bottom: 5px;
-}
-.timeline-title { font-size: 1.08rem; font-weight: 700; margin-bottom: 3px; }
-.timeline-org { font-size: 0.86rem; color: var(--text-secondary); margin-bottom: 8px; }
-.timeline-desc { font-size: 0.9rem; color: var(--text-secondary); line-height: 1.75; }
-.timeline-desc strong { color: var(--text-primary); }
-
-/* ═══════════════════════════════════════════
-   Contact
-   ═══════════════════════════════════════════ */
-.contact-section {
-  background: var(--bg-hero); border-radius: 24px;
-  padding: 56px 40px; text-align: center;
-  max-width: var(--max-w); margin: 20px auto 84px;
-  border: 1px solid var(--border-light);
-}
-.contact-section .section-title { margin-bottom: 10px; }
-.contact-section .section-desc { margin: 0 auto 32px; text-align: center; }
-.contact-links {
-  display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;
-}
-.contact-link {
-  display: inline-flex; align-items: center; gap: 8px;
-  padding: 12px 22px; background: var(--bg-card);
-  border: 1px solid var(--border); border-radius: 100px;
-  font-size: 0.88rem; font-weight: 500;
-  transition: all 0.25s; cursor: pointer;
-}
-.contact-link:hover {
-  border-color: var(--accent); color: var(--accent);
-  box-shadow: 0 0 0 3px var(--accent-light);
-}
-.contact-link.primary {
-  background: var(--text-primary); color: var(--bg); border-color: var(--text-primary);
-}
-.contact-link.primary:hover {
-  background: var(--accent); border-color: var(--accent); color: #fff;
-}
-
-/* ═══════════════════════════════════════════
-   Footer
-   ═══════════════════════════════════════════ */
-.footer {
-  text-align: center; padding: 34px 20px;
-  font-size: 0.8rem; color: var(--text-muted);
-  border-top: 1px solid var(--border-light);
-}
-
-/* ═══════════════════════════════════════════
-   Image Lightbox
-   ═══════════════════════════════════════════ */
-.lightbox {
-  position: fixed; inset: 0; z-index: 2000;
-  background: rgba(15, 23, 42, 0.82);
-  backdrop-filter: blur(6px);
-  display: none; align-items: center; justify-content: center;
-  padding: 24px; cursor: zoom-out;
-}
-.lightbox.open { display: flex; }
-.lightbox img {
-  max-width: 92vw; max-height: 88vh;
-  border-radius: 10px; background: #fff;
-  box-shadow: 0 20px 60px rgba(0,0,0,0.35);
-}
-.lightbox-close {
-  position: fixed; top: 20px; right: 24px;
-  width: 40px; height: 40px; border-radius: 50%;
-  border: none; background: rgba(255,255,255,0.16); color: #fff;
-  font-size: 1.3rem; cursor: pointer;
-}
-.lightbox-close:hover { background: rgba(255,255,255,0.28); }
-
-/* ═══════════════════════════════════════════
-   Scroll Reveal
-   ═══════════════════════════════════════════ */
-.reveal {
-  opacity: 0; transform: translateY(20px);
-  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1),
-              transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
-}
-.reveal.visible { opacity: 1; transform: translateY(0); }
-.reveal-delay-1 { transition-delay: 0.08s; }
-.reveal-delay-2 { transition-delay: 0.16s; }
-.reveal-delay-3 { transition-delay: 0.24s; }
-
-/* ═══════════════════════════════════════════
-   Inline Editor (Preserved)
-   ═══════════════════════════════════════════ */
-.edit-hotzone {
-  position: fixed; top: 0; left: 0; right: 0; height: 4px;
-  z-index: 999; cursor: pointer;
-}
-.edit-toolbar {
-  position: fixed; top: 12px; right: 16px; z-index: 1000;
-  display: none; gap: 8px; align-items: center;
-  background: var(--bg-card); border: 1px solid var(--border);
-  border-radius: 100px; padding: 6px 12px;
-  box-shadow: var(--shadow-md); font-size: 0.78rem;
-}
-.edit-toolbar.show { display: flex; }
-.edit-toolbar .edit-status {
-  color: var(--accent); font-weight: 600; padding: 0 8px; white-space: nowrap;
-}
-.edit-btn {
-  padding: 5px 14px; border-radius: 100px; border: none;
-  font-size: 0.75rem; font-weight: 600; cursor: pointer;
-  transition: all 0.2s; white-space: nowrap;
-}
-.edit-btn-save { background: var(--accent); color: white; }
-.edit-btn-save:hover { opacity: 0.85; }
-.edit-btn-export { background: var(--text-primary); color: var(--bg); }
-.edit-btn-export:hover { opacity: 0.85; }
-.edit-btn-reset {
-  background: transparent; color: var(--text-muted);
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.25); opacity: 0.65; }
+}
+.hero-title {
+  font-size: clamp(2.1rem, 4.2vw, 3.15rem);
+  font-weight: 800; line-height: 1.15; letter-spacing: -0.03em;
+  margin-bottom: 14px;
+}
+.gradient-text {
+  background: linear-gradient(120deg, var(--accent) 0%, var(--accent-2) 55%, var(--emerald) 100%);
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-sub {
+  font-size: 1rem; color: var(--text-secondary);
+  max-width: 620px; line-height: 1.78; margin-bottom: 20px;
+}
+.hero-sub strong { color: var(--text); font-weight: 600; }
+.role-tags {
+  display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px;
+}
+.role-tag {
+  padding: 5px 13px; border-radius: 999px; font-size: 0.79rem; font-weight: 600;
+  background: var(--surface-subtle); color: var(--text);
   border: 1px solid var(--border);
 }
-.edit-btn-reset:hover { color: #E53E3E; border-color: #E53E3E; }
-[data-editable] {
-  outline: none; border-radius: 4px;
-  transition: box-shadow 0.2s, background 0.2s;
+.hero-cta-row {
+  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
 }
-[data-editable].editing {
-  box-shadow: 0 0 0 2px var(--accent-light);
-  background: rgba(45,90,224,0.03);
-  cursor: text;
+.btn-primary {
+  padding: 11px 22px; border-radius: 999px; border: none; cursor: pointer;
+  background: var(--text); color: var(--bg);
+  font-size: 0.86rem; font-weight: 600;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: all 0.22s;
 }
-[data-editable].editing:hover { box-shadow: 0 0 0 2px var(--accent); }
+.btn-primary:hover { background: var(--accent); color: #fff; transform: translateY(-1px); }
+.btn-ghost {
+  padding: 10px 20px; border-radius: 999px; cursor: pointer;
+  background: var(--surface-solid); color: var(--text);
+  border: 1px solid var(--border-strong);
+  font-size: 0.86rem; font-weight: 600;
+  display: inline-flex; align-items: center; gap: 8px;
+  transition: all 0.22s;
+}
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
 
-/* ═══════════════════════════════════════════
+/* Right Profile Card */
+.tile-profile {
+  grid-column: span 4;
+  padding: 28px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+}
+.profile-top {
+  display: flex; align-items: center; gap: 16px;
+}
+.avatar-ring {
+  width: 82px; height: 82px; border-radius: 22px; padding: 3px; flex-shrink: 0;
+  background: linear-gradient(135deg, var(--accent), var(--emerald));
+}
+.avatar-ring img {
+  width: 100%; height: 100%; border-radius: 19px;
+  object-fit: cover; object-position: top center; background: var(--surface-subtle);
+}
+.profile-name { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
+.profile-meta { font-size: 0.81rem; color: var(--text-secondary); margin-top: 2px; line-height: 1.5; }
+.profile-info-list {
+  display: flex; flex-direction: column; gap: 9px;
+  padding: 14px; border-radius: var(--radius-md);
+  background: var(--surface-subtle); border: 1px solid var(--border);
+}
+.info-item {
+  display: flex; justify-content: space-between; align-items: center; gap: 8px;
+  font-size: 0.8rem;
+}
+.info-k { color: var(--text-muted); }
+.info-v { font-weight: 600; color: var(--text); text-align: right; }
+.profile-quick-links {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
+}
+.quick-chip {
+  padding: 8px 10px; border-radius: var(--radius-md);
+  background: var(--surface-subtle); border: 1px solid var(--border);
+  font-size: 0.78rem; font-weight: 600; color: var(--text);
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  cursor: pointer; transition: all 0.2s;
+}
+.quick-chip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+
+/* 4 Metric Bento Tiles */
+.tile-metric {
+  grid-column: span 3;
+  padding: 22px 24px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+}
+.metric-tag {
+  font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+.metric-val {
+  font-family: var(--font-mono);
+  font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.2;
+}
+.metric-val.blue { color: var(--accent); }
+.metric-val.green { color: var(--emerald); }
+.metric-val.amber { color: var(--amber); }
+.metric-val.violet { color: var(--violet); }
+.metric-desc { font-size: 0.79rem; color: var(--text-secondary); line-height: 1.45; }
+
+/* ═══════════════════════════════════════════════════
+   Section Headers & Filter Tabs
+   ═══════════════════════════════════════════════════ */
+.section {
+  padding: 46px 0;
+}
+.sec-head {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  gap: 16px; flex-wrap: wrap; margin-bottom: 24px;
+}
+.sec-eyebrow {
+  font-family: var(--font-mono); font-size: 0.74rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.12em; color: var(--accent);
+  margin-bottom: 6px;
+}
+.sec-title {
+  font-size: clamp(1.55rem, 2.8vw, 2.05rem);
+  font-weight: 800; letter-spacing: -0.03em; line-height: 1.2;
+}
+.sec-sub {
+  font-size: 0.9rem; color: var(--text-secondary); margin-top: 6px; max-width: 600px;
+}
+.filter-bar {
+  display: inline-flex; flex-wrap: wrap; gap: 6px;
+  padding: 5px; border-radius: 999px;
+  background: var(--surface); border: 1px solid var(--border);
+}
+.filter-btn {
+  padding: 6px 14px; border-radius: 999px; border: none; background: transparent;
+  color: var(--text-secondary); font-size: 0.8rem; font-weight: 600; cursor: pointer;
+  transition: all 0.2s;
+}
+.filter-btn:hover { color: var(--text); }
+.filter-btn.active {
+  background: var(--text); color: var(--bg);
+}
+
+/* ═══════════════════════════════════════════════════
+   Internships Cards (With Photo Strips & KPIs)
+   ═══════════════════════════════════════════════════ */
+.intern-stack {
+  display: flex; flex-direction: column; gap: 20px;
+}
+.intern-card {
+  padding: 30px 32px;
+  position: relative; overflow: hidden;
+}
+.intern-card.hidden { display: none; }
+.intern-top {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: 16px; flex-wrap: wrap; margin-bottom: 18px;
+}
+.intern-company-row {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+.company-badge {
+  width: 42px; height: 42px; border-radius: 12px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 0.88rem; flex-shrink: 0;
+}
+.company-badge.ft { background: var(--accent-soft); color: var(--accent); }
+.company-badge.hik { background: var(--violet-soft); color: var(--violet); }
+.company-badge.fpi { background: var(--emerald-soft); color: var(--emerald); }
+.intern-company {
+  font-size: 1.24rem; font-weight: 800; letter-spacing: -0.02em;
+}
+.intern-role {
+  font-size: 0.88rem; font-weight: 600; color: var(--accent); margin-top: 2px;
+}
+.intern-role.hik { color: var(--violet); }
+.intern-role.fpi { color: var(--emerald); }
+.intern-right-meta {
+  display: flex; flex-direction: column; align-items: flex-end; gap: 6px;
+}
+.period-badge {
+  font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600;
+  padding: 5px 12px; border-radius: 999px;
+  background: var(--surface-subtle); border: 1px solid var(--border);
+  color: var(--text-secondary);
+}
+.privacy-note {
+  font-size: 0.72rem; color: var(--text-muted);
+}
+
+/* Mini KPI Row inside internship */
+.kpi-strip {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+  margin-bottom: 20px;
+}
+.kpi-box {
+  padding: 12px 14px; border-radius: var(--radius-md);
+  background: var(--surface-subtle); border: 1px solid var(--border);
+}
+.kpi-num {
+  font-family: var(--font-mono); font-size: 1.05rem; font-weight: 800; color: var(--text);
+}
+.kpi-lbl { font-size: 0.73rem; color: var(--text-muted); margin-top: 2px; }
+
+.intern-bullets {
+  list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px;
+  margin-bottom: 22px;
+}
+.intern-bullets.single-col { grid-template-columns: 1fr; }
+.intern-bullets li {
+  position: relative; padding-left: 16px;
+  font-size: 0.89rem; color: var(--text-secondary); line-height: 1.72;
+}
+.intern-bullets li::before {
+  content: ''; position: absolute; left: 0; top: 10px;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--accent);
+}
+.intern-card[data-company="hik"] .intern-bullets li::before { background: var(--violet); }
+.intern-card[data-company="fpi"] .intern-bullets li::before { background: var(--emerald); }
+.intern-bullets li strong { color: var(--text); }
+
+/* Photo Proof Strip inside each internship */
+.photo-strip-label {
+  font-size: 0.74rem; font-weight: 700; color: var(--text-muted);
+  text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.photo-strip {
+  display: grid; gap: 12px;
+}
+.photo-strip.cols-4 { grid-template-columns: repeat(4, 1fr); }
+.photo-strip.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.photo-strip.cols-1 { grid-template-columns: minmax(0, 460px); }
+.photo-tile {
+  position: relative; border-radius: var(--radius-md); overflow: hidden;
+  border: 1px solid var(--border); background: var(--surface-subtle);
+  aspect-ratio: 4 / 3; cursor: zoom-in; group: photo;
+}
+.photo-tile.wide { aspect-ratio: 16 / 10; }
+.photo-tile img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.photo-tile:hover img { transform: scale(1.05); }
+.photo-caption {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  padding: 24px 12px 9px;
+  background: linear-gradient(transparent, rgba(9, 10, 15, 0.82));
+  color: #FFFFFF; font-size: 0.74rem; font-weight: 500; line-height: 1.35;
+}
+
+/* ═══════════════════════════════════════════════════
+   Projects 2-Column Bento Grid
+   ═══════════════════════════════════════════════════ */
+.projects-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px;
+}
+.proj-card {
+  overflow: hidden; display: flex; flex-direction: column;
+}
+.proj-media {
+  background: var(--surface-subtle);
+  border-bottom: 1px solid var(--border);
+  padding: 18px; height: 240px;
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  overflow: hidden; position: relative;
+}
+.proj-media img {
+  max-height: 204px; width: auto; border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12); cursor: zoom-in;
+  transition: transform 0.28s;
+}
+.proj-media img:hover { transform: scale(1.03); }
+.proj-body {
+  padding: 24px 26px 26px; flex: 1;
+  display: flex; flex-direction: column; justify-content: space-between;
+}
+.proj-meta-top {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 8px; margin-bottom: 8px;
+}
+.proj-type {
+  font-size: 0.72rem; font-weight: 700; color: var(--accent);
+  text-transform: uppercase; letter-spacing: 0.08em;
+}
+.proj-date { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-muted); }
+.proj-name { font-size: 1.18rem; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.02em; }
+.proj-desc { font-size: 0.87rem; color: var(--text-secondary); line-height: 1.72; margin-bottom: 14px; }
+.proj-desc strong { color: var(--text); }
+.tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag-pill {
+  padding: 4px 10px; border-radius: 999px;
+  background: var(--surface-subtle); border: 1px solid var(--border);
+  font-size: 0.72rem; font-weight: 500; color: var(--text-secondary);
+}
+.tag-pill.hl { background: var(--accent-soft); color: var(--accent); border-color: transparent; font-weight: 600; }
+.proj-link {
+  display: inline-flex; align-items: center; gap: 6px; margin-top: 12px;
+  font-size: 0.83rem; font-weight: 600; color: var(--accent);
+}
+.proj-link:hover { text-decoration: underline; }
+
+/* ═══════════════════════════════════════════════════
+   Education + Skills + Honors Bento
+   ═══════════════════════════════════════════════════ */
+.edu-skills-grid {
+  display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px;
+}
+.tile-edu { grid-column: span 6; padding: 26px 28px; }
+.tile-skill { grid-column: span 6; padding: 24px 26px; }
+.edu-head {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: 10px; flex-wrap: wrap; margin-bottom: 8px;
+}
+.edu-school { font-size: 1.12rem; font-weight: 800; }
+.edu-pill {
+  font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent); margin-left: 5px;
+}
+.edu-sub { font-size: 0.88rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 8px; }
+.edu-text { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 12px; }
+
+.skill-icon-row {
+  display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;
+}
+.skill-cat {
+  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700;
+  color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em;
+}
+.skill-title { font-size: 1.04rem; font-weight: 700; margin-bottom: 6px; }
+.skill-desc { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.68; margin-bottom: 14px; }
+
+/* Honors & Campus */
+.honors-campus-grid {
+  display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 18px;
+}
+.honors-card, .campus-card { padding: 28px 30px; }
+.honors-list {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px;
+}
+.honor-item {
+  padding: 13px 14px; border-radius: var(--radius-md);
+  background: var(--surface-subtle); border: 1px solid var(--border);
+}
+.honor-badge {
+  font-size: 0.68rem; font-weight: 700; color: var(--accent); margin-bottom: 4px;
+}
+.honor-name { font-size: 0.88rem; font-weight: 700; line-height: 1.35; }
+.honor-sub { font-size: 0.75rem; color: var(--text-muted); margin-top: 3px; }
+
+.timeline { position: relative; padding-left: 24px; margin-top: 16px; }
+.timeline::before {
+  content: ''; position: absolute; left: 6px; top: 6px; bottom: 6px;
+  width: 2px; background: var(--border-strong);
+}
+.tl-item { position: relative; padding-bottom: 20px; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-dot {
+  position: absolute; left: -24px; top: 6px;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--surface-solid); border: 3px solid var(--accent);
+}
+.tl-item:first-child .tl-dot { background: var(--accent); }
+.tl-time { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-muted); }
+.tl-role { font-size: 0.96rem; font-weight: 700; margin: 2px 0 4px; }
+.tl-desc { font-size: 0.84rem; color: var(--text-secondary); line-height: 1.65; }
+.tl-desc strong { color: var(--text); }
+
+/* ═══════════════════════════════════════════════════
+   Visual Engineering Proof Gallery Wall
+   ═══════════════════════════════════════════════════ */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.gallery-item {
+  position: relative; border-radius: var(--radius-lg); overflow: hidden;
+  border: 1px solid var(--border); background: var(--surface-subtle);
+  aspect-ratio: 4 / 3; cursor: zoom-in;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.gallery-item.hidden { display: none; }
+.gallery-item:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.gallery-item img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.35s;
+}
+.gallery-item:hover img { transform: scale(1.06); }
+.gallery-tag {
+  position: absolute; top: 10px; left: 10px;
+  padding: 3px 9px; border-radius: 999px;
+  background: rgba(9, 10, 15, 0.70); backdrop-filter: blur(8px);
+  color: #fff; font-size: 0.68rem; font-weight: 600;
+}
+
+/* ═══════════════════════════════════════════════════
+   Contact Banner & Footer
+   ═══════════════════════════════════════════════════ */
+.contact-card {
+  padding: 44px 36px; text-align: center;
+  background: linear-gradient(135deg, var(--surface) 0%, var(--accent-soft) 100%);
+  margin: 24px 0 48px;
+}
+.contact-card h2 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.03em;
+  margin-bottom: 10px;
+}
+.contact-card p {
+  font-size: 0.94rem; color: var(--text-secondary); max-width: 560px;
+  margin: 0 auto 26px;
+}
+.contact-actions {
+  display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;
+}
+
+.footer {
+  text-align: center; padding: 26px 20px 44px;
+  font-size: 0.8rem; color: var(--text-muted);
+}
+
+/* ═══════════════════════════════════════════════════
+   Lightbox & Toast
+   ═══════════════════════════════════════════════════ */
+.lightbox {
+  position: fixed; inset: 0; z-index: 2000;
+  background: rgba(9, 10, 15, 0.88);
+  backdrop-filter: blur(10px);
+  display: none; flex-direction: column; align-items: center; justify-content: center;
+  padding: 24px;
+}
+.lightbox.open { display: flex; }
+.lightbox-stage {
+  position: relative; display: flex; align-items: center; justify-content: center;
+  max-width: 92vw; max-height: 80vh;
+}
+.lightbox img {
+  max-width: 88vw; max-height: 78vh; border-radius: 12px;
+  background: #fff; box-shadow: 0 24px 64px rgba(0,0,0,0.45);
+}
+.lightbox-caption {
+  color: #E5E7EB; font-size: 0.88rem; margin-top: 14px; text-align: center; max-width: 680px;
+}
+.lb-btn {
+  position: fixed; width: 42px; height: 42px; border-radius: 50%;
+  border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.12);
+  color: #fff; font-size: 1.25rem; cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: background 0.2s;
+}
+.lb-btn:hover { background: rgba(255,255,255,0.25); }
+.lb-close { top: 20px; right: 24px; }
+.lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
+
+.toast {
+  position: fixed; bottom: 26px; left: 50%; transform: translateX(-50%) translateY(20px);
+  padding: 10px 20px; border-radius: 999px;
+  background: var(--text); color: var(--bg);
+  font-size: 0.83rem; font-weight: 600;
+  opacity: 0; pointer-events: none; transition: all 0.25s; z-index: 3000;
+}
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0; transform: translateY(18px);
+  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ═══════════════════════════════════════════════════
    Responsive
-   ═══════════════════════════════════════════ */
-@media (max-width: 960px) {
-  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
-  .hero-visual { order: -1; }
-  .about-grid { grid-template-columns: 1fr; gap: 32px; }
-  .internship-body-grid.has-media { grid-template-columns: 1fr; }
-  .project-card { grid-template-columns: 1fr; }
-  .project-card:nth-child(even) { direction: ltr; }
-  .awards-grid { grid-template-columns: repeat(2, 1fr); }
+   ═══════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .tile-intro { grid-column: span 12; }
+  .tile-profile { grid-column: span 12; }
+  .tile-metric { grid-column: span 6; }
+  .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+  .intern-bullets { grid-template-columns: 1fr; }
+  .photo-strip.cols-4 { grid-template-columns: repeat(2, 1fr); }
+  .projects-grid { grid-template-columns: 1fr; }
+  .tile-edu, .tile-skill { grid-column: span 12; }
+  .honors-campus-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
 @media (max-width: 768px) {
-  .nav { padding: 0 20px; }
+  .nav { padding: 0 12px 0 16px; }
   .nav-links {
-    display: none; position: fixed; top: 64px; left: 0; right: 0;
-    flex-direction: column; gap: 0;
-    background: rgba(250,250,248,0.98);
-    backdrop-filter: blur(18px);
-    border-bottom: 1px solid var(--border);
-    padding: 12px 24px 20px; box-shadow: var(--shadow-md);
+    display: none; position: fixed; top: 80px; left: 16px; right: 16px;
+    flex-direction: column; align-items: stretch; gap: 4px;
+    padding: 12px; border-radius: 20px;
+    background: var(--surface-solid); border: 1px solid var(--border);
+    box-shadow: var(--shadow-hover);
   }
   .nav-links.show { display: flex; }
-  .nav-links a {
-    width: 100%; padding: 12px 4px; font-size: 0.95rem;
-    border-bottom: 1px solid var(--border-light);
-  }
-  .nav-links a:last-child { border-bottom: none; }
-  .nav-actions { display: none; }
-  .mobile-menu-btn { display: block; }
+  .nav-links a { padding: 10px 14px; font-size: 0.92rem; }
+  .nav-pill-btn { display: none; }
+  .mobile-menu-btn { display: inline-flex; }
 
-  .hero { padding: 92px 20px 56px; min-height: auto; }
-  .hero-card { padding: 26px 22px; }
-  .section { padding: 60px 20px; }
-  .internship-card { padding: 24px 22px; }
-  .project-visual { min-height: 200px; padding: 20px; }
-  .project-content { padding: 24px 22px; }
-  .skills-grid, .awards-grid { grid-template-columns: 1fr; }
-  .contact-section { margin: 0 16px 56px; padding: 40px 20px; border-radius: 18px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    scroll-behavior: auto !important;
-    transition-duration: 0.01ms !important;
-  }
-  .reveal { opacity: 1; transform: none; }
+  .hero-section { padding: 86px 0 24px; }
+  .tile-intro { padding: 24px 22px; }
+  .tile-profile { padding: 22px; }
+  .tile-metric { grid-column: span 6; padding: 18px; }
+  .intern-card { padding: 22px 20px; }
+  .photo-strip.cols-3 { grid-template-columns: repeat(2, 1fr); }
+  .honors-list { grid-template-columns: 1fr; }
+  .lb-prev, .lb-next { display: none; }
 }
 </style>
 </head>
 <body>
+<div class="ambient-bg" aria-hidden="true"></div>
 
-<!-- ═══════════════ Navigation ═══════════════ -->
-<nav class="nav" id="nav">
-  <a href="#hero" class="nav-logo" data-editable data-edit-id="nav-logo">
-    <span class="nav-logo-dot"></span>ZH.
-  </a>
-  <div class="nav-links" id="navLinks">
-    <a href="#about">关于与教育</a>
-    <a href="#internships">实习经历</a>
-    <a href="#projects">项目案例</a>
-    <a href="#skills">专业技能</a>
-    <a href="#awards">荣誉奖励</a>
-    <a href="#experience">校园经历</a>
-  </div>
-  <div class="nav-actions">
-    <a href="resume.html" class="nav-resume-btn">📄 简历版 / PDF</a>
-    <a href="#contact" class="nav-cta">联系我</a>
-  </div>
-  <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="展开或收起菜单">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
-
-<!-- ═══════════════ Hero ═══════════════ -->
-<section class="hero" id="hero">
-  <div class="hero-inner">
-    <div class="hero-text">
-      <div class="hero-tag" data-editable data-edit-id="hero-tag">华东理工大学硕士在读（2029届）· 杭州市</div>
-      <h1>
-        你好，我是 <em data-editable data-edit-id="hero-name">张涵</em>
-      </h1>
-      <p class="hero-subtitle" data-editable data-edit-id="hero-subtitle">
-        华东理工大学（211 / 双一流）新一代电子信息技术硕士在读，河南大学测控技术与仪器本科。<br>
-        兼具 <strong>Tier 1 智能驾驶系统工程</strong>与<strong>硬件选型及供应链降本</strong>实战经验，擅长连接技术原理、客户需求与产品落地。
-      </p>
-      <div class="hero-roles" aria-label="求职意向">
-        <span class="hero-role-pill">硬件产品</span>
-        <span class="hero-role-pill">技术支持</span>
-        <span class="hero-role-pill">解决方案</span>
-        <span class="hero-role-pill">售前工程师</span>
-      </div>
-      <div class="hero-actions">
-        <a href="#internships" class="btn-primary">查看实习与项目</a>
-        <a href="resume.html" class="btn-secondary">📄 查看 / 导出 PDF 简历</a>
-      </div>
+<!-- ═══════════════ Floating Pill Navigation ═══════════════ -->
+<div class="nav-wrap">
+  <nav class="nav" aria-label="主导航">
+    <a href="#top" class="nav-brand">
+      <span class="brand-dot"></span>
+      <span>ZHANG HAN</span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#internships">实习实战</a>
+      <a href="#projects">项目案例</a>
+      <a href="#gallery">实拍图库</a>
+      <a href="#education">教育与技能</a>
+      <a href="#honors">荣誉与校园</a>
+      <a href="#contact">联系我</a>
     </div>
+    <div class="nav-right">
+      <button class="icon-btn" id="themeToggle" title="切换亮色/暗色主题" aria-label="切换主题">🌙</button>
+      <a href="resume.html" class="nav-pill-btn">📄 简历 / PDF</a>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</div>
 
-    <div class="hero-visual">
-      <div class="hero-card">
-        <div class="hero-card-header">
-          <div class="hero-card-avatar">
-            <img src="photo.jpg" alt="张涵个人照片">
+<main id="top" class="container">
+
+  <!-- ═══════════════ Hero Bento Grid ═══════════════ -->
+  <section class="hero-section">
+    <div class="hero-bento">
+
+      <!-- Main Intro Tile -->
+      <div class="bento-card tile-intro reveal">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span>华东理工大学硕士在读（2029届）· 杭州市 · 开放机会</span>
+          </div>
+          <h1 class="hero-title">
+            你好，我是 <span class="gradient-text">张涵</span>
+          </h1>
+          <p class="hero-sub">
+            <strong>电子信息与测控仪器工科背景</strong>，横跨 <strong>Tier 1 智能驾驶系统工程</strong>、<strong>消费级 IoT 硬件质量体系</strong>与<strong>高端仪器硬件选型降本</strong>三段一线大厂实践，擅长把硬件底层原理与复杂客户需求转化为可落地的产品方案。
+          </p>
+          <div class="role-tags" aria-label="求职意向">
+            <span class="role-tag">🎯 硬件产品</span>
+            <span class="role-tag">🛠️ 技术支持</span>
+            <span class="role-tag">🧩 解决方案</span>
+            <span class="role-tag">🤝 售前工程师</span>
+          </div>
+        </div>
+        <div class="hero-cta-row">
+          <a href="#internships" class="btn-primary">浏览 3 段实习实战 ↓</a>
+          <a href="resume.html" class="btn-ghost">📄 查看 / 导出 A4 PDF 简历</a>
+          <a href="#gallery" class="btn-ghost">📷 工程实拍图库</a>
+        </div>
+      </div>
+
+      <!-- Right Profile Card -->
+      <div class="bento-card tile-profile reveal">
+        <div class="profile-top">
+          <div class="avatar-ring">
+            <img src="photo.jpg" alt="张涵个人证件照">
           </div>
           <div>
-            <div class="hero-card-name" data-editable data-edit-id="card-name">张涵</div>
-            <div class="hero-card-role" data-editable data-edit-id="card-role">
-              电子信息 · 新一代电子信息技术（硕士）<br>
-              测控技术与仪器（本科）
+            <div class="profile-name">张涵</div>
+            <div class="profile-meta">
+              华东理工大学（211 / 双一流）· 硕士<br>
+              河南大学（双一流）· 本科
             </div>
-            <div class="hero-card-location">📍 杭州市 · 可跨团队 / 客户侧协同</div>
           </div>
         </div>
-        <div class="hero-card-stats">
-          <div class="hero-stat">
-            <div class="hero-stat-value">2029.6</div>
-            <div class="hero-stat-label">硕士毕业（华理 211）</div>
+
+        <div class="profile-info-list">
+          <div class="info-item">
+            <span class="info-k">研究方向</span>
+            <span class="info-v">机械臂 / 机器狗 + AI 软硬结合</span>
           </div>
-          <div class="hero-stat">
-            <div class="hero-stat-value">2 段</div>
-            <div class="hero-stat-label">智驾 Tier 1 & 硬件大厂实习</div>
+          <div class="info-item">
+            <span class="info-k">所在城市</span>
+            <span class="info-v">浙江省 · 杭州市</span>
           </div>
-          <div class="hero-stat">
-            <div class="hero-stat-value">近千万</div>
-            <div class="hero-stat-label">DC-DC 单品类降本分析</div>
+          <div class="info-item">
+            <span class="info-k">本科 GPA</span>
+            <span class="info-v">3.3（专业排名 30/100）</span>
           </div>
-          <div class="hero-stat">
-            <div class="hero-stat-value">ENFJ</div>
-            <div class="hero-stat-label">沟通协同 · 官号 50w+ 粉丝</div>
+          <div class="info-item">
+            <span class="info-k">性格特质</span>
+            <span class="info-v">ENFJ · 强跨团队推动力</span>
           </div>
         </div>
+
+        <div class="profile-quick-links">
+          <button class="quick-chip" onclick="copyText('m19293630420@163.com', '邮箱已复制')">✉️ 复制邮箱</button>
+          <button class="quick-chip" onclick="copyText('19293630420', '手机号已复制')">📞 复制电话</button>
+          <a class="quick-chip" href="https://github.com/zhhan0311" target="_blank" rel="noopener noreferrer">💻 GitHub</a>
+          <a class="quick-chip" href="resume.html">🖨️ 打印简历</a>
+        </div>
+      </div>
+
+      <!-- 4 Metric Bento Tiles -->
+      <div class="bento-card tile-metric reveal">
+        <div class="metric-tag">供应链降本 · 聚光科技</div>
+        <div class="metric-val green">近千万</div>
+        <div class="metric-desc">主导 1W–240W DC-DC 电源模块国产化替代分析并推入正式 BOM</div>
+      </div>
+
+      <div class="bento-card tile-metric reveal">
+        <div class="metric-tag">智驾需求治理 · 福瑞泰克</div>
+        <div class="metric-val blue">2349 条</div>
+        <div class="metric-desc">拉通 3 主机厂工单重建有效口径；11 车型底软收敛至 2 套 Base</div>
+      </div>
+
+      <div class="bento-card tile-metric reveal">
+        <div class="metric-tag">大厂实战覆盖</div>
+        <div class="metric-val violet">3 段实习</div>
+        <div class="metric-desc">福瑞泰克智驾 · 海康威视萤石网络 · 聚光科技供应链与制造</div>
+      </div>
+
+      <div class="bento-card tile-metric reveal">
+        <div class="metric-tag">组织与传播力 · 校宣传部</div>
+        <div class="metric-val amber">50w+</div>
+        <div class="metric-desc">任校党委宣传部组长，推动“河南大学”官方抖音全网粉丝破 50w+</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ Internships Section (3 Companies) ═══════════════ -->
+  <section class="section" id="internships">
+    <div class="sec-head reveal">
+      <div>
+        <div class="sec-eyebrow">01 / Internships</div>
+        <h2 class="sec-title">三段大厂一线实习经历</h2>
+        <p class="sec-sub">覆盖汽车智能驾驶 Tier 1 系统工程、消费级 IoT 硬件质量运营、高端仪器硬件选型与 PCBA 产线实操（图片与文本中的客户/项目代号及个人敏感信息均已脱敏打码）。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="筛选实习经历">
+        <button class="filter-btn active" data-intern-filter="all">全部 (3)</button>
+        <button class="filter-btn" data-intern-filter="ft">福瑞泰克</button>
+        <button class="filter-btn" data-intern-filter="hik">海康萤石</button>
+        <button class="filter-btn" data-intern-filter="fpi">聚光科技</button>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- ═══════════════ About & Education ═══════════════ -->
-<section class="section" id="about">
-  <div class="section-label reveal">About & Education</div>
-  <h2 class="section-title reveal reveal-delay-1" data-editable data-edit-id="about-title">关于我与教育背景</h2>
-  <div class="about-grid">
-    <div class="about-text reveal reveal-delay-2" data-editable data-edit-id="about-text">
-      <p>
-        我具备扎实的<strong>电子信息与测控仪器工科背景</strong>，现于<strong>华东理工大学精密智能运动控制与检测实验室</strong>攻读硕士学位，关注软硬结合的<strong>机械臂、机器狗 + AI</strong> 应用方向，具备从硬件电路原理、仿真建模到端云联调的系统评估能力。
-      </p>
-      <p>
-        在<strong>福瑞泰克智能系统（Freetech）</strong>担任智能驾驶系统工程师期间，我深度参与主机厂 OEM 需求洞察与定义，拉通系统、软件、测试、硬件四方口径，通过 CAN/DBC 信号级比对与自动化报告工作流推动版本闭环交付。
-      </p>
-      <p>
-        在<strong>聚光科技</strong>担任硬件选型工程师期间，我独立完成 DC-DC 电源模块国产化替代选型评估与成本建模，推动替代方案进入正式 BOM，实现<strong>单品类降本近千万</strong>，建立起从产品性能反推供应链与成本优化的系统方法论。
-      </p>
-      <p>
-        在校期间拥有两年年级团支书及校党委宣传部组长经历，擅长多角色协作、客户/用户视角需求转译与跨团队目标对齐，致力于在<strong>硬件产品、技术支持、解决方案与售前工程师</strong>方向创造价值。
-      </p>
-    </div>
+    <div class="intern-stack">
 
-    <div class="edu-stack reveal reveal-delay-3">
-      <div class="edu-card">
-        <div class="edu-top">
-          <div>
-            <span class="edu-school">华东理工大学</span>
-            <span class="edu-badges">
-              <span class="edu-badge">211</span>
-              <span class="edu-badge">双一流</span>
-              <span class="edu-badge">硕士</span>
-            </span>
+      <!-- Internship 1: Freetech -->
+      <article class="bento-card intern-card reveal" data-company="ft">
+        <div class="intern-top">
+          <div class="intern-company-row">
+            <div class="company-badge ft">FT</div>
+            <div>
+              <h3 class="intern-company">福瑞泰克智能系统有限公司（Freetech 智能驾驶）</h3>
+              <div class="intern-role">系统工程师 / ADAS 系统需求工程实习生 · 汽车 Tier 1 智能驾驶</div>
+            </div>
           </div>
-          <span class="edu-period">2026.09 - 2029.06</span>
-        </div>
-        <div class="edu-major">新一代电子信息技术（电子信息）</div>
-        <div class="edu-detail">
-          隶属精密智能运动控制与检测实验室，研究方向聚焦机械臂、机器狗与 AI 软硬结合系统。
-        </div>
-      </div>
-
-      <div class="edu-card">
-        <div class="edu-top">
-          <div>
-            <span class="edu-school">河南大学</span>
-            <span class="edu-badges">
-              <span class="edu-badge">双一流</span>
-              <span class="edu-badge">本科</span>
-            </span>
+          <div class="intern-right-meta">
+            <span class="period-badge">2026.10 - 2027.03</span>
+            <span class="privacy-note">🔒 客户与车型代号已脱敏</span>
           </div>
-          <span class="edu-period">2022.09 - 2026.06</span>
         </div>
-        <div class="edu-major">测控技术与仪器 · GPA 3.3（专业排名 30/100）</div>
-        <div class="edu-detail">
-          系统修读电子电路、自动控制与嵌入式方向课程，获校级单项奖学金、优秀班干部、优秀团员。
-        </div>
-        <div class="course-tags">
-          <span class="course-tag">电气与电子线路 93</span>
-          <span class="course-tag">数字电子技术 90</span>
-          <span class="course-tag">现代控制 86</span>
-          <span class="course-tag">AI 嵌入式系统</span>
-          <span class="course-tag">物联网工程</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
-<!-- ═══════════════ Internships ═══════════════ -->
-<section class="section" id="internships">
-  <div class="section-label reveal">Internships</div>
-  <h2 class="section-title reveal reveal-delay-1" data-editable data-edit-id="intern-title">实习经历</h2>
-  <p class="section-desc reveal reveal-delay-1" data-editable data-edit-id="intern-desc">
-    深入汽车智能驾驶 Tier 1 与高端科学仪器上市企业一线，打通 OEM 需求定义、研发协同与硬件供应链落地。
-  </p>
-
-  <div class="internship-list">
-    <!-- Internship 1: Freetech -->
-    <article class="internship-card reveal">
-      <div class="internship-header">
-        <div>
-          <h3 class="internship-company" data-editable data-edit-id="intern1-company">福瑞泰克智能系统有限公司（Freetech 智能驾驶）</h3>
-          <div class="internship-role" data-editable data-edit-id="intern1-role">系统工程师 · 车企 Tier 1 智能驾驶</div>
+        <div class="kpi-strip">
+          <div class="kpi-box">
+            <div class="kpi-num">4175 → 2349</div>
+            <div class="kpi-lbl">3 主机厂有效工单口径重建</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">11 车型 → 2 Base</div>
+            <div class="kpi-lbl">4 工作日产出 19 张核对表</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">37 条偏差 / 6 修复</div>
+            <div class="kpi-lbl">CAN/DBC 比对与问题单定位</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">245 项 · 0 失败</div>
+            <div class="kpi-lbl">报告脚本自动化校验通过</div>
+          </div>
         </div>
-        <div class="internship-period">2026.10 - 2027.03</div>
-      </div>
-      <div class="internship-highlight-strip">
-        <span class="highlight-pill">OEM 需求洞察与定义</span>
-        <span class="highlight-pill">四方跨团队协同</span>
-        <span class="highlight-pill">CAN 矩阵 / DBC 信号级比对</span>
-        <span class="highlight-pill metric">报告工作流自动化</span>
-      </div>
-      <div class="internship-body-grid">
-        <ul class="internship-bullets" data-editable data-edit-id="intern1-bullets">
-          <li><strong>OEM 需求洞察与定义：</strong>拉通主机厂多项目需求，跨项目空间回收并核对需求工作项，从杂乱数据中还原客户真实诉求，输出清晰可落地的需求定义。</li>
-          <li><strong>跨团队协同交付：</strong>统一<strong>系统、软件、测试、硬件</strong>四方口径，通过核对表与一致性判定机制持续跟踪，推动需求按时按质交付。</li>
-          <li><strong>数据驱动问题闭环：</strong>开展 <strong>CAN 矩阵与 DBC 信号级比对</strong>、矩阵偏差分析与问题单分析，结合实车日志与标定数据精准定位可执行修复点。</li>
-          <li><strong>方法沉淀与提效：</strong>将重复性的分析与报告工作流自动化，形成从需求定义到版本交付的端到端推动能力。</li>
+
+        <ul class="intern-bullets">
+          <li><strong>OEM 需求洞察与治理：</strong>拉通 3 个主机厂项目全量工单，剔除 1826 条目录节点重建有效统计口径（4175→2349 条），纠正工作量虚高近八成并识别审批跳过风险；跨 8 个项目空间回收核对 <strong>735 条需求工作项</strong>。</li>
+          <li><strong>跨团队底软合并落地：</strong>独立负责某主机厂系列 <strong>11 个车型底软 Base 合并</strong>（按硬件收敛为 2 套 Base），拉通系统、软件、测试、硬件四方口径，4 个工作日产出 19 张核对表、144 行一致性判定与 61 条修正记录，待确认项由 <strong>21 条收敛至 2 条</strong>。</li>
+          <li><strong>CAN/DBC 与问题单闭环：</strong>完成 CAN 矩阵与 DBC 报文级/信号级比对，定位 37 条未同步项；独立解析 J1939 DBC（58 报文/237 信号，中文覆盖 100%）并梳理 41 页 UDS 诊断 DID 映射；分析 10 条 ADAS 问题单，结合 CANoe 日志与 A2L/标定数据使 <strong>6 条落到可执行修复点</strong>（AEB 持续 Override、LCC 压线退出、动态标定失败等）。</li>
+          <li><strong>自动化工具与方法沉淀：</strong>将报告工作流由 1 类扩至 2 类并自建取数与校验脚本（245 项校验 0 失败）；搭建每周定时运行的 AI 复盘与知识库沉淀工作流（已迭代至 v1.4），累计沉淀 <strong>30 余篇</strong>工程知识记录与交付手册。</li>
         </ul>
-      </div>
-    </article>
 
-    <!-- Internship 2: FPI -->
-    <article class="internship-card reveal reveal-delay-1">
-      <div class="internship-header">
-        <div>
-          <h3 class="internship-company" data-editable data-edit-id="intern2-company">聚光科技（杭州）股份有限公司</h3>
-          <div class="internship-role" data-editable data-edit-id="intern2-role">硬件选型工程师 · PCBA 制造部</div>
+        <div class="photo-strip-label">
+          <span>智驾台架与工程日常实拍（敏感屏幕与编号已打码）</span>
+          <span>点击放大预览</span>
         </div>
-        <div class="internship-period">2025.12 - 2026.02</div>
-      </div>
-      <div class="internship-highlight-strip">
-        <span class="highlight-pill metric">单品类降本近千万</span>
-        <span class="highlight-pill">1W-240W DC-DC 国产化替代</span>
-        <span class="highlight-pill">Pin-to-Pin 评估矩阵</span>
-        <span class="highlight-pill">Sourcing 全流程</span>
-        <span class="highlight-pill">16 款单板实测</span>
-      </div>
-      <div class="internship-body-grid has-media">
-        <ul class="internship-bullets" data-editable data-edit-id="intern2-bullets">
-          <li><strong>核心项目 · DC-DC 电源模块国产化替代选型：</strong>针对金升阳（Mornsun）等主流品牌 1W-240W 功率段电源模块，从<strong>隔离电压、转换效率（最高 93%）、纹波、封装尺寸</strong>四个维度建立选型评估矩阵，横向对比 EXPSU、华源等国产供应商的 Pin-to-Pin 替代方案。</li>
-          <li><strong>跨部门评审与 BOM 落地：</strong>协同研发部门确认电路性能一致性与可靠性指标，联合采购完成定价审批与供应商开发评审；最终输出物料降本分析报告，推动替代方案进入正式 BOM，实现<strong>单品类降本近千万</strong>。</li>
-          <li><strong>Sourcing 方法论与产线实操：</strong>熟悉供应商筛选、技术对标、成本建模到定价审批与物料变更的 Sourcing 全流程；同步在 PCBA 制造部完成 DIP/SMT 工艺规范、芯片烧录、OA 在线库反冲料调拨，并使用示波器、数字万用表及自动测试治具独立完成 <strong>10 款自动工装测试与 6 款手动单板测试</strong>。</li>
+        <div class="photo-strip cols-4">
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ft_bench_can.jpg" data-caption="福瑞泰克｜PEAK PCAN-USB X6 多通道 CAN 诊断台架与直流电源联调实拍（诊断屏幕及标签已脱敏）">
+            <img src="assets/ft_bench_can.jpg" alt="PCAN-USB X6 智驾 CAN 诊断台架" loading="lazy">
+            <div class="photo-caption">PCAN-USB X6 智驾 CAN 诊断台架</div>
+          </div>
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ft_workstation.jpg" data-caption="福瑞泰克｜多屏工程工作站：CAN 矩阵核对、需求梳理与脚本自动化（屏幕及笔记内容已脱敏）">
+            <img src="assets/ft_workstation.jpg" alt="多屏工作站与需求分析日常" loading="lazy">
+            <div class="photo-caption">多屏工作站 · 需求与矩阵核对</div>
+          </div>
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ft_ecu_closeup.jpg" data-caption="福瑞泰克｜智驾雷达/域控硬件样件与 CAN 线束台架调试特写（器件条码已脱敏）">
+            <img src="assets/ft_ecu_closeup.jpg" alt="智驾硬件模块与 CAN 线束调试" loading="lazy">
+            <div class="photo-caption">智驾硬件模块与 CAN 线束调试</div>
+          </div>
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ft_samples.jpg" data-caption="福瑞泰克｜多版本智驾硬件样件盒与专用测试线束管理">
+            <img src="assets/ft_samples.jpg" alt="智驾硬件样件盒与测试线束" loading="lazy">
+            <div class="photo-caption">智驾硬件样件与测试线束</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Internship 2: Hikvision / EZVIZ -->
+      <article class="bento-card intern-card reveal" data-company="hik">
+        <div class="intern-top">
+          <div class="intern-company-row">
+            <div class="company-badge hik">HIK</div>
+            <div>
+              <h3 class="intern-company">海康威视 · 萤石网络（EZVIZ）</h3>
+              <div class="intern-role hik">测试工程师 · 质量运营部 / 硬件质量运营部（质量运营 IoT 1部 · 智能监控 3 组）</div>
+            </div>
+          </div>
+          <div class="intern-right-meta">
+            <span class="period-badge">2026.08 · 短期实习</span>
+            <span class="privacy-note">🔒 证件号与资产码已脱敏</span>
+          </div>
+        </div>
+
+        <ul class="intern-bullets">
+          <li><strong>消费级 IoT 硬件质量运营体系实践：</strong>入职海康威视旗下萤石网络硬件质量运营部（质量运营 IoT 1部 · 智能监控 3 组），近距离接触智能监控与消费级 IoT 硬件产品的测试架构与质量运营规范。</li>
+          <li><strong>质量保障节点与信息安全合规：</strong>系统了解消费电子大厂在研发转产、硬件功能/可靠性验证、缺陷分级流转及信息安全管理方面的标准化流程；因华东理工大学硕士入学报到时间衔接而为期较短，但有效补齐了从工业仪器到消费级硬件的质量视角。</li>
         </ul>
-        <div class="internship-media">
-          <img src="internship_summary.png" alt="聚光科技 PCBA 制造部实习工作总结" class="zoomable">
-          <div class="media-caption">PCBA 制造部实操与单板测试总结（点击查看大图）</div>
+
+        <div class="photo-strip-label">
+          <span>入职实拍留档（身份证号、内网地址与资产编号已打码）</span>
+          <span>点击放大预览</span>
         </div>
+        <div class="photo-strip cols-1">
+          <div class="photo-tile wide lightbox-trigger" data-group="intern" data-src="assets/hikvision_ezviz.jpg" data-caption="海康威视 · 萤石网络｜硬件质量运营部（质量运营 IoT 1部 · 智能监控 3 组）测试工程师入职界面（敏感证件号及资产编号已脱敏）">
+            <img src="assets/hikvision_ezviz.jpg" alt="海康威视萤石网络硬件质量运营部入职界面" loading="lazy">
+            <div class="photo-caption">海康威视 · 萤石网络 · 硬件质量运营部（测试工程师）</div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Internship 3: FPI -->
+      <article class="bento-card intern-card reveal" data-company="fpi">
+        <div class="intern-top">
+          <div class="intern-company-row">
+            <div class="company-badge fpi">FPI</div>
+            <div>
+              <h3 class="intern-company">聚光科技（杭州）股份有限公司</h3>
+              <div class="intern-role fpi">硬件选型工程师 · 供应链中心 / PCBA 制造部</div>
+            </div>
+          </div>
+          <div class="intern-right-meta">
+            <span class="period-badge">2025.12 - 2026.02</span>
+            <span class="privacy-note">🔒 工号与内部单板编号已脱敏</span>
+          </div>
+        </div>
+
+        <div class="kpi-strip">
+          <div class="kpi-box">
+            <div class="kpi-num">近千万</div>
+            <div class="kpi-lbl">DC-DC 单品类降本分析</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">1W - 240W</div>
+            <div class="kpi-lbl">四维电源国产化替代矩阵</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">最高 93%</div>
+            <div class="kpi-lbl">转换效率 / 纹波 / 隔离对标</div>
+          </div>
+          <div class="kpi-box">
+            <div class="kpi-num">16 款单板</div>
+            <div class="kpi-lbl">10 自动工装 + 6 手动实测</div>
+          </div>
+        </div>
+
+        <ul class="intern-bullets">
+          <li><strong>DC-DC 电源模块国产化替代选型：</strong>针对金升阳（Mornsun）等主流品牌 1W–240W 功率段电源模块，从<strong>隔离电压、转换效率（最高 93%）、纹波、封装尺寸</strong>四维度建立评估矩阵，横向对比 EXPSU、华源等国产供应商的 Pin-to-Pin 替代方案。</li>
+          <li><strong>跨部门评审与 BOM 落地：</strong>协同研发确认电路性能一致性与可靠性指标，联合采购完成定价审批与供应商开发评审；输出物料降本分析报告并推动替代方案进入正式 BOM，实现<strong>单品类降本近千万</strong>。</li>
+          <li><strong>Sourcing 全流程方法沉淀：</strong>系统掌握从供应商筛选、技术对标、成本建模到定价审批与物料信息变更管理的全链路逻辑，建立由产品性能反推供应链优化的工作方法。</li>
+          <li><strong>PCBA 制造部产线实操闭环：</strong>系统学习 DIP/SMT 焊接工艺、元器件极性识别、芯片烧录与 OA 在线库反冲料调拨；熟练使用 Rigol 示波器、优利德 3315 万用表、绝缘电阻摇表及自动测试治具，独立完成 <strong>10 款自动工装测试与 6 款手动单板测试</strong>。</li>
+        </ul>
+
+        <div class="photo-strip-label">
+          <span>供应链中心与 PCBA 产线测试实拍（工号与内部型号已打码）</span>
+          <span>点击放大预览</span>
+        </div>
+        <div class="photo-strip cols-3">
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_badge.jpg" data-caption="聚光科技｜供应链中心实习工牌（工号已脱敏）">
+            <img src="assets/fpi_badge.jpg" alt="聚光科技供应链中心工牌" loading="lazy">
+            <div class="photo-caption">聚光科技 · 供应链中心工牌</div>
+          </div>
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_test_fixture.jpg" data-caption="聚光科技｜PCBA 自动工装测试治具实操（内部型号标签已脱敏）">
+            <img src="assets/fpi_test_fixture.jpg" alt="PCBA 自动工装测试治具" loading="lazy">
+            <div class="photo-caption">PCBA 自动工装测试治具</div>
+          </div>
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_pcba_annotated.jpg" data-caption="聚光科技｜多层工业 PCBA 单板元器件识别与功能区块手写标注复盘">
+            <img src="assets/fpi_pcba_annotated.jpg" alt="PCBA 元器件识别标注图" loading="lazy">
+            <div class="photo-caption">工业单板元器件识别标注</div>
+          </div>
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_oscilloscope.jpg" data-caption="聚光科技｜普源精电 Rigol 示波器与信号发生器单板测试工位">
+            <img src="assets/fpi_oscilloscope.jpg" alt="Rigol 示波器与信号发生器测试台" loading="lazy">
+            <div class="photo-caption">Rigol 示波器与信号发生器测试台</div>
+          </div>
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_smt_reels.jpg" data-caption="聚光科技｜SMT 贴片料架与电子物料编码规则归类实训（货架编号已脱敏）">
+            <img src="assets/fpi_smt_reels.jpg" alt="SMT 贴片料架与物料管理" loading="lazy">
+            <div class="photo-caption">SMT 贴片料架与物料归类</div>
+          </div>
+          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_pcba_board.jpg" data-caption="聚光科技｜高密度工业控制 PCBA 单板结构与接口实拍">
+            <img src="assets/fpi_pcba_board.jpg" alt="工业控制 PCBA 单板实拍" loading="lazy">
+            <div class="photo-caption">高密度工业控制 PCBA 单板</div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ Projects Bento Section ═══════════════ -->
+  <section class="section" id="projects">
+    <div class="sec-head reveal">
+      <div>
+        <div class="sec-eyebrow">02 / Projects</div>
+        <h2 class="sec-title">核心项目与工程成果</h2>
+        <p class="sec-sub">从机器人仿真端云闭环、嵌入式硬件实物联调，到国家授权结构专利与 AI Agent 效率工具实践。</p>
       </div>
-    </article>
-  </div>
-</section>
+    </div>
 
-<!-- ═══════════════ Projects ═══════════════ -->
-<section class="section" id="projects">
-  <div class="section-label reveal">Projects</div>
-  <h2 class="section-title reveal reveal-delay-1" data-editable data-edit-id="projects-title">项目案例</h2>
-  <p class="section-desc reveal reveal-delay-1" data-editable data-edit-id="projects-desc">
-    涵盖机器人仿真与端云物联网、嵌入式硬件系统、结构设计专利及 AI Agent 工具实践。
-  </p>
+    <div class="projects-grid">
 
-  <div class="projects-list">
-
-    <!-- Project 1: Robotic Arm Sorting -->
-    <div class="project-card reveal">
-      <div class="project-visual">
-        <div class="arch-diagram" aria-label="机械臂融合分拣系统架构示意">
-          <svg viewBox="0 0 380 230" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
+      <!-- Project 1: Robotic Arm Sorting -->
+      <article class="bento-card proj-card reveal">
+        <div class="proj-media">
+          <svg viewBox="0 0 380 212" width="100%" style="max-width:390px;" xmlns="http://www.w3.org/2000/svg" aria-label="机械臂融合分拣系统端云架构图">
             <defs>
-              <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#2D5AE0"/>
+              <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
               </marker>
             </defs>
-            <rect x="8" y="8" width="164" height="214" rx="10" fill="#F5F3EF" stroke="#E8E6E1"/>
-            <text x="20" y="28" font-size="11" font-weight="700" fill="#2D5AE0" font-family="sans-serif">端侧自主执行 (Edge)</text>
+            <rect x="6" y="6" width="166" height="200" rx="12" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
+            <text x="18" y="25" font-size="10.5" font-weight="700" fill="#2563EB" font-family="sans-serif">端侧自主执行 (Edge)</text>
+            <rect x="18" y="36" width="142" height="36" rx="8" fill="var(--surface-subtle)"/>
+            <text x="89" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">多模态融合感知</text>
+            <text x="89" y="65" text-anchor="middle" font-size="8.6" fill="var(--text-muted)" font-family="sans-serif">YOLO 视觉 + 模拟乙醇传感</text>
+            <line x1="89" y1="72" x2="89" y2="88" stroke="#2563EB" stroke-width="1.5" marker-end="url(#arr)"/>
+            <rect x="18" y="90" width="142" height="36" rx="8" fill="var(--surface-subtle)"/>
+            <text x="89" y="106" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">果品分级判定 · 断网自治</text>
+            <text x="89" y="119" text-anchor="middle" font-size="8.6" fill="var(--text-muted)" font-family="sans-serif">异常兜底 · 模块边界清晰</text>
+            <line x1="89" y1="126" x2="89" y2="142" stroke="#2563EB" stroke-width="1.5" marker-end="url(#arr)"/>
+            <rect x="18" y="144" width="142" height="48" rx="8" fill="var(--accent-soft)" stroke="#2563EB"/>
+            <text x="89" y="165" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563EB" font-family="sans-serif">MuJoCo 机械臂仿真</text>
+            <text x="89" y="180" text-anchor="middle" font-size="8.8" fill="#2563EB" font-family="sans-serif">轨迹抓取与分拣执行闭环</text>
 
-            <rect x="20" y="42" width="140" height="36" rx="7" fill="#FFFFFF" stroke="#D8E0F8"/>
-            <text x="90" y="58" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1A1A1A" font-family="sans-serif">多模态感知</text>
-            <text x="90" y="71" text-anchor="middle" font-size="9" fill="#6B6B6B" font-family="sans-serif">YOLO 视觉 + 模拟乙醇信号</text>
+            <line x1="172" y1="78" x2="210" y2="78" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arr)"/>
+            <line x1="210" y1="134" x2="172" y2="134" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arr)"/>
+            <rect x="174" y="91" width="34" height="30" rx="6" fill="#2563EB"/>
+            <text x="191" y="110" text-anchor="middle" font-size="8.8" font-weight="700" fill="#fff" font-family="monospace">MQTT</text>
 
-            <line x1="90" y1="78" x2="90" y2="96" stroke="#2D5AE0" stroke-width="1.5" marker-end="url(#arrow)"/>
-
-            <rect x="20" y="98" width="140" height="36" rx="7" fill="#FFFFFF" stroke="#D8E0F8"/>
-            <text x="90" y="114" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1A1A1A" font-family="sans-serif">分级判定与异常兜底</text>
-            <text x="90" y="127" text-anchor="middle" font-size="9" fill="#6B6B6B" font-family="sans-serif">果品等级决策 · 断网自治</text>
-
-            <line x1="90" y1="134" x2="90" y2="152" stroke="#2D5AE0" stroke-width="1.5" marker-end="url(#arrow)"/>
-
-            <rect x="20" y="154" width="140" height="52" rx="7" fill="#E8EEFB" stroke="#2D5AE0"/>
-            <text x="90" y="175" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E44B8" font-family="sans-serif">MuJoCo 机械臂仿真</text>
-            <text x="90" y="191" text-anchor="middle" font-size="9" fill="#2D5AE0" font-family="sans-serif">轨迹抓取 · 分拣执行闭环</text>
-
-            <!-- MQTT bridge -->
-            <line x1="172" y1="86" x2="212" y2="86" stroke="#2D5AE0" stroke-width="1.6" marker-end="url(#arrow)"/>
-            <line x1="212" y1="142" x2="172" y2="142" stroke="#2D5AE0" stroke-width="1.6" marker-end="url(#arrow)"/>
-            <rect x="175" y="98" width="34" height="32" rx="6" fill="#2D5AE0"/>
-            <text x="192" y="118" text-anchor="middle" font-size="9" font-weight="700" fill="#FFFFFF" font-family="monospace">MQTT</text>
-
-            <!-- Cloud side -->
-            <rect x="214" y="8" width="158" height="214" rx="10" fill="#F5F3EF" stroke="#E8E6E1"/>
-            <text x="226" y="28" font-size="11" font-weight="700" fill="#0F766E" font-family="sans-serif">云端监控与指令 (Cloud)</text>
-
-            <rect x="226" y="42" width="134" height="46" rx="7" fill="#FFFFFF" stroke="#CBE7E1"/>
-            <text x="293" y="61" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1A1A1A" font-family="sans-serif">可靠性通信保障</text>
-            <text x="293" y="76" text-anchor="middle" font-size="9" fill="#6B6B6B" font-family="sans-serif">持久队列 · 事件去重 · 校验</text>
-
-            <rect x="226" y="100" width="134" height="46" rx="7" fill="#FFFFFF" stroke="#CBE7E1"/>
-            <text x="293" y="119" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1A1A1A" font-family="sans-serif">遥测与任务下发</text>
-            <text x="293" y="134" text-anchor="middle" font-size="9" fill="#6B6B6B" font-family="sans-serif">状态反馈 · 远程策略控制</text>
-
-            <rect x="226" y="158" width="134" height="48" rx="7" fill="#E6F4F1" stroke="#0F766E"/>
-            <text x="293" y="178" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0F766E" font-family="sans-serif">监控告警看板</text>
-            <text x="293" y="193" text-anchor="middle" font-size="9" fill="#0F766E" font-family="sans-serif">端云全链路联调验证</text>
+            <rect x="212" y="6" width="162" height="200" rx="12" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
+            <text x="224" y="25" font-size="10.5" font-weight="700" fill="#059669" font-family="sans-serif">云端监控与告警 (Cloud)</text>
+            <rect x="224" y="38" width="138" height="44" rx="8" fill="var(--surface-subtle)"/>
+            <text x="293" y="56" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">容错通信保障</text>
+            <text x="293" y="71" text-anchor="middle" font-size="8.6" fill="var(--text-muted)" font-family="sans-serif">持久队列 · 事件去重 · 校验</text>
+            <rect x="224" y="93" width="138" height="44" rx="8" fill="var(--surface-subtle)"/>
+            <text x="293" y="111" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">遥测与任务下发</text>
+            <text x="293" y="126" text-anchor="middle" font-size="8.6" fill="var(--text-muted)" font-family="sans-serif">状态反馈 · 远程策略控制</text>
+            <rect x="224" y="148" width="138" height="44" rx="8" fill="var(--emerald-soft)" stroke="#059669"/>
+            <text x="293" y="166" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669" font-family="sans-serif">监控告警看板</text>
+            <text x="293" y="181" text-anchor="middle" font-size="8.6" fill="#059669" font-family="sans-serif">本机端云全链路联调验证</text>
           </svg>
         </div>
-        <div class="media-caption">端云协同架构与 MQTT 容错链路示意</div>
-      </div>
-      <div class="project-content">
-        <div class="project-top-row">
-          <div class="project-label" data-editable data-edit-id="proj0-label">机器人 + IoT 原型</div>
-          <div class="project-period">2026.01 - 2026.06 · 作者</div>
-        </div>
-        <div class="project-name" data-editable data-edit-id="proj0-name">机械臂融合分拣系统</div>
-        <div class="project-summary" data-editable data-edit-id="proj0-summary">
-          面向果品分拣场景，设计“端侧自主执行 + 云端监控告警”的物联网原型，基于 MuJoCo 完成机械臂仿真及本机端云链路验证。
-        </div>
-        <div class="project-meta">
-          <div class="project-meta-row">
-            <span class="project-meta-label">方案设计</span>
-            <span class="project-meta-value" data-editable data-edit-id="proj0-design">围绕品质判定、断网作业、远程监控等核心需求，拆解感知、执行、通信及看板功能，明确模块边界、异常处理流程和验收标准。</span>
+        <div class="proj-body">
+          <div>
+            <div class="proj-meta-top">
+              <span class="proj-type">机器人仿真 + IoT 原型</span>
+              <span class="proj-date">2026.01 - 2026.06 · 作者</span>
+            </div>
+            <h3 class="proj-name">机械臂融合分拣系统</h3>
+            <p class="proj-desc">
+              面向果品分拣场景设计“端侧自主执行 + 云端监控告警”物联网原型，基于 <strong>MuJoCo</strong> 完成机械臂仿真及本机端云链路验证。围绕品质判定、断网作业与远程监控拆解模块边界与验收标准；结合 <strong>YOLO 视觉检测</strong>与模拟乙醇信号实现分级判定，通过 <strong>MQTT</strong> 搭建持久队列、事件去重与命令校验容错机制。
+            </p>
           </div>
-          <div class="project-meta-row">
-            <span class="project-meta-label">系统集成</span>
-            <span class="project-meta-value" data-editable data-edit-id="proj0-integration">结合 YOLO 视觉检测与模拟乙醇信号设计分级判定规则，通过 MQTT 实现遥测上报、任务下发与状态反馈；针对断线与重复消息问题，设计持久队列、事件去重与命令校验机制。</span>
+          <div class="tag-row">
+            <span class="tag-pill hl">MuJoCo</span>
+            <span class="tag-pill hl">YOLO 视觉</span>
+            <span class="tag-pill">MQTT 容错</span>
+            <span class="tag-pill">端云协同</span>
+            <span class="tag-pill">Python</span>
           </div>
         </div>
-        <div class="project-stack">
-          <span>MuJoCo</span>
-          <span>YOLO 视觉</span>
-          <span>MQTT</span>
-          <span>端云协同</span>
-          <span>异常容错</span>
-          <span>Python</span>
-        </div>
-      </div>
-    </div>
+      </article>
 
-    <!-- Project 2: Graduation Project -->
-    <div class="project-card reveal">
-      <div class="project-visual">
-        <img src="graduation_project.png" alt="基于单片机的宿舍电器控制系统实物图" class="zoomable" style="max-height:330px;object-fit:contain;">
-        <div class="media-caption">PCB 实物板与 OLED 环境监测实拍（点击查看大图）</div>
-      </div>
-      <div class="project-content">
-        <div class="project-top-row">
-          <div class="project-label" data-editable data-edit-id="proj3-label">本科毕业设计</div>
-          <div class="project-period">2026.02 - 2026.05 · 独立作者</div>
+      <!-- Project 2: STM32 Graduation Project -->
+      <article class="bento-card proj-card reveal">
+        <div class="proj-media">
+          <img src="graduation_project.png" alt="基于 STM32 的宿舍电器控制系统 PCB 实物图" class="lightbox-trigger" data-group="project" data-src="graduation_project.png" data-caption="本科毕业设计｜基于 STM32 的宿舍电器控制系统实物板，OLED 实时显示温湿度、光照强度与烟雾浓度">
         </div>
-        <div class="project-name" data-editable data-edit-id="proj3-name">基于单片机的宿舍电器控制系统</div>
-        <div class="project-summary" data-editable data-edit-id="proj3-summary">
-          采用 STM32 为主控芯片，集成温湿度、烟雾、光敏及红外传感器实现多维环境监测与 OLED 实时显示，并通过 ESP8266 接入机智云 IoT 平台，实现手机端远程监控与自动报警联动逻辑。
-        </div>
-        <div class="project-meta">
-          <div class="project-meta-row">
-            <span class="project-meta-label">痛点场景</span>
-            <span class="project-meta-value">传统宿舍电气设备管理不便、缺乏多维环境监测与安全隐患自动预警</span>
+        <div class="proj-body">
+          <div>
+            <div class="proj-meta-top">
+              <span class="proj-type">本科毕业设计 · 嵌入式硬件</span>
+              <span class="proj-date">2026.02 - 2026.05 · 独立作者</span>
+            </div>
+            <h3 class="proj-name">基于单片机的宿舍电器控制系统</h3>
+            <p class="proj-desc">
+              以 <strong>STM32</strong> 为主控芯片，集成温湿度、烟雾、光敏及红外传感器实现多维环境监测与 <strong>OLED</strong> 实时显示，通过 <strong>ESP8266</strong> 接入机智云 IoT 平台实现手机端远程控制与自动报警联动。独立覆盖硬件选型、焊板搭建、I²C/单总线驱动编程与软硬件联调全流程。
+            </p>
           </div>
-          <div class="project-meta-row">
-            <span class="project-meta-label">工程覆盖</span>
-            <span class="project-meta-value">独立完成元器件选型、硬件焊板搭建、传感器协议（I²C / 单总线）驱动编写、云端接入与软硬件联调全过程</span>
+          <div class="tag-row">
+            <span class="tag-pill hl">STM32</span>
+            <span class="tag-pill hl">ESP8266 / 机智云</span>
+            <span class="tag-pill">I²C / 单总线</span>
+            <span class="tag-pill">PCB 联调</span>
+            <span class="tag-pill">嵌入式 C</span>
           </div>
         </div>
-        <div class="project-stack">
-          <span>STM32</span>
-          <span>ESP8266</span>
-          <span>机智云 IoT</span>
-          <span>I²C / 单总线</span>
-          <span>OLED 实时显示</span>
-          <span>嵌入式 C</span>
-        </div>
-      </div>
-    </div>
+      </article>
 
-    <!-- Project 3: Utility Model Patent -->
-    <div class="project-card reveal">
-      <div class="project-visual">
-        <img src="doc_img_2.png" alt="专利结构建模图" class="zoomable" style="max-height:175px;background:#fff;padding:6px;">
-        <img src="patent_certificate_full.png" alt="实用新型专利证书" class="zoomable" style="max-height:165px;">
-        <div class="media-caption">结构设计图与国家知识产权局授权证书（点击查看大图）</div>
-      </div>
-      <div class="project-content">
-        <div class="project-top-row">
-          <div class="project-label" data-editable data-edit-id="proj1-label">实用新型专利 · 已授权</div>
-          <div class="project-period">2023.11 - 2024.10（2025.09 授权）</div>
+      <!-- Project 3: Utility Model Patent -->
+      <article class="bento-card proj-card reveal">
+        <div class="proj-media">
+          <img src="doc_img_2.png" alt="农机起拔装置结构建模图" class="lightbox-trigger" data-group="project" data-src="doc_img_2.png" data-caption="国家实用新型专利（ZL 2024 2 2632739.6）｜螺纹调节组件与一键脱附吸盘结构设计图" style="background:#fff;padding:6px;">
+          <img src="patent_certificate_full.png" alt="国家实用新型专利授权证书" class="lightbox-trigger" data-group="project" data-src="patent_certificate_full.png" data-caption="国家知识产权局授权证书｜一种用于农业机械的起拔装置（ZL 2024 2 2632739.6，2025.09 授权）">
         </div>
-        <div class="project-name" data-editable data-edit-id="proj1-name">一种用于农业机械的起拔装置</div>
-        <div class="project-summary" data-editable data-edit-id="proj1-summary">
-          针对农用机械维修中起拔器高度不可调、底座易留磕痕、吸盘难脱离等问题，设计可调节高度、带缓冲橡胶底座与一键脱附机构的起拔装置。
-        </div>
-        <div class="project-meta">
-          <div class="project-meta-row">
-            <span class="project-meta-label">核心职责</span>
-            <span class="project-meta-value" data-editable data-edit-id="proj1-problem">第三发明人；深度负责螺纹调节组件与吸盘脱离机构的方案设计与参数验证，优化低位适配逻辑以适配不同凹陷车身。</span>
+        <div class="proj-body">
+          <div>
+            <div class="proj-meta-top">
+              <span class="proj-type">国家实用新型专利 · 已授权</span>
+              <span class="proj-date">2023.11 - 2024.10（2025.09 授权）</span>
+            </div>
+            <h3 class="proj-name">一种用于农业机械的起拔装置</h3>
+            <p class="proj-desc">
+              第三发明人（专利号 <strong>ZL 2024 2 2632739.6</strong>，公告号 CN 223313909 U）。深度负责螺纹调节组件与吸盘脱离机构的方案设计与参数验证，优化低位适配逻辑以兼容不同凹陷车身；创新吸盘一键脱落机制提升维修效率，橡胶缓冲底座消除接触留痕并降低安装强度。
+            </p>
           </div>
-          <div class="project-meta-row">
-            <span class="project-meta-label">创新成果</span>
-            <span class="project-meta-value">创新吸盘一键脱落机制提升操作效率，橡胶底座消除接触留痕并降低安装强度；获授权专利号 <strong>ZL 2024 2 2632739.6</strong>（公告号 CN 223313909 U）。</span>
+          <div class="tag-row">
+            <span class="tag-pill hl">ZL 2024 2 2632739.6</span>
+            <span class="tag-pill">SolidWorks / CAD</span>
+            <span class="tag-pill">结构设计</span>
+            <span class="tag-pill">参数验证</span>
           </div>
         </div>
-        <div class="project-stack">
-          <span>结构设计</span>
-          <span>SolidWorks / CAD</span>
-          <span>参数验证</span>
-          <span>专利号 ZL 2024 2 2632739.6</span>
-        </div>
-      </div>
-    </div>
+      </article>
 
-    <!-- Project 4: Open Source AI Workflow -->
-    <div class="project-card reveal">
-      <div class="project-visual">
-        <div class="arch-diagram" aria-label="AI Agent 工程实践">
-          <svg viewBox="0 0 380 185" width="100%" xmlns="http://www.w3.org/2000/svg" style="display:block;">
-            <rect x="10" y="12" width="360" height="44" rx="8" fill="#E8EEFB" stroke="#2D5AE0"/>
-            <text x="190" y="31" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1E44B8" font-family="sans-serif">Resume Crafter · 7 模块 AI 简历分析 Skill</text>
-            <text x="190" y="46" text-anchor="middle" font-size="9.5" fill="#2D5AE0" font-family="monospace">github.com/zhhan0311/resume-crafter</text>
-
-            <rect x="10" y="72" width="112" height="46" rx="7" fill="#F5F3EF" stroke="#E8E6E1"/>
-            <text x="66" y="92" text-anchor="middle" font-size="10" font-weight="700" fill="#1A1A1A" font-family="sans-serif">岗位与技能映射</text>
-            <text x="66" y="107" text-anchor="middle" font-size="8.5" fill="#6B6B6B" font-family="sans-serif">Role & Skills Matrix</text>
-
-            <rect x="134" y="72" width="112" height="46" rx="7" fill="#F5F3EF" stroke="#E8E6E1"/>
-            <text x="190" y="92" text-anchor="middle" font-size="10" font-weight="700" fill="#1A1A1A" font-family="sans-serif">JD 差距分析</text>
-            <text x="190" y="107" text-anchor="middle" font-size="8.5" fill="#6B6B6B" font-family="sans-serif">Gap Analyzer</text>
-
-            <rect x="258" y="72" width="112" height="46" rx="7" fill="#F5F3EF" stroke="#E8E6E1"/>
-            <text x="314" y="92" text-anchor="middle" font-size="10" font-weight="700" fill="#1A1A1A" font-family="sans-serif">事实约束重写</text>
-            <text x="314" y="107" text-anchor="middle" font-size="8.5" fill="#6B6B6B" font-family="sans-serif">Action + Quantified</text>
-
-            <rect x="10" y="132" width="360" height="40" rx="8" fill="#E6F4F1" stroke="#0F766E"/>
-            <text x="190" y="156" text-anchor="middle" font-size="10" font-weight="600" fill="#0F766E" font-family="sans-serif">熟练运用 Codex / WorkBuddy / Figma + Agent 落地效率工作流</text>
+      <!-- Project 4: AI Agent Workflow & Open Source -->
+      <article class="bento-card proj-card reveal">
+        <div class="proj-media">
+          <svg viewBox="0 0 380 190" width="100%" style="max-width:390px;" xmlns="http://www.w3.org/2000/svg" aria-label="AI Agent 自动化工作流">
+            <rect x="8" y="10" width="364" height="48" rx="10" fill="var(--accent-soft)" stroke="#2563EB"/>
+            <text x="190" y="31" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563EB" font-family="sans-serif">AI Agent 工程化与自动复盘工作流</text>
+            <text x="190" y="48" text-anchor="middle" font-size="9.2" fill="#2563EB" font-family="monospace">Codex · WorkBuddy · Figma + Agent · Resume Crafter</text>
+            <rect x="8" y="72" width="114" height="52" rx="9" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
+            <text x="65" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">多工作区聚合</text>
+            <text x="65" y="110" text-anchor="middle" font-size="8.4" fill="var(--text-muted)" font-family="sans-serif">定时扫描与去重</text>
+            <rect x="133" y="72" width="114" height="52" rx="9" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
+            <text x="190" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">245 项脚本校验</text>
+            <text x="190" y="110" text-anchor="middle" font-size="8.4" fill="var(--text-muted)" font-family="sans-serif">自动核对 · 0 失败</text>
+            <rect x="258" y="72" width="114" height="52" rx="9" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
+            <text x="315" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">7 模块简历 Skill</text>
+            <text x="315" y="110" text-anchor="middle" font-size="8.4" fill="var(--text-muted)" font-family="sans-serif">JD 差距 + 事实约束</text>
+            <rect x="8" y="138" width="364" height="40" rx="9" fill="var(--emerald-soft)" stroke="#059669"/>
+            <text x="190" y="162" text-anchor="middle" font-size="10" font-weight="700" fill="#059669" font-family="sans-serif">累计沉淀 30+ 篇工程知识记录 · 持续迭代自动化复盘流 v1.4</text>
           </svg>
         </div>
-      </div>
-      <div class="project-content">
-        <div class="project-top-row">
-          <div class="project-label">AI Agent 工程实践</div>
-          <div class="project-period">GitHub 开源项目</div>
+        <div class="proj-body">
+          <div>
+            <div class="proj-meta-top">
+              <span class="proj-type">AI Agent 提效 & 开源项目</span>
+              <span class="proj-date">2026 · 持续迭代</span>
+            </div>
+            <h3 class="proj-name">Resume Crafter & 工程知识自动化流</h3>
+            <p class="proj-desc">
+              熟练运用 <strong>Codex、WorkBuddy、Figma + Agent</strong> 打造可复用效率流：开源 7 模块简历优化 Skill（`resume-crafter`），并在智驾实习中落地报告取数校验脚本（245 项校验零失败）及每周定时复盘工作流，实现事实约束下的高质量文档沉淀。
+            </p>
+          </div>
+          <div>
+            <div class="tag-row">
+              <span class="tag-pill hl">Codex / WorkBuddy</span>
+              <span class="tag-pill">工作流自动化</span>
+              <span class="tag-pill">Agent Skill</span>
+              <span class="tag-pill">Figma + Agent</span>
+            </div>
+            <a href="https://github.com/zhhan0311/resume-crafter" target="_blank" rel="noopener noreferrer" class="proj-link">
+              查看 GitHub 开源仓库 →
+            </a>
+          </div>
         </div>
-        <div class="project-name">Resume Crafter & 自动化工作流</div>
-        <div class="project-summary">
-          基于 Codex、WorkBuddy 等 AI Agent 工具构建结构化多模块 Skill（含提示词编排、输出模板与事实防幻觉约束），并将自动化思维迁移至实习中的重复报告工作流与个人主页建设。
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════ Visual Engineering Proof Gallery ═══════════════ -->
+  <section class="section" id="gallery">
+    <div class="sec-head reveal">
+      <div>
+        <div class="sec-eyebrow">03 / Visual Proof</div>
+        <h2 class="sec-title">一线工程实拍图库</h2>
+        <p class="sec-sub">所有敏感屏幕、证件号、工号与内部型号均已完成脱敏打码处理，点击任意照片可全屏切换浏览。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="筛选实拍图库">
+        <button class="filter-btn active" data-gallery-filter="all">全部 (12)</button>
+        <button class="filter-btn" data-gallery-filter="adas">智驾台架</button>
+        <button class="filter-btn" data-gallery-filter="hardware">硬件与产线</button>
+        <button class="filter-btn" data-gallery-filter="quality">质量体系</button>
+        <button class="filter-btn" data-gallery-filter="project">项目与专利</button>
+      </div>
+    </div>
+
+    <div class="gallery-grid reveal">
+      <div class="gallery-item lightbox-trigger" data-gcat="adas" data-src="assets/ft_bench_can.jpg" data-caption="福瑞泰克｜PEAK PCAN-USB X6 多通道 CAN 诊断台架联调（已脱敏）">
+        <span class="gallery-tag">智驾台架</span>
+        <img src="assets/ft_bench_can.jpg" alt="PCAN CAN 诊断台架" loading="lazy">
+        <div class="photo-caption">PCAN-USB X6 智驾 CAN 诊断台架</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="adas" data-src="assets/ft_workstation.jpg" data-caption="福瑞泰克｜多屏工程工作站与需求梳理复盘（已脱敏）">
+        <span class="gallery-tag">智驾台架</span>
+        <img src="assets/ft_workstation.jpg" alt="智驾多屏工作站" loading="lazy">
+        <div class="photo-caption">多屏工作站与矩阵比对</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="adas" data-src="assets/ft_ecu_closeup.jpg" data-caption="福瑞泰克｜智驾雷达/域控硬件模块与 CAN 线束调试特写（已脱敏）">
+        <span class="gallery-tag">智驾台架</span>
+        <img src="assets/ft_ecu_closeup.jpg" alt="智驾硬件模块特写" loading="lazy">
+        <div class="photo-caption">智驾硬件模块与线束调试</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="adas" data-src="assets/ft_samples.jpg" data-caption="福瑞泰克｜多版本智驾样件与测试线束管理">
+        <span class="gallery-tag">智驾台架</span>
+        <img src="assets/ft_samples.jpg" alt="智驾硬件样件盒" loading="lazy">
+        <div class="photo-caption">智驾硬件样件管理</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="quality" data-src="assets/hikvision_ezviz.jpg" data-caption="海康威视 · 萤石网络｜硬件质量运营部测试工程师入职界面（证件号与资产号已脱敏）">
+        <span class="gallery-tag">质量体系</span>
+        <img src="assets/hikvision_ezviz.jpg" alt="海康威视萤石网络质量运营部" loading="lazy">
+        <div class="photo-caption">海康萤石 · 硬件质量运营部</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_badge.jpg" data-caption="聚光科技｜供应链中心实习工牌（工号已脱敏）">
+        <span class="gallery-tag">硬件与产线</span>
+        <img src="assets/fpi_badge.jpg" alt="聚光科技供应链中心工牌" loading="lazy">
+        <div class="photo-caption">聚光科技 · 供应链中心工牌</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_test_fixture.jpg" data-caption="聚光科技｜PCBA 自动工装测试治具实操（内部型号已脱敏）">
+        <span class="gallery-tag">硬件与产线</span>
+        <img src="assets/fpi_test_fixture.jpg" alt="PCBA 自动工装测试治具" loading="lazy">
+        <div class="photo-caption">PCBA 自动工装测试治具</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_pcba_annotated.jpg" data-caption="聚光科技｜多层工业 PCBA 单板元器件识别标注学习">
+        <span class="gallery-tag">硬件与产线</span>
+        <img src="assets/fpi_pcba_annotated.jpg" alt="PCBA 元器件标注图" loading="lazy">
+        <div class="photo-caption">PCBA 元器件识别标注</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_oscilloscope.jpg" data-caption="聚光科技｜Rigol 示波器与信号发生器单板测试台">
+        <span class="gallery-tag">硬件与产线</span>
+        <img src="assets/fpi_oscilloscope.jpg" alt="示波器测试台" loading="lazy">
+        <div class="photo-caption">Rigol 示波器与信号发生器</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_smt_reels.jpg" data-caption="聚光科技｜SMT 贴片料架与电子物料归类（货架码已脱敏）">
+        <span class="gallery-tag">硬件与产线</span>
+        <img src="assets/fpi_smt_reels.jpg" alt="SMT 贴片料架" loading="lazy">
+        <div class="photo-caption">SMT 贴片料架与物料编码</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="project" data-src="graduation_project.png" data-caption="本科毕业设计｜基于 STM32 的宿舍电器控制系统实物板">
+        <span class="gallery-tag">项目与专利</span>
+        <img src="graduation_project.png" alt="STM32 毕业设计实物板" loading="lazy">
+        <div class="photo-caption">STM32 毕业设计 PCB 实物</div>
+      </div>
+      <div class="gallery-item lightbox-trigger" data-gcat="project" data-src="patent_certificate_full.png" data-caption="国家实用新型专利授权证书（ZL 2024 2 2632739.6）">
+        <span class="gallery-tag">项目与专利</span>
+        <img src="patent_certificate_full.png" alt="实用新型专利证书" loading="lazy">
+        <div class="photo-caption">国家实用新型专利授权证书</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ Education & Skills Bento ═══════════════ -->
+  <section class="section" id="education">
+    <div class="sec-head reveal">
+      <div>
+        <div class="sec-eyebrow">04 / Education & Skills</div>
+        <h2 class="sec-title">教育背景与专业技能栈</h2>
+      </div>
+    </div>
+
+    <div class="edu-skills-grid">
+      <!-- Master -->
+      <div class="bento-card tile-edu reveal">
+        <div class="edu-head">
+          <div>
+            <span class="edu-school">华东理工大学</span>
+            <span class="edu-pill">211</span>
+            <span class="edu-pill">双一流</span>
+            <span class="edu-pill">硕士</span>
+          </div>
+          <span class="period-badge">2026.09 - 2029.06</span>
         </div>
-        <div class="project-stack">
-          <span>Codex</span>
-          <span>WorkBuddy</span>
-          <span>Agent Skill</span>
-          <span>Figma + Agent</span>
-          <span>工作流自动化</span>
+        <div class="edu-sub">新一代电子信息技术（电子信息）</div>
+        <p class="edu-text">
+          就读于<strong>精密智能运动控制与检测实验室</strong>，研究方向为以软硬结合为主的<strong>机械臂、机器狗 + AI</strong> 智能控制与检测系统。
+        </p>
+        <div class="tag-row">
+          <span class="tag-pill hl">机械臂 / 机器狗 + AI</span>
+          <span class="tag-pill">MuJoCo / ManiSkill3 / PyBullet</span>
+          <span class="tag-pill">ROS2 / Linux</span>
         </div>
-        <a href="https://github.com/zhhan0311/resume-crafter" target="_blank" rel="noopener noreferrer" class="project-link">
-          访问 GitHub 仓库 →
-        </a>
+      </div>
+
+      <!-- Bachelor -->
+      <div class="bento-card tile-edu reveal">
+        <div class="edu-head">
+          <div>
+            <span class="edu-school">河南大学</span>
+            <span class="edu-pill">双一流</span>
+            <span class="edu-pill">本科</span>
+          </div>
+          <span class="period-badge">2022.09 - 2026.06</span>
+        </div>
+        <div class="edu-sub">测控技术与仪器 · GPA 3.3（专业排名 30/100）</div>
+        <p class="edu-text">
+          系统修读电子电路、自动控制、传感器与嵌入式核心课程，具备扎实的硬件原理分析与工程实验能力。
+        </p>
+        <div class="tag-row">
+          <span class="tag-pill hl">电气与电子线路 93</span>
+          <span class="tag-pill hl">数字电子技术 90</span>
+          <span class="tag-pill">现代控制 86</span>
+          <span class="tag-pill">AI 嵌入式系统</span>
+          <span class="tag-pill">物联网工程</span>
+        </div>
+      </div>
+
+      <!-- Skill 1 -->
+      <div class="bento-card tile-skill reveal">
+        <div class="skill-icon-row"><span class="skill-cat">Hardware & Supply Chain</span></div>
+        <h3 class="skill-title">硬件电路、结构与供应链选型</h3>
+        <p class="skill-desc">使用立创 EDA 完成原理图绘制与多层 PCB 布线，SolidWorks 进行 3D 建模；熟悉 DC-DC/核心器件选型矩阵、BOM 降本与 PCBA 产线测试仪器。</p>
+        <div class="tag-row">
+          <span class="tag-pill hl">立创 EDA / PCB</span>
+          <span class="tag-pill hl">SolidWorks 3D</span>
+          <span class="tag-pill">BOM 降本分析</span>
+          <span class="tag-pill">Sourcing 全流程</span>
+          <span class="tag-pill">示波器 / 万用表</span>
+        </div>
+      </div>
+
+      <!-- Skill 2 -->
+      <div class="bento-card tile-skill reveal">
+        <div class="skill-icon-row"><span class="skill-cat">ADAS, Robotics & Embedded</span></div>
+        <h3 class="skill-title">智驾系统、机器人仿真与嵌入式</h3>
+        <p class="skill-desc">掌握 J1939 CAN 矩阵与 DBC 解析、UDS 诊断（DID/DTC）、AEB/LCC 功能逻辑；熟悉 MuJoCo、ManiSkill3、PyBullet、MATLAB 及 STM32/MQTT 开发。</p>
+        <div class="tag-row">
+          <span class="tag-pill hl">CAN / DBC / UDS</span>
+          <span class="tag-pill hl">MuJoCo / PyBullet</span>
+          <span class="tag-pill">ManiSkill3 / MATLAB</span>
+          <span class="tag-pill">STM32 / ROS2 / Linux</span>
+        </div>
+      </div>
+
+      <!-- Skill 3 -->
+      <div class="bento-card tile-skill reveal">
+        <div class="skill-icon-row"><span class="skill-cat">Product & Cross-Team Delivery</span></div>
+        <h3 class="skill-title">需求定义、跨团队协同与售前转化</h3>
+        <p class="skill-desc">擅长从杂乱业务数据中提炼 OEM 与用户真实诉求，拉通系统/软件/测试/硬件四方口径推动闭环，具备客户侧方案讲解与跨角色目标对齐能力。</p>
+        <div class="tag-row">
+          <span class="tag-pill hl">OEM 需求定义</span>
+          <span class="tag-pill hl">四方跨团队协同</span>
+          <span class="tag-pill">现象-层次-证据归因</span>
+          <span class="tag-pill">三源交叉核对</span>
+        </div>
+      </div>
+
+      <!-- Skill 4 -->
+      <div class="bento-card tile-skill reveal">
+        <div class="skill-icon-row"><span class="skill-cat">Programming, AI Agent & English</span></div>
+        <h3 class="skill-title">编程脚本、AI Agent 提效与外语</h3>
+        <p class="skill-desc">掌握 Python 编程与数据核对脚本开发；熟练使用 Codex、WorkBuddy 与 Figma + Agent 构建自动化工作流；英语 CET-4、考研英语 72。</p>
+        <div class="tag-row">
+          <span class="tag-pill hl">Python</span>
+          <span class="tag-pill hl">Codex / WorkBuddy</span>
+          <span class="tag-pill">Figma + Agent</span>
+          <span class="tag-pill">CET-4</span>
+          <span class="tag-pill hl">考研英语 72</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ Honors & Campus Experience ═══════════════ -->
+  <section class="section" id="honors">
+    <div class="sec-head reveal">
+      <div>
+        <div class="sec-eyebrow">05 / Honors & Leadership</div>
+        <h2 class="sec-title">荣誉奖励与校园领导力</h2>
       </div>
     </div>
 
-  </div>
-</section>
+    <div class="honors-campus-grid">
+      <div class="bento-card honors-card reveal">
+        <h3 style="font-size:1.1rem;font-weight:800;">🏆 奖项与认证</h3>
+        <div class="honors-list">
+          <div class="honor-item">
+            <div class="honor-badge">国家级学科竞赛</div>
+            <div class="honor-name">“华为杯”全国大学生数学建模竞赛</div>
+            <div class="honor-sub">国家级三等奖</div>
+          </div>
+          <div class="honor-item">
+            <div class="honor-badge">国家知识产权</div>
+            <div class="honor-name">国家实用新型专利（第三发明人）</div>
+            <div class="honor-sub">ZL 2024 2 2632739.6 · 2025.09 授权</div>
+          </div>
+          <div class="honor-item">
+            <div class="honor-badge">省级学科竞赛</div>
+            <div class="honor-name">全国大学生数学竞赛</div>
+            <div class="honor-sub">省级三等奖</div>
+          </div>
+          <div class="honor-item">
+            <div class="honor-badge">体育特长认证</div>
+            <div class="honor-name">跆拳道国家二级运动员</div>
+            <div class="honor-sub">长期系统训练 · 强自律与抗压</div>
+          </div>
+          <div class="honor-item">
+            <div class="honor-badge">学业表彰</div>
+            <div class="honor-name">河南大学单项奖学金</div>
+            <div class="honor-sub">本科校级奖学金</div>
+          </div>
+          <div class="honor-item">
+            <div class="honor-badge">学生骨干</div>
+            <div class="honor-name">优秀班干部 & 优秀团员</div>
+            <div class="honor-sub">校级综合表彰</div>
+          </div>
+        </div>
+      </div>
 
-<!-- ═══════════════ Skills ═══════════════ -->
-<section class="section" id="skills">
-  <div class="section-label reveal">Capabilities</div>
-  <h2 class="section-title reveal reveal-delay-1" data-editable data-edit-id="skills-title">专业技能与核心能力</h2>
-  <p class="section-desc reveal reveal-delay-1" data-editable data-edit-id="skills-desc">
-    兼顾硬件底层工程能力、系统仿真工具链、跨团队需求推进与 AI 提效实践。
-  </p>
-  <div class="skills-grid">
-    <div class="skill-card reveal">
-      <div class="skill-category">Hardware & CAD</div>
-      <div class="skill-name">硬件电路与结构设计</div>
-      <div class="skill-desc">具备硬件原理层面的产品方案评估能力；可使用立创 EDA 完成原理图绘制与多层 PCB 布线，使用 SolidWorks 进行 3D 结构建模，熟悉 PCBA 测试仪器与生产工艺。</div>
-      <div class="skill-tags">
-        <span class="skill-tag accent">立创 EDA</span>
-        <span class="skill-tag">多层 PCB 布线</span>
-        <span class="skill-tag accent">SolidWorks 3D</span>
-        <span class="skill-tag">传感器与信号处理</span>
-        <span class="skill-tag">示波器 / 万用表</span>
+      <div class="bento-card campus-card reveal">
+        <h3 style="font-size:1.1rem;font-weight:800;">🎓 校园经历（河南大学）</h3>
+        <div class="timeline">
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-time">本科 · 两年任期</div>
+            <div class="tl-role">年级团支书</div>
+            <div class="tl-desc">连续两年统筹年级团务与思想建设，对接多班级事务与节点推进，培养了出色的组织统筹与多角色协同能力。</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-time">本科 · 大二</div>
+            <div class="tl-role">校党委宣传部 · 组长</div>
+            <div class="tl-desc">负责<strong>新部员培训指导、内容策划、视频拍摄</strong>，并组织各部长与校外商家开展公关联系、活动策划及成本谈判；任内将<strong>“河南大学”官方抖音账号全网粉丝做到 50w+</strong>。</div>
+          </div>
+          <div class="tl-item">
+            <div class="tl-dot"></div>
+            <div class="tl-time">本科 · 大一</div>
+            <div class="tl-role">校党委宣传部 · 成员</div>
+            <div class="tl-desc">参与学校官方抖音及微信公众号运营，承担招生宣传、舆情处理及宣传视频策划拍摄，积累扎实的摄影摄像与新媒体运营经验。</div>
+          </div>
+        </div>
       </div>
     </div>
+  </section>
 
-    <div class="skill-card reveal reveal-delay-1">
-      <div class="skill-category">Robotics & Embedded</div>
-      <div class="skill-name">机器人仿真与嵌入式系统</div>
-      <div class="skill-desc">熟悉多款主流机器人物理仿真平台与数值建模工具；具备 STM32 嵌入式外设开发、IoT 端云通信及车载 CAN / DBC 协议分析能力。</div>
-      <div class="skill-tags">
-        <span class="skill-tag accent">MuJoCo</span>
-        <span class="skill-tag accent">ManiSkill3</span>
-        <span class="skill-tag accent">PyBullet</span>
-        <span class="skill-tag">MATLAB</span>
-        <span class="skill-tag">Linux / ROS2</span>
-        <span class="skill-tag">STM32 / MQTT</span>
-        <span class="skill-tag">CAN / DBC</span>
+  <!-- ═══════════════ Contact Banner ═══════════════ -->
+  <section id="contact" class="reveal">
+    <div class="bento-card contact-card">
+      <h2>期待与你一起把好产品落地</h2>
+      <p>
+        开放 <strong>硬件产品 · 技术支持 · 解决方案 · 售前工程师</strong> 方向交流与面试机会，欢迎随时通过邮件、电话或 GitHub 联系我。
+      </p>
+      <div class="contact-actions">
+        <a href="resume.html" class="btn-primary">📄 打开 A4 简历 / 导出 PDF</a>
+        <a href="mailto:m19293630420@163.com" class="btn-ghost">✉️ m19293630420@163.com</a>
+        <a href="tel:19293630420" class="btn-ghost">📞 19293630420</a>
+        <a href="https://github.com/zhhan0311" target="_blank" rel="noopener noreferrer" class="btn-ghost">💻 GitHub · zhhan0311</a>
       </div>
     </div>
+  </section>
 
-    <div class="skill-card reveal reveal-delay-2">
-      <div class="skill-category">Product & Supply Chain</div>
-      <div class="skill-name">需求定义与供应链落地</div>
-      <div class="skill-desc">具备从 OEM/用户需求洞察到跨团队四方（系统/软件/测试/硬件）目标对齐的推进力，掌握元器件选型评估矩阵、国产化替代分析与 Sourcing 全流程。</div>
-      <div class="skill-tags">
-        <span class="skill-tag accent">OEM 需求定义</span>
-        <span class="skill-tag accent">Sourcing 降本</span>
-        <span class="skill-tag">BOM 成本分析</span>
-        <span class="skill-tag">跨部门协同</span>
-        <span class="skill-tag">问题单闭环</span>
-      </div>
-    </div>
+</main>
 
-    <div class="skill-card reveal reveal-delay-3">
-      <div class="skill-category">Code, AI & Language</div>
-      <div class="skill-name">编程开发、AI Agent 与外语</div>
-      <div class="skill-desc">掌握 Python 编程与数据分析，熟练运用 Codex、WorkBuddy 等 Agent 工具及 Figma 实现高效设计与工作流自动化；具备良好中英文技术阅读与沟通能力。</div>
-      <div class="skill-tags">
-        <span class="skill-tag accent">Python</span>
-        <span class="skill-tag accent">Codex / WorkBuddy</span>
-        <span class="skill-tag">Figma + Agent</span>
-        <span class="skill-tag">CET-4</span>
-        <span class="skill-tag accent">考研英语 72</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ Awards ═══════════════ -->
-<section class="section" id="awards">
-  <div class="section-label reveal">Awards & Honors</div>
-  <h2 class="section-title reveal reveal-delay-1" data-editable data-edit-id="awards-title">荣誉奖励</h2>
-  <div class="awards-grid">
-    <div class="skill-card reveal">
-      <div class="skill-category">国家级竞赛</div>
-      <div class="skill-name">“华为杯”全国大学生数学建模竞赛</div>
-      <div class="skill-desc">面向复杂工程与数据问题的数学建模、算法求解与论文撰写。</div>
-      <div class="skill-tags"><span class="skill-tag accent">国家级三等奖</span></div>
-    </div>
-
-    <div class="skill-card reveal reveal-delay-1">
-      <div class="skill-category">知识产权</div>
-      <div class="skill-name">国家实用新型专利</div>
-      <div class="skill-desc">一种用于农业机械的起拔装置，第三发明人，2025 年 9 月获国家知识产权局授权。</div>
-      <div class="skill-tags"><span class="skill-tag accent">ZL 2024 2 2632739.6</span></div>
-    </div>
-
-    <div class="skill-card reveal reveal-delay-2">
-      <div class="skill-category">学科竞赛</div>
-      <div class="skill-name">全国大学生数学竞赛</div>
-      <div class="skill-desc">扎实的数理基础、逻辑推理与定量分析能力验证。</div>
-      <div class="skill-tags"><span class="skill-tag accent">省级三等奖</span></div>
-    </div>
-
-    <div class="skill-card reveal">
-      <div class="skill-category">体育特长</div>
-      <div class="skill-name">跆拳道国家二级运动员</div>
-      <div class="skill-desc">长期系统训练铸就高度自律、抗压能力与目标执行力。</div>
-      <div class="skill-tags"><span class="skill-tag">国家二级运动员</span></div>
-    </div>
-
-    <div class="skill-card reveal reveal-delay-1">
-      <div class="skill-category">学业荣誉</div>
-      <div class="skill-name">河南大学单项奖学金</div>
-      <div class="skill-desc">本科期间综合表现突出，获得校级奖学金表彰。</div>
-      <div class="skill-tags"><span class="skill-tag">校级奖学金</span></div>
-    </div>
-
-    <div class="skill-card reveal reveal-delay-2">
-      <div class="skill-category">学生骨干</div>
-      <div class="skill-name">优秀班干部 & 优秀团员</div>
-      <div class="skill-desc">担任两年年级团支书及校党委宣传部骨干，获校级综合荣誉认可。</div>
-      <div class="skill-tags"><span class="skill-tag">校级荣誉</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ Campus Experience ═══════════════ -->
-<section class="section" id="experience">
-  <div class="section-label reveal">Campus Leadership</div>
-  <h2 class="section-title reveal reveal-delay-1" data-editable data-edit-id="exp-title">校园经历</h2>
-  <p class="section-desc reveal reveal-delay-1">
-    从一线内容执行到团队管理、商务公关与年级组织统筹，锻炼出强沟通协调力与大型活动推动力。
-  </p>
-  <div class="timeline reveal reveal-delay-2">
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-period">本科 · 两年任期</div>
-      <div class="timeline-title">年级团支书</div>
-      <div class="timeline-org">河南大学</div>
-      <div class="timeline-desc" data-editable data-edit-id="exp1-desc">
-        连续两年担任年级团支书，统筹年级团务组织与思想建设工作，协调多班级通知落地与日常事务对接，具备出色的多角色协作与目标对齐能力。
-      </div>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-period">本科 · 大二</div>
-      <div class="timeline-title">校党委宣传部 · 组长</div>
-      <div class="timeline-org">河南大学</div>
-      <div class="timeline-desc" data-editable data-edit-id="exp2-desc">
-        晋升为组长，主要负责<strong>新部员培训指导、内容策划与视频拍摄</strong>；组织各部长对接校外商家开展公关联系、活动策划与成本谈判。任内推动<strong>“河南大学”官方抖音账号全网粉丝突破 50w+</strong>。
-      </div>
-    </div>
-    <div class="timeline-item">
-      <div class="timeline-dot"></div>
-      <div class="timeline-period">本科 · 大一</div>
-      <div class="timeline-title">校党委宣传部 · 成员</div>
-      <div class="timeline-org">河南大学</div>
-      <div class="timeline-desc" data-editable data-edit-id="exp3-desc">
-        深度参与河南大学官方抖音及微信公众号日常运营，负责学校宣传招生内容制作与舆情处理，参与多支校级宣传视频策划及拍摄，积累了扎实的<strong>摄影摄像能力</strong>与<strong>新媒体运营经验</strong>。
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════ Contact ═══════════════ -->
-<section class="contact-section" id="contact">
-  <div class="section-label reveal">Contact</div>
-  <h2 class="section-title reveal reveal-delay-1" data-editable data-edit-id="contact-title">期待与你交流</h2>
-  <p class="section-desc reveal reveal-delay-1" data-editable data-edit-id="contact-desc">
-    开放<strong>硬件产品、技术支持、解决方案、售前工程师</strong>等方向的实习与校招机会，欢迎随时联系。
-  </p>
-  <div class="contact-links reveal reveal-delay-2">
-    <a href="resume.html" class="contact-link primary">📄 查看 / 导出 PDF 简历</a>
-    <a href="mailto:m19293630420@163.com" class="contact-link" data-editable data-edit-id="contact-email">
-      ✉️ m19293630420@163.com
-    </a>
-    <a href="tel:19293630420" class="contact-link" data-editable data-edit-id="contact-phone">
-      📞 19293630420
-    </a>
-    <a href="https://github.com/zhhan0311" target="_blank" rel="noopener noreferrer" class="contact-link">
-      💻 GitHub · zhhan0311
-    </a>
-  </div>
-</section>
-
-<!-- ═══════════════ Footer ═══════════════ -->
 <footer class="footer">
-  <p data-editable data-edit-id="footer">© 2026 张涵 · 华东理工大学 · 杭州市</p>
+  <p>© 2026 张涵 · 华东理工大学 · 杭州市 · 展示图片中的个人隐私及公司敏感信息均已脱敏处理</p>
 </footer>
 
-<!-- ═══════════════ Image Lightbox ═══════════════ -->
-<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片预览">
-  <button class="lightbox-close" id="lightboxClose" aria-label="关闭预览">×</button>
-  <img id="lightboxImg" src="" alt="放大预览">
+<!-- ═══════════════ Fullscreen Lightbox ═══════════════ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
+  <button class="lb-btn lb-close" id="lbClose" aria-label="关闭">×</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="上一张">‹</button>
+  <div class="lightbox-stage">
+    <img id="lbImg" src="" alt="">
+  </div>
+  <div class="lightbox-caption" id="lbCaption"></div>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="下一张">›</button>
 </div>
 
-<!-- ═══════════════ Edit Toolbar (Press E or click top 4px edge) ═══════════════ -->
-<div class="edit-hotzone" id="editHotzone" title="点击进入编辑模式（或按 E 键）"></div>
-<div class="edit-toolbar" id="editToolbar">
-  <span class="edit-status">✏️ 编辑模式</span>
-  <button class="edit-btn edit-btn-save" onclick="saveEdits()">💾 保存</button>
-  <button class="edit-btn edit-btn-export" onclick="exportHTML()">📤 导出 HTML</button>
-  <button class="edit-btn edit-btn-reset" onclick="resetEdits()">🗑️ 重置</button>
-</div>
+<div class="toast" id="toast">已复制到剪贴板</div>
 
-<!-- ═══════════════ Scripts ═══════════════ -->
 <script>
-// ── Mobile Menu ──
-const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+// ── Theme Toggle (Light / Dark) ──
+const htmlEl = document.documentElement;
+const themeBtn = document.getElementById('themeToggle');
+const savedTheme = localStorage.getItem('zh-theme');
+if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+  htmlEl.setAttribute('data-theme', 'dark');
+  themeBtn.textContent = '☀️';
+}
+themeBtn.addEventListener('click', () => {
+  const isDark = htmlEl.getAttribute('data-theme') === 'dark';
+  const next = isDark ? 'light' : 'dark';
+  htmlEl.setAttribute('data-theme', next);
+  localStorage.setItem('zh-theme', next);
+  themeBtn.textContent = next === 'dark' ? '☀️' : '🌙';
+});
+
+// ── Mobile Nav ──
+const mobileBtn = document.getElementById('mobileMenuBtn');
 const navLinks = document.getElementById('navLinks');
-mobileMenuBtn.addEventListener('click', () => {
+mobileBtn.addEventListener('click', () => {
   navLinks.classList.toggle('show');
-  mobileMenuBtn.classList.toggle('open');
+  mobileBtn.classList.toggle('open');
+});
+navLinks.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => {
+    navLinks.classList.remove('show');
+    mobileBtn.classList.remove('open');
+  });
 });
 
-// ── Image Lightbox ──
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = document.getElementById('lightboxImg');
-document.querySelectorAll('.zoomable').forEach(img => {
-  img.addEventListener('click', () => {
-    lightboxImg.src = img.src;
-    lightboxImg.alt = img.alt;
-    lightbox.classList.add('open');
-  });
-});
-function closeLightbox() {
-  lightbox.classList.remove('open');
-}
-lightbox.addEventListener('click', closeLightbox);
-document.getElementById('lightboxClose').addEventListener('click', e => {
-  e.stopPropagation();
-  closeLightbox();
-});
-
-// ── Inline Editor System ──
-const STORAGE_KEY = 'personal-homepage-edits:v2:' + location.pathname;
-let editMode = false;
-
-function getEditableElements() {
-  return document.querySelectorAll('[data-editable]');
-}
-
-function toggleEditMode() {
-  editMode = !editMode;
-  const els = getEditableElements();
-  const toolbar = document.getElementById('editToolbar');
-
-  els.forEach(el => {
-    if (editMode) {
-      el.setAttribute('contenteditable', 'true');
-      el.classList.add('editing');
-    } else {
-      el.removeAttribute('contenteditable');
-      el.classList.remove('editing');
-    }
-  });
-
-  toolbar.classList.toggle('show', editMode);
-
-  if (editMode) {
-    const saved = loadEdits();
-    els.forEach(el => {
-      const id = el.getAttribute('data-edit-id');
-      if (saved[id]) el.innerHTML = saved[id];
-    });
-  }
-}
-
-function saveEdits() {
-  const els = getEditableElements();
-  const data = {};
-  els.forEach(el => {
-    const id = el.getAttribute('data-edit-id');
-    if (id) data[id] = el.innerHTML;
-  });
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
-
-  const btn = document.querySelector('.edit-btn-save');
-  btn.textContent = '✅ 已保存';
-  setTimeout(() => { btn.textContent = '💾 保存'; }, 1500);
-}
-
-function loadEdits() {
-  try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-  } catch { return {}; }
-}
-
-function resetEdits() {
-  if (!confirm('确定要重置所有本地编辑内容吗？')) return;
-  localStorage.removeItem(STORAGE_KEY);
-  location.reload();
-}
-
-function exportHTML() {
-  const els = getEditableElements();
-  els.forEach(el => {
-    el.removeAttribute('contenteditable');
-    el.classList.remove('editing');
-  });
-
-  const toolbar = document.getElementById('editToolbar');
-  const hotzone = document.getElementById('editHotzone');
-  toolbar.style.display = 'none';
-  hotzone.style.display = 'none';
-
-  const clone = document.documentElement.cloneNode(true);
-  clone.querySelector('#editToolbar')?.remove();
-  clone.querySelector('#editHotzone')?.remove();
-  clone.querySelectorAll('[data-editable]').forEach(el => {
-    el.removeAttribute('data-editable');
-    el.removeAttribute('contenteditable');
-    el.classList.remove('editing');
-  });
-  clone.querySelector('html').setAttribute('data-edit-version', '2');
-
-  const html = '<!DOCTYPE html>\n' + clone.outerHTML;
-  const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
-  const url = URL.createObjectURL(blob);
-  const a = document.createElement('a');
-  a.href = url;
-  a.download = 'personal-homepage.html';
-  a.click();
-  URL.revokeObjectURL(url);
-
-  toolbar.style.display = '';
-  hotzone.style.display = '';
-  if (editMode) {
-    els.forEach(el => {
-      el.setAttribute('contenteditable', 'true');
-      el.classList.add('editing');
-    });
-  }
-}
-
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && lightbox.classList.contains('open')) {
-    closeLightbox();
-    return;
-  }
-  if (e.key === 'e' && !e.ctrlKey && !e.metaKey && !e.altKey) {
-    const tag = document.activeElement?.tagName;
-    if (tag !== 'INPUT' && tag !== 'TEXTAREA' && !document.activeElement?.isContentEditable) {
-      e.preventDefault();
-      toggleEditMode();
-    }
-  }
-  if ((e.ctrlKey || e.metaKey) && e.key === 's') {
-    if (editMode) {
-      e.preventDefault();
-      saveEdits();
-    }
-  }
-});
-
-document.getElementById('editHotzone').addEventListener('click', toggleEditMode);
-
-(function() {
-  const saved = loadEdits();
-  if (Object.keys(saved).length > 0) {
-    getEditableElements().forEach(el => {
-      const id = el.getAttribute('data-edit-id');
-      if (saved[id]) el.innerHTML = saved[id];
-    });
-  }
-})();
-
-// ── Scroll Reveal ──
-const observer = new IntersectionObserver((entries) => {
+// ── Scroll Spy Active Nav ──
+const sections = document.querySelectorAll('section[id]');
+const navAnchors = document.querySelectorAll('.nav-links a');
+const spy = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
+      navAnchors.forEach(a => {
+        a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+      });
     }
   });
-}, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+}, { rootMargin: '-35% 0px -55% 0px' });
+sections.forEach(s => spy.observe(s));
 
-document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+// ── Scroll Reveal ──
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) entry.target.classList.add('visible');
+  });
+}, { threshold: 0.06, rootMargin: '0px 0px -20px 0px' });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
-// Nav shadow on scroll
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => {
-  nav.classList.toggle('scrolled', window.scrollY > 20);
-}, { passive: true });
-
-// Smooth scroll for nav links
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-  link.addEventListener('click', e => {
-    const target = document.querySelector(link.getAttribute('href'));
-    if (target) {
-      e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      navLinks.classList.remove('show');
-      mobileMenuBtn.classList.remove('open');
-    }
+// ── Internship Filter Tabs ──
+document.querySelectorAll('[data-intern-filter]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('[data-intern-filter]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const val = btn.dataset.internFilter;
+    document.querySelectorAll('.intern-card').forEach(card => {
+      card.classList.toggle('hidden', val !== 'all' && card.dataset.company !== val);
+    });
   });
 });
-</script>
 
+// ── Gallery Filter Tabs ──
+document.querySelectorAll('[data-gallery-filter]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('[data-gallery-filter]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const val = btn.dataset.galleryFilter;
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.classList.toggle('hidden', val !== 'all' && item.dataset.gcat !== val);
+    });
+  });
+});
+
+// ── Lightbox with Prev / Next & Keyboard ──
+const lightbox = document.getElementById('lightbox');
+const lbImg = document.getElementById('lbImg');
+const lbCaption = document.getElementById('lbCaption');
+const triggers = Array.from(document.querySelectorAll('.lightbox-trigger'));
+let currentItems = [];
+let currentIdx = 0;
+
+function openLightbox(trigger) {
+  const group = trigger.dataset.group || 'gallery';
+  currentItems = triggers.filter(t => (t.dataset.group || 'gallery') === group && !t.classList.contains('hidden'));
+  currentIdx = Math.max(0, currentItems.indexOf(trigger));
+  renderLightbox();
+  lightbox.classList.add('open');
+}
+function renderLightbox() {
+  const item = currentItems[currentIdx];
+  if (!item) return;
+  lbImg.src = item.dataset.src || item.getAttribute('src');
+  lbCaption.textContent = item.dataset.caption || item.getAttribute('alt') || '';
+}
+function closeLightbox() { lightbox.classList.remove('open'); }
+function stepLightbox(dir) {
+  if (!currentItems.length) return;
+  currentIdx = (currentIdx + dir + currentItems.length) % currentItems.length;
+  renderLightbox();
+}
+
+triggers.forEach(t => t.addEventListener('click', () => openLightbox(t)));
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); stepLightbox(-1); });
+document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); stepLightbox(1); });
+lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+document.addEventListener('keydown', e => {
+  if (!lightbox.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') stepLightbox(-1);
+  if (e.key === 'ArrowRight') stepLightbox(1);
+});
+
+// ── Copy Helper + Toast ──
+let toastTimer;
+function copyText(text, msg) {
+  navigator.clipboard?.writeText(text).catch(() => {});
+  const toast = document.getElementById('toast');
+  toast.textContent = msg + '：' + text;
+  toast.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+}
+</script>
 </body>
 </html>
