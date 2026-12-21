@@ -1260,8 +1260,8 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
         <button class="add-bullet-btn" type="button" onclick="addBullet('hik-bullets')">＋ 新增一条要点</button>
 
         <div class="photo-strip-label">
-          <span>入职实拍留档（已打码）与智能监控测试场景示意</span>
-          <span>点击放大预览 · 编辑模式可随时替换为你的新照片</span>
+          <span>入职留档、智能摄像机拆解与海康园区工位实拍（敏感信息已打码）</span>
+          <span>点击放大预览 · 编辑模式可换图</span>
         </div>
         <div class="photo-strip cols-3">
           <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-1" data-group="intern" data-src="assets/hikvision_ezviz.jpg" data-caption="海康威视 · 萤石网络｜硬件质量运营部（质量运营 IoT 1部 · 智能监控 3 组）测试工程师入职界面（证件号与资产编号已脱敏）">
@@ -1269,15 +1269,30 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
             <img src="assets/hikvision_ezviz.jpg" alt="海康威视萤石网络硬件质量运营部入职界面" loading="lazy">
             <div class="photo-caption">海康萤石 · 硬件质量运营部入职（脱敏）</div>
           </div>
-          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-2" data-group="intern" data-src="assets/ezviz_camera_bench.jpg" data-caption="智能监控硬件测试场景示意｜面向 IPC 摄像机开展音视频流帧率、Wi-Fi 弱网重连与连续运行稳定性验证">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-2" data-group="intern" data-src="assets/hik_ipc_teardown.jpg" data-caption="海康萤石｜消费级智能云台摄像机（IPC）整机拆解实拍：云台步进电机、声学外壳与内部主板结构排查">
             <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-hik-2')">📷 换图</button>
-            <img src="assets/ezviz_camera_bench.jpg" alt="智能监控摄像机硬件与弱网测试场景示意" loading="lazy">
-            <div class="photo-caption">IPC 摄像机功能与稳定性测试（场景示意）</div>
+            <img src="assets/hik_ipc_teardown.jpg" alt="萤石智能云台摄像机硬件拆解实拍" loading="lazy">
+            <div class="photo-caption">智能云台摄像机（IPC）硬件拆解</div>
           </div>
-          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-3" data-group="intern" data-src="assets/ezviz_iot_flow.jpg" data-caption="端-云-App 质量验证链路示意｜设备固件、云端服务、移动端预览与 7×24 可靠性门禁闭环">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-3" data-group="intern" data-src="assets/hik_ipc_pcba.jpg" data-caption="海康萤石｜智能摄像机核心圆形 PCBA 主板特写：无线通信模组、备用电池与贴片外围电路实拍（模组码已脱敏）">
             <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-hik-3')">📷 换图</button>
-            <img src="assets/ezviz_iot_flow.jpg" alt="智能监控端云App质量验证链路示意" loading="lazy">
-            <div class="photo-caption">端-云-App 联动与质量闭环（架构示意）</div>
+            <img src="assets/hik_ipc_pcba.jpg" alt="智能摄像机圆形 PCBA 核心主板特写" loading="lazy">
+            <div class="photo-caption">摄像机核心圆形 PCBA 主板特写</div>
+          </div>
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-4" data-group="intern" data-src="assets/hik_workstation.jpg" data-caption="海康萤石｜硬件质量运营部实习工位与测试主机装机实拍">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-hik-4')">📷 换图</button>
+            <img src="assets/hik_workstation.jpg" alt="海康萤石测试工位实拍" loading="lazy">
+            <div class="photo-caption">硬件质量运营部测试工位实拍</div>
+          </div>
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-5" data-group="intern" data-src="assets/hik_exhibition.jpg" data-caption="海康威视园区｜海康家用消防与智能安防硬件产品展示区实拍">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-hik-5')">📷 换图</button>
+            <img src="assets/hik_exhibition.jpg" alt="海康家用安防产品展台实拍" loading="lazy">
+            <div class="photo-caption">海康园区智能安防产品展台</div>
+          </div>
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-6" data-group="intern" data-src="assets/hik_hikrobot_hall.jpg" data-caption="海康威视园区｜HIKROBOT 拾光智造中心展厅实拍（十年智造历程与机器人硬件展区）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-hik-6')">📷 换图</button>
+            <img src="assets/hik_hikrobot_hall.jpg" alt="HIKROBOT 拾光智造中心展厅实拍" loading="lazy">
+            <div class="photo-caption">HIKROBOT 拾光智造中心展厅</div>
           </div>
         </div>
       </article>
@@ -1973,7 +1988,7 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
         <p class="sec-sub" data-editable data-edit-id="sec-gal-sub">所有敏感屏幕、证件号、工号与内部型号均已脱敏打码；点击顶部「✏️ 编辑」可随时一键替换、上传新图或隐藏任意卡片。</p>
       </div>
       <div class="filter-bar" role="tablist" aria-label="筛选实拍图库">
-        <button class="filter-btn active" data-gallery-filter="all">全部 (19)</button>
+        <button class="filter-btn active" data-gallery-filter="all">全部 (20)</button>
         <button class="filter-btn" data-gallery-filter="adas">智驾台架</button>
         <button class="filter-btn" data-gallery-filter="hardware">硬件与产线</button>
         <button class="filter-btn" data-gallery-filter="quality">质量体系</button>
@@ -2012,17 +2027,23 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
         <img src="assets/hikvision_ezviz.jpg" alt="海康威视萤石网络质量运营部" loading="lazy">
         <div class="photo-caption">海康萤石 · 硬件质量运营部</div>
       </div>
-      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-6" data-gcat="quality" data-src="assets/ezviz_camera_bench.jpg" data-caption="海康萤石｜智能摄像机音视频流、弱网重连与稳定性测试场景示意">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-6" data-gcat="quality" data-src="assets/hik_ipc_teardown.jpg" data-caption="海康萤石｜消费级智能云台摄像机（IPC）拆解与云台结构实拍">
         <span class="gallery-tag">质量体系</span>
         <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-6')">📷 换图</button>
-        <img src="assets/ezviz_camera_bench.jpg" alt="智能监控摄像机硬件测试场景示意" loading="lazy">
-        <div class="photo-caption">智能摄像机测试台（场景示意）</div>
+        <img src="assets/hik_ipc_teardown.jpg" alt="智能云台摄像机硬件拆解实拍" loading="lazy">
+        <div class="photo-caption">智能云台摄像机（IPC）拆解实拍</div>
       </div>
-      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-7" data-gcat="quality" data-src="assets/ezviz_iot_flow.jpg" data-caption="海康萤石｜智能监控端-云-App 联动与 7×24 稳定性验证链路示意">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-7" data-gcat="quality" data-src="assets/hik_ipc_pcba.jpg" data-caption="海康萤石｜智能摄像机核心圆形 PCBA 主板与无线模组特写（模组码已脱敏）">
         <span class="gallery-tag">质量体系</span>
         <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-7')">📷 换图</button>
-        <img src="assets/ezviz_iot_flow.jpg" alt="端云App质量验证链路示意" loading="lazy">
-        <div class="photo-caption">端-云-App 质量闭环（示意）</div>
+        <img src="assets/hik_ipc_pcba.jpg" alt="智能摄像机圆形 PCBA 主板特写" loading="lazy">
+        <div class="photo-caption">摄像机核心圆形 PCBA 主板特写</div>
+      </div>
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-20" data-gcat="quality" data-src="assets/hik_hikrobot_hall.jpg" data-caption="海康威视园区｜HIKROBOT 拾光智造中心展厅实拍">
+        <span class="gallery-tag">质量体系</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-20')">📷 换图</button>
+        <img src="assets/hik_hikrobot_hall.jpg" alt="HIKROBOT 拾光智造中心展厅" loading="lazy">
+        <div class="photo-caption">HIKROBOT 拾光智造中心展厅</div>
       </div>
       <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-8" data-gcat="hardware" data-src="assets/fpi_badge.jpg" data-caption="聚光科技｜供应链中心实习工牌（工号已脱敏）">
         <span class="gallery-tag">硬件与产线</span>
@@ -2683,7 +2704,7 @@ lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightb
 // ═══════════════════════════════════════════════════
 // 5. FULL VISUAL INLINE EDITOR (TEXT + IMAGE + EXPORT!)
 // ═══════════════════════════════════════════════════
-const STORE_KEY = 'zh-portfolio-cms-v4:' + location.pathname;
+const STORE_KEY = 'zh-portfolio-cms-v5:' + location.pathname;
 const origImages = {};
 document.querySelectorAll('[data-img-id]').forEach(host => {
   const id = host.dataset.imgId;
