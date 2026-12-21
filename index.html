@@ -7,32 +7,34 @@
 <meta name="description" content="张涵，华东理工大学（211/双一流）新一代电子信息技术硕士在读。福瑞泰克智能驾驶、海康威视萤石网络、聚光科技实习经历，专注硬件产品、技术支持、解决方案与售前工程师方向。">
 <style>
 /* ═══════════════════════════════════════════════════
-   Theme Tokens — Apple Bento × Linear Craftsmanship
+   Theme Tokens — Youthful Apple Bento × Kinetic Craft
    ═══════════════════════════════════════════════════ */
 :root {
-  --bg: #F5F5F7;
-  --bg-mesh-1: rgba(37, 99, 235, 0.08);
-  --bg-mesh-2: rgba(16, 185, 129, 0.06);
-  --surface: rgba(255, 255, 255, 0.88);
+  --bg: #F6F7FB;
+  --bg-mesh-1: rgba(37, 99, 235, 0.11);
+  --bg-mesh-2: rgba(124, 58, 237, 0.09);
+  --bg-mesh-3: rgba(16, 185, 129, 0.08);
+  --surface: rgba(255, 255, 255, 0.84);
   --surface-solid: #FFFFFF;
-  --surface-subtle: #F1F2F6;
-  --surface-hover: #FFFFFF;
-  --text: #111827;
-  --text-secondary: #4B5563;
-  --text-muted: #6B7280;
+  --surface-subtle: #F1F3F9;
+  --text: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
   --border: rgba(15, 23, 42, 0.08);
-  --border-strong: rgba(15, 23, 42, 0.14);
+  --border-strong: rgba(15, 23, 42, 0.15);
   --accent: #2563EB;
   --accent-2: #0EA5E9;
   --accent-soft: rgba(37, 99, 235, 0.10);
   --emerald: #059669;
   --emerald-soft: rgba(5, 150, 105, 0.10);
   --amber: #D97706;
-  --amber-soft: rgba(217, 119, 6, 0.10);
+  --amber-soft: rgba(217, 119, 6, 0.11);
   --violet: #7C3AED;
   --violet-soft: rgba(124, 58, 237, 0.10);
-  --shadow-card: 0 2px 10px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
-  --shadow-hover: 0 16px 36px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+  --pink: #EC4899;
+  --spotlight: rgba(37, 99, 235, 0.10);
+  --shadow-card: 0 2px 12px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --shadow-hover: 0 18px 40px rgba(37, 99, 235, 0.10), 0 4px 12px rgba(15, 23, 42, 0.05);
   --nav-bg: rgba(255, 255, 255, 0.78);
   --radius-xl: 24px;
   --radius-lg: 18px;
@@ -43,30 +45,32 @@
 }
 
 [data-theme="dark"] {
-  --bg: #090A0F;
-  --bg-mesh-1: rgba(59, 130, 246, 0.14);
-  --bg-mesh-2: rgba(16, 185, 129, 0.10);
-  --surface: rgba(20, 22, 30, 0.86);
-  --surface-solid: #14161E;
-  --surface-subtle: #1C1F2B;
-  --surface-hover: #1A1D28;
-  --text: #F3F4F6;
-  --text-secondary: #B4BCC8;
-  --text-muted: #8B93A3;
+  --bg: #08090F;
+  --bg-mesh-1: rgba(59, 130, 246, 0.17);
+  --bg-mesh-2: rgba(139, 92, 246, 0.15);
+  --bg-mesh-3: rgba(16, 185, 129, 0.12);
+  --surface: rgba(19, 22, 33, 0.82);
+  --surface-solid: #131621;
+  --surface-subtle: #1B2030;
+  --text: #F8FAFC;
+  --text-secondary: #B8C2D4;
+  --text-muted: #8B96AB;
   --border: rgba(255, 255, 255, 0.08);
-  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-strong: rgba(255, 255, 255, 0.17);
   --accent: #60A5FA;
   --accent-2: #38BDF8;
-  --accent-soft: rgba(96, 165, 250, 0.14);
+  --accent-soft: rgba(96, 165, 250, 0.15);
   --emerald: #34D399;
-  --emerald-soft: rgba(52, 211, 153, 0.14);
+  --emerald-soft: rgba(52, 211, 153, 0.15);
   --amber: #FBBF24;
-  --amber-soft: rgba(251, 191, 36, 0.14);
+  --amber-soft: rgba(251, 191, 36, 0.15);
   --violet: #A78BFA;
-  --violet-soft: rgba(167, 139, 250, 0.14);
-  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.35);
-  --shadow-hover: 0 20px 44px rgba(0, 0, 0, 0.50);
-  --nav-bg: rgba(17, 19, 26, 0.78);
+  --violet-soft: rgba(167, 139, 250, 0.15);
+  --pink: #F472B6;
+  --spotlight: rgba(96, 165, 250, 0.14);
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.36);
+  --shadow-hover: 0 22px 48px rgba(0, 0, 0, 0.55);
+  --nav-bg: rgba(16, 19, 29, 0.78);
 }
 
 *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
@@ -78,16 +82,32 @@ body {
   line-height: 1.68;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
-  transition: background 0.3s ease, color 0.3s ease;
+  transition: background 0.35s ease, color 0.35s ease;
 }
 
-/* Ambient Subtle Mesh Background */
+/* ── Top Neon Scroll Progress Bar ── */
+.scroll-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%; z-index: 300;
+  background: linear-gradient(90deg, var(--accent), var(--violet), var(--emerald));
+  box-shadow: 0 0 12px var(--accent);
+  transition: width 0.08s linear;
+}
+
+/* ── Animated Aurora Mesh Background ── */
 .ambient-bg {
-  position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background:
-    radial-gradient(800px circle at 12% 8%, var(--bg-mesh-1), transparent 60%),
-    radial-gradient(700px circle at 88% 18%, var(--bg-mesh-2), transparent 55%),
-    radial-gradient(600px circle at 50% 85%, var(--bg-mesh-1), transparent 60%);
+  position: fixed; inset: 0; z-index: -1; pointer-events: none; overflow: hidden;
+}
+.orb {
+  position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.9;
+  animation: orbDrift 18s ease-in-out infinite alternate;
+}
+.orb-1 { width: 520px; height: 520px; top: -140px; left: -100px; background: var(--bg-mesh-1); }
+.orb-2 { width: 460px; height: 460px; top: 10%; right: -120px; background: var(--bg-mesh-2); animation-delay: -6s; animation-duration: 22s; }
+.orb-3 { width: 420px; height: 420px; bottom: -100px; left: 35%; background: var(--bg-mesh-3); animation-delay: -11s; animation-duration: 25s; }
+@keyframes orbDrift {
+  0% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(40px, 28px) scale(1.08); }
+  100% { transform: translate(-24px, 44px) scale(0.96); }
 }
 
 a { color: inherit; text-decoration: none; }
@@ -98,15 +118,15 @@ button { font-family: inherit; }
    Floating Pill Navigation
    ═══════════════════════════════════════════════════ */
 .nav-wrap {
-  position: fixed; top: 14px; left: 0; right: 0; z-index: 100;
+  position: fixed; top: 14px; left: 0; right: 0; z-index: 120;
   display: flex; justify-content: center; padding: 0 16px;
   pointer-events: none;
 }
 .nav {
   pointer-events: auto;
   width: 100%; max-width: var(--max-w);
-  height: 58px; padding: 0 14px 0 20px;
-  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  height: 58px; padding: 0 12px 0 20px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
   background: var(--nav-bg);
   backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px);
   border: 1px solid var(--border);
@@ -116,40 +136,51 @@ button { font-family: inherit; }
 }
 .nav-brand {
   display: flex; align-items: center; gap: 10px;
-  font-weight: 800; font-size: 0.96rem; letter-spacing: -0.02em;
-  white-space: nowrap;
+  font-weight: 800; font-size: 0.95rem; letter-spacing: -0.02em; white-space: nowrap;
 }
 .brand-dot {
-  width: 9px; height: 9px; border-radius: 50%;
-  background: linear-gradient(135deg, var(--accent), var(--emerald));
-  box-shadow: 0 0 12px var(--accent);
+  width: 10px; height: 10px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--violet), var(--emerald));
+  box-shadow: 0 0 14px var(--accent);
+  animation: pulseDot 2.8s infinite;
 }
-.nav-links {
-  display: flex; align-items: center; gap: 4px;
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.22); }
 }
+.nav-links { display: flex; align-items: center; gap: 3px; }
 .nav-links a {
-  font-size: 0.83rem; font-weight: 500; color: var(--text-secondary);
-  padding: 6px 13px; border-radius: 999px; transition: all 0.2s;
-  white-space: nowrap;
+  font-size: 0.82rem; font-weight: 600; color: var(--text-secondary);
+  padding: 6px 12px; border-radius: 999px; transition: all 0.2s; white-space: nowrap;
 }
 .nav-links a:hover, .nav-links a.active {
   color: var(--text); background: var(--surface-subtle);
 }
-.nav-right {
-  display: flex; align-items: center; gap: 8px;
-}
+.nav-right { display: flex; align-items: center; gap: 7px; }
 .icon-btn {
   width: 36px; height: 36px; border-radius: 50%;
   border: 1px solid var(--border); background: var(--surface-solid);
   color: var(--text); cursor: pointer;
   display: inline-flex; align-items: center; justify-content: center;
-  font-size: 0.95rem; transition: all 0.2s;
+  font-size: 0.94rem; transition: all 0.25s;
 }
-.icon-btn:hover { border-color: var(--accent); transform: scale(1.04); }
+.icon-btn:hover { border-color: var(--accent); transform: scale(1.07) rotate(10deg); }
+.nav-edit-btn {
+  padding: 7px 14px; border-radius: 999px; font-size: 0.78rem; font-weight: 700;
+  border: 1px solid var(--border-strong); background: var(--surface-solid);
+  color: var(--text); cursor: pointer; transition: all 0.2s;
+  display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
+}
+.nav-edit-btn:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.nav-edit-btn.active {
+  background: linear-gradient(135deg, var(--accent), var(--violet));
+  color: #fff; border-color: transparent;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+}
 .nav-pill-btn {
-  padding: 8px 16px; border-radius: 999px; font-size: 0.8rem; font-weight: 600;
-  background: var(--text); color: var(--bg); transition: all 0.2s;
-  display: inline-flex; align-items: center; gap: 6px; white-space: nowrap;
+  padding: 8px 15px; border-radius: 999px; font-size: 0.79rem; font-weight: 700;
+  background: var(--text); color: var(--bg); transition: all 0.22s;
+  display: inline-flex; align-items: center; gap: 5px; white-space: nowrap;
 }
 .nav-pill-btn:hover { background: var(--accent); color: #fff; transform: translateY(-1px); }
 
@@ -170,54 +201,50 @@ button { font-family: inherit; }
 .mobile-menu-btn.open span:nth-child(3) { top: 17px; transform: rotate(-45deg); }
 
 /* ═══════════════════════════════════════════════════
-   Container & Bento Card Base
+   Container & Bento Card with Cursor Spotlight
    ═══════════════════════════════════════════════════ */
-.container {
-  max-width: var(--max-w);
-  margin: 0 auto;
-  padding: 0 20px;
-}
+.container { max-width: var(--max-w); margin: 0 auto; padding: 0 20px; }
+
 .bento-card {
+  position: relative;
   background: var(--surface);
-  backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
   border: 1px solid var(--border);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-card);
-  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.28s ease, border-color 0.25s ease;
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.25s ease;
+  overflow: hidden;
 }
+.bento-card::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), var(--spotlight), transparent 65%);
+  opacity: 0; transition: opacity 0.35s ease;
+}
+.bento-card:hover::before { opacity: 1; }
 .bento-card:hover {
   border-color: var(--border-strong);
   box-shadow: var(--shadow-hover);
 }
+.bento-card > * { position: relative; z-index: 1; }
 
 /* ═══════════════════════════════════════════════════
-   Hero Bento Grid (Above the fold)
+   Hero Bento Grid
    ═══════════════════════════════════════════════════ */
-.hero-section {
-  padding: 96px 0 36px;
-}
-.hero-bento {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 16px;
-}
+.hero-section { padding: 94px 0 34px; }
+.hero-bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+
 .tile-intro {
-  grid-column: span 8;
-  padding: 36px 38px;
+  grid-column: span 8; padding: 34px 36px;
   display: flex; flex-direction: column; justify-content: space-between;
-  position: relative; overflow: hidden;
 }
-.tile-intro::after {
-  content: ''; position: absolute; right: -80px; top: -80px;
-  width: 280px; height: 280px; border-radius: 50%;
-  background: radial-gradient(circle, var(--accent-soft), transparent 70%);
-  pointer-events: none;
+.status-row {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 16px;
 }
 .status-pill {
-  display: inline-flex; align-items: center; gap: 8px; align-self: flex-start;
+  display: inline-flex; align-items: center; gap: 8px;
   padding: 6px 14px; border-radius: 999px;
   background: var(--emerald-soft); color: var(--emerald);
-  font-size: 0.78rem; font-weight: 600; margin-bottom: 18px;
+  font-size: 0.78rem; font-weight: 700;
 }
 .status-dot {
   width: 7px; height: 7px; border-radius: 50%; background: var(--emerald);
@@ -226,85 +253,114 @@ button { font-family: inherit; }
 }
 @keyframes pulse {
   0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.25); opacity: 0.65; }
+  50% { transform: scale(1.3); opacity: 0.6; }
 }
+.kinetic-badge {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 5px 12px; border-radius: 999px;
+  background: var(--violet-soft); color: var(--violet);
+  font-size: 0.76rem; font-weight: 700; font-family: var(--font-mono);
+}
+.typing-cursor {
+  display: inline-block; width: 2px; height: 0.9em;
+  background: var(--violet); vertical-align: -2px;
+  animation: blink 0.9s steps(1) infinite;
+}
+@keyframes blink { 50% { opacity: 0; } }
+
 .hero-title {
-  font-size: clamp(2.1rem, 4.2vw, 3.15rem);
+  font-size: clamp(2.15rem, 4.3vw, 3.2rem);
   font-weight: 800; line-height: 1.15; letter-spacing: -0.03em;
   margin-bottom: 14px;
 }
 .gradient-text {
-  background: linear-gradient(120deg, var(--accent) 0%, var(--accent-2) 55%, var(--emerald) 100%);
+  background: linear-gradient(120deg, var(--accent) 0%, var(--violet) 48%, var(--emerald) 100%);
+  background-size: 200% auto;
   -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent;
+  animation: shimmerGrad 6s linear infinite;
+}
+@keyframes shimmerGrad {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
 }
 .hero-sub {
-  font-size: 1rem; color: var(--text-secondary);
-  max-width: 620px; line-height: 1.78; margin-bottom: 20px;
+  font-size: 0.99rem; color: var(--text-secondary);
+  max-width: 620px; line-height: 1.8; margin-bottom: 18px;
 }
 .hero-sub strong { color: var(--text); font-weight: 600; }
-.role-tags {
-  display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px;
-}
+
+.role-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
 .role-tag {
   padding: 5px 13px; border-radius: 999px; font-size: 0.79rem; font-weight: 600;
   background: var(--surface-subtle); color: var(--text);
   border: 1px solid var(--border);
+  transition: transform 0.2s, border-color 0.2s, background 0.2s;
 }
-.hero-cta-row {
-  display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
+.role-tag:hover {
+  transform: translateY(-2px); border-color: var(--accent); background: var(--accent-soft);
 }
+
+.hero-cta-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
 .btn-primary {
   padding: 11px 22px; border-radius: 999px; border: none; cursor: pointer;
-  background: var(--text); color: var(--bg);
-  font-size: 0.86rem; font-weight: 600;
+  background: linear-gradient(135deg, var(--accent), var(--violet));
+  color: #fff; font-size: 0.86rem; font-weight: 700;
   display: inline-flex; align-items: center; gap: 8px;
-  transition: all 0.22s;
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.26);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.btn-primary:hover { background: var(--accent); color: #fff; transform: translateY(-1px); }
+.btn-primary:hover { transform: translateY(-2px) scale(1.02); box-shadow: 0 10px 26px rgba(37, 99, 235, 0.36); }
 .btn-ghost {
-  padding: 10px 20px; border-radius: 999px; cursor: pointer;
+  padding: 10px 19px; border-radius: 999px; cursor: pointer;
   background: var(--surface-solid); color: var(--text);
   border: 1px solid var(--border-strong);
-  font-size: 0.86rem; font-weight: 600;
-  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 0.85rem; font-weight: 600;
+  display: inline-flex; align-items: center; gap: 7px;
   transition: all 0.22s;
 }
-.btn-ghost:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+.btn-ghost:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
 
-/* Right Profile Card */
+/* Right Profile Card (with Photo / Chibi Avatar Switch!) */
 .tile-profile {
-  grid-column: span 4;
-  padding: 28px;
-  display: flex; flex-direction: column; justify-content: space-between; gap: 18px;
+  grid-column: span 4; padding: 26px;
+  display: flex; flex-direction: column; justify-content: space-between; gap: 16px;
+  transform-style: preserve-3d;
 }
-.profile-top {
-  display: flex; align-items: center; gap: 16px;
-}
+.profile-top { display: flex; align-items: center; gap: 16px; }
+.avatar-stage { position: relative; flex-shrink: 0; }
 .avatar-ring {
-  width: 82px; height: 82px; border-radius: 22px; padding: 3px; flex-shrink: 0;
-  background: linear-gradient(135deg, var(--accent), var(--emerald));
+  width: 86px; height: 86px; border-radius: 24px; padding: 3px;
+  background: linear-gradient(135deg, var(--accent), var(--violet), var(--emerald));
+  cursor: pointer; transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
+.avatar-ring:hover { transform: scale(1.06) rotate(-2deg); }
 .avatar-ring img {
-  width: 100%; height: 100%; border-radius: 19px;
+  width: 100%; height: 100%; border-radius: 21px;
   object-fit: cover; object-position: top center; background: var(--surface-subtle);
 }
+.avatar-ring.chibi-mode img { object-fit: contain; padding: 4px; background: var(--accent-soft); }
+.avatar-flip-pill {
+  position: absolute; right: -6px; bottom: -6px;
+  padding: 2px 7px; border-radius: 999px; border: 1.5px solid var(--surface-solid);
+  background: var(--text); color: var(--bg);
+  font-size: 0.64rem; font-weight: 700; cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.18);
+  transition: transform 0.2s, background 0.2s;
+}
+.avatar-flip-pill:hover { transform: scale(1.1); background: var(--accent); color: #fff; }
+
 .profile-name { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
 .profile-meta { font-size: 0.81rem; color: var(--text-secondary); margin-top: 2px; line-height: 1.5; }
 .profile-info-list {
-  display: flex; flex-direction: column; gap: 9px;
-  padding: 14px; border-radius: var(--radius-md);
+  display: flex; flex-direction: column; gap: 8px;
+  padding: 13px 14px; border-radius: var(--radius-md);
   background: var(--surface-subtle); border: 1px solid var(--border);
 }
-.info-item {
-  display: flex; justify-content: space-between; align-items: center; gap: 8px;
-  font-size: 0.8rem;
-}
+.info-item { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 0.8rem; }
 .info-k { color: var(--text-muted); }
 .info-v { font-weight: 600; color: var(--text); text-align: right; }
-.profile-quick-links {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 8px;
-}
+.profile-quick-links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .quick-chip {
   padding: 8px 10px; border-radius: var(--radius-md);
   background: var(--surface-subtle); border: 1px solid var(--border);
@@ -312,13 +368,13 @@ button { font-family: inherit; }
   display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   cursor: pointer; transition: all 0.2s;
 }
-.quick-chip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); }
+.quick-chip:hover { border-color: var(--accent); color: var(--accent); background: var(--accent-soft); transform: translateY(-1px); }
 
-/* 4 Metric Bento Tiles */
+/* 4 Metric Bento Tiles (3D tilt + Counter) */
 .tile-metric {
-  grid-column: span 3;
-  padding: 22px 24px;
+  grid-column: span 3; padding: 22px 24px;
   display: flex; flex-direction: column; justify-content: space-between; gap: 6px;
+  transform-style: preserve-3d;
 }
 .metric-tag {
   font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em;
@@ -326,20 +382,18 @@ button { font-family: inherit; }
 }
 .metric-val {
   font-family: var(--font-mono);
-  font-size: 1.7rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.2;
+  font-size: 1.72rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.2;
 }
 .metric-val.blue { color: var(--accent); }
 .metric-val.green { color: var(--emerald); }
 .metric-val.amber { color: var(--amber); }
 .metric-val.violet { color: var(--violet); }
-.metric-desc { font-size: 0.79rem; color: var(--text-secondary); line-height: 1.45; }
+.metric-desc { font-size: 0.79rem; color: var(--text-secondary); line-height: 1.48; }
 
 /* ═══════════════════════════════════════════════════
    Section Headers & Filter Tabs
    ═══════════════════════════════════════════════════ */
-.section {
-  padding: 46px 0;
-}
+.section { padding: 46px 0; }
 .sec-head {
   display: flex; justify-content: space-between; align-items: flex-end;
   gap: 16px; flex-wrap: wrap; margin-bottom: 24px;
@@ -353,90 +407,69 @@ button { font-family: inherit; }
   font-size: clamp(1.55rem, 2.8vw, 2.05rem);
   font-weight: 800; letter-spacing: -0.03em; line-height: 1.2;
 }
-.sec-sub {
-  font-size: 0.9rem; color: var(--text-secondary); margin-top: 6px; max-width: 600px;
-}
+.sec-sub { font-size: 0.9rem; color: var(--text-secondary); margin-top: 6px; max-width: 620px; }
 .filter-bar {
-  display: inline-flex; flex-wrap: wrap; gap: 6px;
+  display: inline-flex; flex-wrap: wrap; gap: 5px;
   padding: 5px; border-radius: 999px;
   background: var(--surface); border: 1px solid var(--border);
 }
 .filter-btn {
   padding: 6px 14px; border-radius: 999px; border: none; background: transparent;
   color: var(--text-secondary); font-size: 0.8rem; font-weight: 600; cursor: pointer;
-  transition: all 0.2s;
+  transition: all 0.22s;
 }
 .filter-btn:hover { color: var(--text); }
 .filter-btn.active {
   background: var(--text); color: var(--bg);
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.14);
 }
 
 /* ═══════════════════════════════════════════════════
-   Internships Cards (With Photo Strips & KPIs)
+   Internships Cards
    ═══════════════════════════════════════════════════ */
-.intern-stack {
-  display: flex; flex-direction: column; gap: 20px;
-}
-.intern-card {
-  padding: 30px 32px;
-  position: relative; overflow: hidden;
-}
+.intern-stack { display: flex; flex-direction: column; gap: 20px; }
+.intern-card { padding: 30px 32px; }
 .intern-card.hidden { display: none; }
 .intern-top {
   display: flex; justify-content: space-between; align-items: flex-start;
   gap: 16px; flex-wrap: wrap; margin-bottom: 18px;
 }
-.intern-company-row {
-  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
-}
+.intern-company-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
 .company-badge {
-  width: 42px; height: 42px; border-radius: 12px;
+  width: 44px; height: 44px; border-radius: 13px;
   display: flex; align-items: center; justify-content: center;
   font-weight: 800; font-size: 0.88rem; flex-shrink: 0;
 }
 .company-badge.ft { background: var(--accent-soft); color: var(--accent); }
 .company-badge.hik { background: var(--violet-soft); color: var(--violet); }
 .company-badge.fpi { background: var(--emerald-soft); color: var(--emerald); }
-.intern-company {
-  font-size: 1.24rem; font-weight: 800; letter-spacing: -0.02em;
-}
-.intern-role {
-  font-size: 0.88rem; font-weight: 600; color: var(--accent); margin-top: 2px;
-}
+.intern-company { font-size: 1.24rem; font-weight: 800; letter-spacing: -0.02em; }
+.intern-role { font-size: 0.88rem; font-weight: 600; color: var(--accent); margin-top: 2px; }
 .intern-role.hik { color: var(--violet); }
 .intern-role.fpi { color: var(--emerald); }
-.intern-right-meta {
-  display: flex; flex-direction: column; align-items: flex-end; gap: 6px;
-}
+.intern-right-meta { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
 .period-badge {
   font-family: var(--font-mono); font-size: 0.78rem; font-weight: 600;
   padding: 5px 12px; border-radius: 999px;
   background: var(--surface-subtle); border: 1px solid var(--border);
   color: var(--text-secondary);
 }
-.privacy-note {
-  font-size: 0.72rem; color: var(--text-muted);
-}
+.privacy-note { font-size: 0.72rem; color: var(--text-muted); }
 
-/* Mini KPI Row inside internship */
-.kpi-strip {
-  display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
-  margin-bottom: 20px;
-}
+.kpi-strip { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-bottom: 20px; }
 .kpi-box {
   padding: 12px 14px; border-radius: var(--radius-md);
   background: var(--surface-subtle); border: 1px solid var(--border);
+  transition: transform 0.2s, border-color 0.2s;
 }
-.kpi-num {
-  font-family: var(--font-mono); font-size: 1.05rem; font-weight: 800; color: var(--text);
-}
+.kpi-box:hover { transform: translateY(-2px); border-color: var(--accent); }
+.kpi-num { font-family: var(--font-mono); font-size: 1.02rem; font-weight: 800; color: var(--text); }
 .kpi-lbl { font-size: 0.73rem; color: var(--text-muted); margin-top: 2px; }
 
 .intern-bullets {
   list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px 24px;
-  margin-bottom: 22px;
+  margin-bottom: 18px;
 }
-.intern-bullets.single-col { grid-template-columns: 1fr; }
 .intern-bullets li {
   position: relative; padding-left: 16px;
   font-size: 0.89rem; color: var(--text-secondary); line-height: 1.72;
@@ -449,70 +482,65 @@ button { font-family: inherit; }
 .intern-card[data-company="fpi"] .intern-bullets li::before { background: var(--emerald); }
 .intern-bullets li strong { color: var(--text); }
 
-/* Photo Proof Strip inside each internship */
+.add-bullet-btn {
+  display: none; margin-bottom: 16px; padding: 6px 14px; border-radius: 999px;
+  border: 1.5px dashed var(--accent); background: var(--accent-soft); color: var(--accent);
+  font-size: 0.78rem; font-weight: 700; cursor: pointer;
+}
+body.edit-mode .add-bullet-btn { display: inline-flex; align-items: center; gap: 5px; }
+
 .photo-strip-label {
   font-size: 0.74rem; font-weight: 700; color: var(--text-muted);
   text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px;
   display: flex; align-items: center; justify-content: space-between;
 }
-.photo-strip {
-  display: grid; gap: 12px;
-}
+.photo-strip { display: grid; gap: 12px; }
 .photo-strip.cols-4 { grid-template-columns: repeat(4, 1fr); }
 .photo-strip.cols-3 { grid-template-columns: repeat(3, 1fr); }
-.photo-strip.cols-1 { grid-template-columns: minmax(0, 460px); }
+
 .photo-tile {
   position: relative; border-radius: var(--radius-md); overflow: hidden;
   border: 1px solid var(--border); background: var(--surface-subtle);
-  aspect-ratio: 4 / 3; cursor: zoom-in; group: photo;
+  aspect-ratio: 4 / 3; cursor: zoom-in;
 }
-.photo-tile.wide { aspect-ratio: 16 / 10; }
+.photo-tile.item-hidden-user { display: none; }
+body.edit-mode .photo-tile.item-hidden-user { display: block; opacity: 0.35; filter: grayscale(0.8); }
 .photo-tile img {
   width: 100%; height: 100%; object-fit: cover;
-  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: transform 0.38s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.photo-tile:hover img { transform: scale(1.05); }
+.photo-tile:hover img { transform: scale(1.06); }
 .photo-caption {
   position: absolute; left: 0; right: 0; bottom: 0;
   padding: 24px 12px 9px;
-  background: linear-gradient(transparent, rgba(9, 10, 15, 0.82));
+  background: linear-gradient(transparent, rgba(9, 10, 15, 0.84));
   color: #FFFFFF; font-size: 0.74rem; font-weight: 500; line-height: 1.35;
 }
 
 /* ═══════════════════════════════════════════════════
-   Projects 2-Column Bento Grid
+   Projects Grid
    ═══════════════════════════════════════════════════ */
-.projects-grid {
-  display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px;
-}
-.proj-card {
-  overflow: hidden; display: flex; flex-direction: column;
-}
+.projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+.proj-card { display: flex; flex-direction: column; }
 .proj-media {
-  background: var(--surface-subtle);
-  border-bottom: 1px solid var(--border);
+  background: var(--surface-subtle); border-bottom: 1px solid var(--border);
   padding: 18px; height: 240px;
   display: flex; align-items: center; justify-content: center; gap: 12px;
   overflow: hidden; position: relative;
 }
-.proj-media img {
+.proj-img-box { position: relative; height: 204px; display: flex; align-items: center; }
+.proj-img-box img {
   max-height: 204px; width: auto; border-radius: 10px;
   box-shadow: 0 6px 20px rgba(0,0,0,0.12); cursor: zoom-in;
   transition: transform 0.28s;
 }
-.proj-media img:hover { transform: scale(1.03); }
+.proj-img-box img:hover { transform: scale(1.04); }
 .proj-body {
   padding: 24px 26px 26px; flex: 1;
   display: flex; flex-direction: column; justify-content: space-between;
 }
-.proj-meta-top {
-  display: flex; justify-content: space-between; align-items: center;
-  gap: 8px; margin-bottom: 8px;
-}
-.proj-type {
-  font-size: 0.72rem; font-weight: 700; color: var(--accent);
-  text-transform: uppercase; letter-spacing: 0.08em;
-}
+.proj-meta-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
+.proj-type { font-size: 0.72rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; }
 .proj-date { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-muted); }
 .proj-name { font-size: 1.18rem; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.02em; }
 .proj-desc { font-size: 0.87rem; color: var(--text-secondary); line-height: 1.72; margin-bottom: 14px; }
@@ -531,17 +559,31 @@ button { font-family: inherit; }
 .proj-link:hover { text-decoration: underline; }
 
 /* ═══════════════════════════════════════════════════
-   Education + Skills + Honors Bento
+   Gallery, Education, Skills, Honors, Contact
    ═══════════════════════════════════════════════════ */
-.edu-skills-grid {
-  display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px;
+.gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.gallery-item {
+  position: relative; border-radius: var(--radius-lg); overflow: hidden;
+  border: 1px solid var(--border); background: var(--surface-subtle);
+  aspect-ratio: 4 / 3; cursor: zoom-in;
+  transition: transform 0.25s, box-shadow 0.25s;
 }
+.gallery-item.hidden, .gallery-item.item-hidden-user { display: none; }
+body.edit-mode .gallery-item.item-hidden-user { display: block; opacity: 0.35; filter: grayscale(0.8); }
+.gallery-item:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s; }
+.gallery-item:hover img { transform: scale(1.06); }
+.gallery-tag {
+  position: absolute; top: 10px; left: 10px; z-index: 2;
+  padding: 3px 9px; border-radius: 999px;
+  background: rgba(9, 10, 15, 0.70); backdrop-filter: blur(8px);
+  color: #fff; font-size: 0.68rem; font-weight: 600;
+}
+
+.edu-skills-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
 .tile-edu { grid-column: span 6; padding: 26px 28px; }
 .tile-skill { grid-column: span 6; padding: 24px 26px; }
-.edu-head {
-  display: flex; justify-content: space-between; align-items: flex-start;
-  gap: 10px; flex-wrap: wrap; margin-bottom: 8px;
-}
+.edu-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; margin-bottom: 8px; }
 .edu-school { font-size: 1.12rem; font-weight: 800; }
 .edu-pill {
   font-size: 0.68rem; font-weight: 700; padding: 2px 8px; border-radius: 999px;
@@ -549,45 +591,29 @@ button { font-family: inherit; }
 }
 .edu-sub { font-size: 0.88rem; font-weight: 600; color: var(--text-secondary); margin-bottom: 8px; }
 .edu-text { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.7; margin-bottom: 12px; }
-
-.skill-icon-row {
-  display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px;
-}
-.skill-cat {
-  font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700;
-  color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em;
-}
+.skill-cat { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 8px; }
 .skill-title { font-size: 1.04rem; font-weight: 700; margin-bottom: 6px; }
 .skill-desc { font-size: 0.85rem; color: var(--text-secondary); line-height: 1.68; margin-bottom: 14px; }
 
-/* Honors & Campus */
-.honors-campus-grid {
-  display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 18px;
-}
+.honors-campus-grid { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 18px; }
 .honors-card, .campus-card { padding: 28px 30px; }
-.honors-list {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px;
-}
+.honors-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
 .honor-item {
   padding: 13px 14px; border-radius: var(--radius-md);
   background: var(--surface-subtle); border: 1px solid var(--border);
+  transition: transform 0.2s, border-color 0.2s;
 }
-.honor-badge {
-  font-size: 0.68rem; font-weight: 700; color: var(--accent); margin-bottom: 4px;
-}
+.honor-item:hover { transform: translateY(-2px); border-color: var(--accent); }
+.honor-badge { font-size: 0.68rem; font-weight: 700; color: var(--accent); margin-bottom: 4px; }
 .honor-name { font-size: 0.88rem; font-weight: 700; line-height: 1.35; }
 .honor-sub { font-size: 0.75rem; color: var(--text-muted); margin-top: 3px; }
 
 .timeline { position: relative; padding-left: 24px; margin-top: 16px; }
-.timeline::before {
-  content: ''; position: absolute; left: 6px; top: 6px; bottom: 6px;
-  width: 2px; background: var(--border-strong);
-}
+.timeline::before { content: ''; position: absolute; left: 6px; top: 6px; bottom: 6px; width: 2px; background: var(--border-strong); }
 .tl-item { position: relative; padding-bottom: 20px; }
 .tl-item:last-child { padding-bottom: 0; }
 .tl-dot {
-  position: absolute; left: -24px; top: 6px;
-  width: 14px; height: 14px; border-radius: 50%;
+  position: absolute; left: -24px; top: 6px; width: 14px; height: 14px; border-radius: 50%;
   background: var(--surface-solid); border: 3px solid var(--accent);
 }
 .tl-item:first-child .tl-dot { background: var(--accent); }
@@ -596,127 +622,250 @@ button { font-family: inherit; }
 .tl-desc { font-size: 0.84rem; color: var(--text-secondary); line-height: 1.65; }
 .tl-desc strong { color: var(--text); }
 
-/* ═══════════════════════════════════════════════════
-   Visual Engineering Proof Gallery Wall
-   ═══════════════════════════════════════════════════ */
-.gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
-}
-.gallery-item {
-  position: relative; border-radius: var(--radius-lg); overflow: hidden;
-  border: 1px solid var(--border); background: var(--surface-subtle);
-  aspect-ratio: 4 / 3; cursor: zoom-in;
-  transition: transform 0.25s, box-shadow 0.25s;
-}
-.gallery-item.hidden { display: none; }
-.gallery-item:hover { transform: translateY(-3px); box-shadow: var(--shadow-hover); }
-.gallery-item img {
-  width: 100%; height: 100%; object-fit: cover;
-  transition: transform 0.35s;
-}
-.gallery-item:hover img { transform: scale(1.06); }
-.gallery-tag {
-  position: absolute; top: 10px; left: 10px;
-  padding: 3px 9px; border-radius: 999px;
-  background: rgba(9, 10, 15, 0.70); backdrop-filter: blur(8px);
-  color: #fff; font-size: 0.68rem; font-weight: 600;
-}
-
-/* ═══════════════════════════════════════════════════
-   Contact Banner & Footer
-   ═══════════════════════════════════════════════════ */
 .contact-card {
   padding: 44px 36px; text-align: center;
-  background: linear-gradient(135deg, var(--surface) 0%, var(--accent-soft) 100%);
+  background: linear-gradient(135deg, var(--surface) 0%, var(--accent-soft) 55%, var(--violet-soft) 100%);
   margin: 24px 0 48px;
 }
-.contact-card h2 {
-  font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.03em;
-  margin-bottom: 10px;
+.contact-card h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); font-weight: 800; letter-spacing: -0.03em; margin-bottom: 10px; }
+.contact-card p { font-size: 0.94rem; color: var(--text-secondary); max-width: 560px; margin: 0 auto 26px; }
+.contact-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+
+.footer { text-align: center; padding: 24px 20px 64px; font-size: 0.8rem; color: var(--text-muted); }
+
+/* ═══════════════════════════════════════════════════
+   Interactive Anime Chibi Mascot (我的二次元小人)
+   ═══════════════════════════════════════════════════ */
+.chibi-widget {
+  position: fixed; right: 22px; bottom: 20px; z-index: 900;
+  display: flex; flex-direction: column; align-items: flex-end;
+  user-select: none; touch-action: none;
 }
-.contact-card p {
-  font-size: 0.94rem; color: var(--text-secondary); max-width: 560px;
-  margin: 0 auto 26px;
+.chibi-widget.minimized .chibi-body-wrap,
+.chibi-widget.minimized .chibi-bubble,
+.chibi-widget.minimized .chibi-controls { display: none; }
+.chibi-mini-fab {
+  display: none; width: 56px; height: 56px; border-radius: 50%;
+  border: 2px solid var(--accent); background: var(--surface-solid);
+  box-shadow: 0 10px 28px rgba(37, 99, 235, 0.28);
+  cursor: pointer; overflow: hidden; padding: 3px;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
-.contact-actions {
-  display: flex; justify-content: center; flex-wrap: wrap; gap: 10px;
+.chibi-mini-fab:hover { transform: scale(1.12); }
+.chibi-mini-fab img { width: 100%; height: 100%; object-fit: cover; object-position: top center; border-radius: 50%; }
+.chibi-widget.minimized .chibi-mini-fab { display: flex; align-items: center; justify-content: center; }
+
+.chibi-bubble {
+  max-width: 248px; padding: 10px 14px; margin-bottom: 8px;
+  background: var(--surface-solid); color: var(--text);
+  border: 1px solid var(--border-strong); border-radius: 16px 16px 4px 16px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.14);
+  font-size: 0.79rem; line-height: 1.55; font-weight: 500;
+  transform-origin: bottom right;
+  animation: bubblePop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  position: relative;
+}
+.chibi-bubble.hide { opacity: 0; pointer-events: none; transform: scale(0.86) translateY(8px); transition: all 0.25s; }
+@keyframes bubblePop {
+  0% { opacity: 0; transform: scale(0.8) translateY(10px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
 }
 
-.footer {
-  text-align: center; padding: 26px 20px 44px;
-  font-size: 0.8rem; color: var(--text-muted);
+.chibi-body-wrap {
+  position: relative; width: 118px; height: 168px;
+  cursor: grab; display: flex; align-items: flex-end; justify-content: center;
+}
+.chibi-body-wrap:active { cursor: grabbing; }
+.chibi-img {
+  max-height: 162px; width: auto;
+  filter: drop-shadow(0 12px 18px rgba(15, 23, 42, 0.22));
+  animation: chibiFloat 3.4s ease-in-out infinite;
+  transform-origin: bottom center;
+  transition: transform 0.18s ease-out;
+  pointer-events: none;
+}
+.chibi-body-wrap.hop .chibi-img {
+  animation: chibiHop 0.52s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+@keyframes chibiFloat {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-7px) rotate(1.2deg); }
+}
+@keyframes chibiHop {
+  0% { transform: translateY(0) scale(1); }
+  35% { transform: translateY(-22px) scale(1.07, 0.96); }
+  70% { transform: translateY(2px) scale(0.96, 1.04); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+.chibi-controls {
+  display: flex; gap: 5px; margin-top: 4px;
+  opacity: 0; transform: translateY(4px); transition: all 0.22s;
+}
+.chibi-widget:hover .chibi-controls,
+body.edit-mode .chibi-controls { opacity: 1; transform: translateY(0); }
+.chibi-ctrl-btn {
+  padding: 4px 9px; border-radius: 999px;
+  border: 1px solid var(--border-strong); background: var(--surface-solid);
+  color: var(--text-secondary); font-size: 0.7rem; font-weight: 600;
+  cursor: pointer; transition: all 0.18s; box-shadow: var(--shadow-card);
+}
+.chibi-ctrl-btn:hover { color: var(--accent); border-color: var(--accent); }
+
+.chibi-particle {
+  position: fixed; pointer-events: none; z-index: 950;
+  font-size: 1rem; animation: particleFly 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+@keyframes particleFly {
+  0% { opacity: 1; transform: translate(0, 0) scale(0.6); }
+  100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(1.25) rotate(20deg); }
 }
 
 /* ═══════════════════════════════════════════════════
-   Lightbox & Toast
+   Full Visual Inline Editor (Text + Image!)
+   ═══════════════════════════════════════════════════ */
+body.edit-mode [data-editable] {
+  outline: 1.5px dashed rgba(37, 99, 235, 0.55);
+  outline-offset: 2px; border-radius: 6px;
+  cursor: text; transition: background 0.18s, outline-color 0.18s;
+}
+body.edit-mode [data-editable]:hover,
+body.edit-mode [data-editable]:focus {
+  outline: 2px solid var(--accent);
+  background: var(--accent-soft);
+}
+
+.img-edit-badge {
+  display: none; position: absolute; top: 10px; right: 10px; z-index: 8;
+  padding: 5px 11px; border-radius: 999px; border: none;
+  background: rgba(37, 99, 235, 0.94); color: #fff;
+  font-size: 0.73rem; font-weight: 700; cursor: pointer;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.45);
+  transition: transform 0.18s;
+}
+.img-edit-badge:hover { transform: scale(1.06); }
+body.edit-mode .img-edit-badge { display: inline-flex; align-items: center; gap: 4px; }
+body.edit-mode .editable-img-host {
+  outline: 2px dashed rgba(124, 58, 237, 0.65); outline-offset: -2px; cursor: pointer !important;
+}
+
+/* Bottom Floating Editor Dock */
+.editor-dock {
+  position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%) translateY(110px);
+  z-index: 1500;
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center;
+  padding: 9px 14px; border-radius: 999px;
+  background: var(--surface-solid); border: 1.5px solid var(--accent);
+  box-shadow: 0 14px 40px rgba(37, 99, 235, 0.24);
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+  max-width: 94vw;
+}
+body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
+.dock-label {
+  font-size: 0.76rem; font-weight: 700; color: var(--accent);
+  padding: 0 8px; white-space: nowrap;
+}
+.dock-btn {
+  padding: 6px 13px; border-radius: 999px; border: 1px solid var(--border-strong);
+  background: var(--surface-subtle); color: var(--text);
+  font-size: 0.76rem; font-weight: 700; cursor: pointer;
+  transition: all 0.18s; white-space: nowrap;
+}
+.dock-btn:hover { border-color: var(--accent); color: var(--accent); }
+.dock-btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.dock-btn.primary:hover { opacity: 0.9; color: #fff; }
+.dock-btn.export { background: var(--text); color: var(--bg); border-color: var(--text); }
+.dock-btn.danger:hover { border-color: #EF4444; color: #EF4444; }
+
+/* Image Replacement Modal */
+.modal-backdrop {
+  position: fixed; inset: 0; z-index: 2500;
+  background: rgba(9, 10, 15, 0.72); backdrop-filter: blur(8px);
+  display: none; align-items: center; justify-content: center; padding: 20px;
+}
+.modal-backdrop.open { display: flex; }
+.img-modal {
+  width: 100%; max-width: 500px;
+  background: var(--surface-solid); color: var(--text);
+  border: 1px solid var(--border-strong); border-radius: 22px;
+  padding: 24px 26px; box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
+}
+.img-modal h3 { font-size: 1.1rem; font-weight: 800; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center; }
+.modal-preview {
+  width: 100%; height: 185px; border-radius: 14px; overflow: hidden;
+  background: var(--surface-subtle); border: 1px solid var(--border);
+  display: flex; align-items: center; justify-content: center; margin-bottom: 14px;
+}
+.modal-preview img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.drop-zone {
+  border: 2px dashed var(--accent); border-radius: 14px;
+  padding: 16px; text-align: center; background: var(--accent-soft);
+  color: var(--accent); font-size: 0.83rem; font-weight: 600;
+  cursor: pointer; margin-bottom: 14px; transition: background 0.2s;
+}
+.drop-zone:hover, .drop-zone.dragover { background: rgba(37, 99, 235, 0.18); }
+.modal-field { margin-bottom: 12px; }
+.modal-field label { display: block; font-size: 0.76rem; font-weight: 700; color: var(--text-muted); margin-bottom: 5px; }
+.modal-field input {
+  width: 100%; padding: 9px 12px; border-radius: 10px;
+  border: 1px solid var(--border-strong); background: var(--surface-subtle);
+  color: var(--text); font-size: 0.84rem; outline: none;
+}
+.modal-field input:focus { border-color: var(--accent); }
+.modal-actions { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+
+/* ═══════════════════════════════════════════════════
+   Lightbox & Toast & Reveal
    ═══════════════════════════════════════════════════ */
 .lightbox {
   position: fixed; inset: 0; z-index: 2000;
-  background: rgba(9, 10, 15, 0.88);
-  backdrop-filter: blur(10px);
-  display: none; flex-direction: column; align-items: center; justify-content: center;
-  padding: 24px;
+  background: rgba(9, 10, 15, 0.88); backdrop-filter: blur(10px);
+  display: none; flex-direction: column; align-items: center; justify-content: center; padding: 24px;
 }
 .lightbox.open { display: flex; }
-.lightbox-stage {
-  position: relative; display: flex; align-items: center; justify-content: center;
-  max-width: 92vw; max-height: 80vh;
-}
-.lightbox img {
-  max-width: 88vw; max-height: 78vh; border-radius: 12px;
-  background: #fff; box-shadow: 0 24px 64px rgba(0,0,0,0.45);
-}
-.lightbox-caption {
-  color: #E5E7EB; font-size: 0.88rem; margin-top: 14px; text-align: center; max-width: 680px;
-}
+.lightbox img { max-width: 88vw; max-height: 78vh; border-radius: 12px; background: #fff; box-shadow: 0 24px 64px rgba(0,0,0,0.45); }
+.lightbox-caption { color: #E5E7EB; font-size: 0.88rem; margin-top: 14px; text-align: center; max-width: 680px; }
 .lb-btn {
   position: fixed; width: 42px; height: 42px; border-radius: 50%;
-  border: 1px solid rgba(255,255,255,0.2); background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.22); background: rgba(255,255,255,0.12);
   color: #fff; font-size: 1.25rem; cursor: pointer;
-  display: flex; align-items: center; justify-content: center;
-  transition: background 0.2s;
+  display: flex; align-items: center; justify-content: center; transition: background 0.2s;
 }
-.lb-btn:hover { background: rgba(255,255,255,0.25); }
+.lb-btn:hover { background: rgba(255,255,255,0.26); }
 .lb-close { top: 20px; right: 24px; }
 .lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
 .lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
 
 .toast {
-  position: fixed; bottom: 26px; left: 50%; transform: translateX(-50%) translateY(20px);
+  position: fixed; top: 82px; left: 50%; transform: translateX(-50%) translateY(-16px);
   padding: 10px 20px; border-radius: 999px;
   background: var(--text); color: var(--bg);
-  font-size: 0.83rem; font-weight: 600;
+  font-size: 0.82rem; font-weight: 700;
   opacity: 0; pointer-events: none; transition: all 0.25s; z-index: 3000;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.2);
 }
 .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-/* Scroll Reveal */
 .reveal {
-  opacity: 0; transform: translateY(18px);
-  transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+  opacity: 0; transform: translateY(22px) scale(0.985);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
-.reveal.visible { opacity: 1; transform: translateY(0); }
+.reveal.visible { opacity: 1; transform: translateY(0) scale(1); }
 
 /* ═══════════════════════════════════════════════════
    Responsive
    ═══════════════════════════════════════════════════ */
 @media (max-width: 1024px) {
-  .tile-intro { grid-column: span 12; }
-  .tile-profile { grid-column: span 12; }
+  .tile-intro, .tile-profile, .tile-edu, .tile-skill { grid-column: span 12; }
   .tile-metric { grid-column: span 6; }
   .kpi-strip { grid-template-columns: repeat(2, 1fr); }
   .intern-bullets { grid-template-columns: 1fr; }
   .photo-strip.cols-4 { grid-template-columns: repeat(2, 1fr); }
-  .projects-grid { grid-template-columns: 1fr; }
-  .tile-edu, .tile-skill { grid-column: span 12; }
-  .honors-campus-grid { grid-template-columns: 1fr; }
+  .projects-grid, .honors-campus-grid { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
 }
-
 @media (max-width: 768px) {
-  .nav { padding: 0 12px 0 16px; }
+  .nav { padding: 0 10px 0 16px; }
   .nav-links {
     display: none; position: fixed; top: 80px; left: 16px; right: 16px;
     flex-direction: column; align-items: stretch; gap: 4px;
@@ -728,37 +877,49 @@ button { font-family: inherit; }
   .nav-links a { padding: 10px 14px; font-size: 0.92rem; }
   .nav-pill-btn { display: none; }
   .mobile-menu-btn { display: inline-flex; }
-
   .hero-section { padding: 86px 0 24px; }
-  .tile-intro { padding: 24px 22px; }
-  .tile-profile { padding: 22px; }
-  .tile-metric { grid-column: span 6; padding: 18px; }
-  .intern-card { padding: 22px 20px; }
+  .tile-intro { padding: 24px 20px; }
+  .intern-card { padding: 22px 18px; }
   .photo-strip.cols-3 { grid-template-columns: repeat(2, 1fr); }
   .honors-list { grid-template-columns: 1fr; }
+  .chibi-widget { right: 12px; bottom: 14px; }
+  .chibi-body-wrap { width: 92px; height: 132px; }
+  .chibi-img { max-height: 126px; }
+  .chibi-bubble { max-width: 200px; font-size: 0.74rem; }
   .lb-prev, .lb-next { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .orb, .chibi-img, .gradient-text, .status-dot, .brand-dot { animation: none !important; }
+  .reveal { opacity: 1; transform: none; }
 }
 </style>
 </head>
 <body>
-<div class="ambient-bg" aria-hidden="true"></div>
+
+<div class="scroll-progress" id="scrollProgress"></div>
+<div class="ambient-bg" aria-hidden="true">
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+</div>
 
 <!-- ═══════════════ Floating Pill Navigation ═══════════════ -->
 <div class="nav-wrap">
   <nav class="nav" aria-label="主导航">
     <a href="#top" class="nav-brand">
       <span class="brand-dot"></span>
-      <span>ZHANG HAN</span>
+      <span data-editable data-edit-id="nav-brand">ZHANG HAN</span>
     </a>
     <div class="nav-links" id="navLinks">
       <a href="#internships">实习实战</a>
       <a href="#projects">项目案例</a>
-      <a href="#gallery">实拍图库</a>
+      <a href="#gallery">图库展厅</a>
       <a href="#education">教育与技能</a>
       <a href="#honors">荣誉与校园</a>
       <a href="#contact">联系我</a>
     </div>
     <div class="nav-right">
+      <button class="nav-edit-btn" id="editToggleBtn" title="开启在线编辑（支持改字与换图，快捷键 E）">✏️ 编辑</button>
       <button class="icon-btn" id="themeToggle" title="切换亮色/暗色主题" aria-label="切换主题">🌙</button>
       <a href="resume.html" class="nav-pill-btn">📄 简历 / PDF</a>
       <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="菜单">
@@ -771,27 +932,33 @@ button { font-family: inherit; }
 <main id="top" class="container">
 
   <!-- ═══════════════ Hero Bento Grid ═══════════════ -->
-  <section class="hero-section">
+  <section class="hero-section" data-chibi-section="hero">
     <div class="hero-bento">
 
       <!-- Main Intro Tile -->
       <div class="bento-card tile-intro reveal">
         <div>
-          <div class="status-pill">
-            <span class="status-dot"></span>
-            <span>华东理工大学硕士在读（2029届）· 杭州市 · 开放机会</span>
+          <div class="status-row">
+            <div class="status-pill">
+              <span class="status-dot"></span>
+              <span data-editable data-edit-id="hero-status">华东理工大学硕士在读（2029届）· 杭州市 · 开放机会</span>
+            </div>
+            <div class="kinetic-badge">
+              <span>⚡</span>
+              <span id="typingRole">硬件产品 · 系统工程</span><span class="typing-cursor"></span>
+            </div>
           </div>
           <h1 class="hero-title">
-            你好，我是 <span class="gradient-text">张涵</span>
+            你好，我是 <span class="gradient-text" data-editable data-edit-id="hero-name">张涵</span>
           </h1>
-          <p class="hero-sub">
+          <p class="hero-sub" data-editable data-edit-id="hero-sub">
             <strong>电子信息与测控仪器工科背景</strong>，横跨 <strong>Tier 1 智能驾驶系统工程</strong>、<strong>消费级 IoT 硬件质量体系</strong>与<strong>高端仪器硬件选型降本</strong>三段一线大厂实践，擅长把硬件底层原理与复杂客户需求转化为可落地的产品方案。
           </p>
           <div class="role-tags" aria-label="求职意向">
-            <span class="role-tag">🎯 硬件产品</span>
-            <span class="role-tag">🛠️ 技术支持</span>
-            <span class="role-tag">🧩 解决方案</span>
-            <span class="role-tag">🤝 售前工程师</span>
+            <span class="role-tag" data-editable data-edit-id="role-1">🎯 硬件产品</span>
+            <span class="role-tag" data-editable data-edit-id="role-2">🛠️ 技术支持</span>
+            <span class="role-tag" data-editable data-edit-id="role-3">🧩 解决方案</span>
+            <span class="role-tag" data-editable data-edit-id="role-4">🤝 售前工程师</span>
           </div>
         </div>
         <div class="hero-cta-row">
@@ -802,14 +969,18 @@ button { font-family: inherit; }
       </div>
 
       <!-- Right Profile Card -->
-      <div class="bento-card tile-profile reveal">
+      <div class="bento-card tile-profile tilt-card reveal">
         <div class="profile-top">
-          <div class="avatar-ring">
-            <img src="photo.jpg" alt="张涵个人证件照">
+          <div class="avatar-stage editable-img-host" data-img-id="avatar-main">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'avatar-main')">📷 换图</button>
+            <div class="avatar-ring" id="avatarRing" title="点击切换真人照 / 二次元形象">
+              <img id="avatarImg" src="photo.jpg" data-real-src="photo.jpg" data-chibi-src="assets/chibi_idle.png" alt="张涵个人形象">
+            </div>
+            <button class="avatar-flip-pill" id="avatarFlipBtn" type="button" title="切换真人/二次元头像">✨ 二次元</button>
           </div>
           <div>
-            <div class="profile-name">张涵</div>
-            <div class="profile-meta">
+            <div class="profile-name" data-editable data-edit-id="card-name">张涵</div>
+            <div class="profile-meta" data-editable data-edit-id="card-meta">
               华东理工大学（211 / 双一流）· 硕士<br>
               河南大学（双一流）· 本科
             </div>
@@ -819,19 +990,19 @@ button { font-family: inherit; }
         <div class="profile-info-list">
           <div class="info-item">
             <span class="info-k">研究方向</span>
-            <span class="info-v">机械臂 / 机器狗 + AI 软硬结合</span>
+            <span class="info-v" data-editable data-edit-id="info-research">机械臂 / 机器狗 + AI 软硬结合</span>
           </div>
           <div class="info-item">
             <span class="info-k">所在城市</span>
-            <span class="info-v">浙江省 · 杭州市</span>
+            <span class="info-v" data-editable data-edit-id="info-city">浙江省 · 杭州市</span>
           </div>
           <div class="info-item">
             <span class="info-k">本科 GPA</span>
-            <span class="info-v">3.3（专业排名 30/100）</span>
+            <span class="info-v" data-editable data-edit-id="info-gpa">3.3（专业排名 30/100）</span>
           </div>
           <div class="info-item">
             <span class="info-k">性格特质</span>
-            <span class="info-v">ENFJ · 强跨团队推动力</span>
+            <span class="info-v" data-editable data-edit-id="info-mbti">ENFJ · 强跨团队推动力</span>
           </div>
         </div>
 
@@ -844,40 +1015,40 @@ button { font-family: inherit; }
       </div>
 
       <!-- 4 Metric Bento Tiles -->
-      <div class="bento-card tile-metric reveal">
-        <div class="metric-tag">供应链降本 · 聚光科技</div>
-        <div class="metric-val green">近千万</div>
-        <div class="metric-desc">主导 1W–240W DC-DC 电源模块国产化替代分析并推入正式 BOM</div>
+      <div class="bento-card tile-metric tilt-card reveal">
+        <div class="metric-tag" data-editable data-edit-id="m1-tag">供应链降本 · 聚光科技</div>
+        <div class="metric-val green" data-editable data-edit-id="m1-val">近千万</div>
+        <div class="metric-desc" data-editable data-edit-id="m1-desc">主导 1W–240W DC-DC 电源模块国产化替代分析并推入正式 BOM</div>
       </div>
 
-      <div class="bento-card tile-metric reveal">
-        <div class="metric-tag">智驾需求治理 · 福瑞泰克</div>
-        <div class="metric-val blue">2349 条</div>
-        <div class="metric-desc">拉通 3 主机厂工单重建有效口径；11 车型底软收敛至 2 套 Base</div>
+      <div class="bento-card tile-metric tilt-card reveal">
+        <div class="metric-tag" data-editable data-edit-id="m2-tag">智驾需求治理 · 福瑞泰克</div>
+        <div class="metric-val blue" data-count="2349" data-suffix=" 条" data-editable data-edit-id="m2-val">2349 条</div>
+        <div class="metric-desc" data-editable data-edit-id="m2-desc">拉通 3 主机厂工单重建有效口径；11 车型底软收敛至 2 套 Base</div>
       </div>
 
-      <div class="bento-card tile-metric reveal">
-        <div class="metric-tag">大厂实战覆盖</div>
-        <div class="metric-val violet">3 段实习</div>
-        <div class="metric-desc">福瑞泰克智驾 · 海康威视萤石网络 · 聚光科技供应链与制造</div>
+      <div class="bento-card tile-metric tilt-card reveal">
+        <div class="metric-tag" data-editable data-edit-id="m3-tag">大厂实战覆盖</div>
+        <div class="metric-val violet" data-count="3" data-suffix=" 段实习" data-editable data-edit-id="m3-val">3 段实习</div>
+        <div class="metric-desc" data-editable data-edit-id="m3-desc">福瑞泰克智驾 · 海康威视萤石网络 · 聚光科技供应链与制造</div>
       </div>
 
-      <div class="bento-card tile-metric reveal">
-        <div class="metric-tag">组织与传播力 · 校宣传部</div>
-        <div class="metric-val amber">50w+</div>
-        <div class="metric-desc">任校党委宣传部组长，推动“河南大学”官方抖音全网粉丝破 50w+</div>
+      <div class="bento-card tile-metric tilt-card reveal">
+        <div class="metric-tag" data-editable data-edit-id="m4-tag">组织与传播力 · 校宣传部</div>
+        <div class="metric-val amber" data-count="50" data-suffix="w+" data-editable data-edit-id="m4-val">50w+</div>
+        <div class="metric-desc" data-editable data-edit-id="m4-desc">任校党委宣传部组长，推动“河南大学”官方抖音全网粉丝破 50w+</div>
       </div>
 
     </div>
   </section>
 
   <!-- ═══════════════ Internships Section (3 Companies) ═══════════════ -->
-  <section class="section" id="internships">
+  <section class="section" id="internships" data-chibi-section="internships">
     <div class="sec-head reveal">
       <div>
         <div class="sec-eyebrow">01 / Internships</div>
-        <h2 class="sec-title">三段大厂一线实习经历</h2>
-        <p class="sec-sub">覆盖汽车智能驾驶 Tier 1 系统工程、消费级 IoT 硬件质量运营、高端仪器硬件选型与 PCBA 产线实操（图片与文本中的客户/项目代号及个人敏感信息均已脱敏打码）。</p>
+        <h2 class="sec-title" data-editable data-edit-id="sec-intern-title">三段大厂一线实习经历</h2>
+        <p class="sec-sub" data-editable data-edit-id="sec-intern-sub">覆盖汽车智能驾驶 Tier 1 系统工程、消费级 IoT 硬件质量运营、高端仪器硬件选型与 PCBA 产线实操（图片与文本中的客户/项目代号及个人敏感信息均已脱敏打码）。</p>
       </div>
       <div class="filter-bar" role="tablist" aria-label="筛选实习经历">
         <button class="filter-btn active" data-intern-filter="all">全部 (3)</button>
@@ -895,60 +1066,53 @@ button { font-family: inherit; }
           <div class="intern-company-row">
             <div class="company-badge ft">FT</div>
             <div>
-              <h3 class="intern-company">福瑞泰克智能系统有限公司（Freetech 智能驾驶）</h3>
-              <div class="intern-role">系统工程师 / ADAS 系统需求工程实习生 · 汽车 Tier 1 智能驾驶</div>
+              <h3 class="intern-company" data-editable data-edit-id="ft-company">福瑞泰克智能系统有限公司（Freetech 智能驾驶）</h3>
+              <div class="intern-role" data-editable data-edit-id="ft-role">系统工程师 / ADAS 系统需求工程实习生 · 汽车 Tier 1 智能驾驶</div>
             </div>
           </div>
           <div class="intern-right-meta">
-            <span class="period-badge">2026.10 - 2027.03</span>
+            <span class="period-badge" data-editable data-edit-id="ft-period">2026.10 - 2027.03</span>
             <span class="privacy-note">🔒 客户与车型代号已脱敏</span>
           </div>
         </div>
 
         <div class="kpi-strip">
-          <div class="kpi-box">
-            <div class="kpi-num">4175 → 2349</div>
-            <div class="kpi-lbl">3 主机厂有效工单口径重建</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-num">11 车型 → 2 Base</div>
-            <div class="kpi-lbl">4 工作日产出 19 张核对表</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-num">37 条偏差 / 6 修复</div>
-            <div class="kpi-lbl">CAN/DBC 比对与问题单定位</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-num">245 项 · 0 失败</div>
-            <div class="kpi-lbl">报告脚本自动化校验通过</div>
-          </div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="ft-k1">4175 → 2349</div><div class="kpi-lbl" data-editable data-edit-id="ft-l1">3 主机厂有效工单口径重建</div></div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="ft-k2">11 车型 → 2 Base</div><div class="kpi-lbl" data-editable data-edit-id="ft-l2">4 工作日产出 19 张核对表</div></div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="ft-k3">37 条偏差 / 6 修复</div><div class="kpi-lbl" data-editable data-edit-id="ft-l3">CAN/DBC 比对与问题单定位</div></div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="ft-k4">245 项 · 0 失败</div><div class="kpi-lbl" data-editable data-edit-id="ft-l4">报告脚本自动化校验通过</div></div>
         </div>
 
-        <ul class="intern-bullets">
+        <ul class="intern-bullets" data-editable data-edit-id="ft-bullets">
           <li><strong>OEM 需求洞察与治理：</strong>拉通 3 个主机厂项目全量工单，剔除 1826 条目录节点重建有效统计口径（4175→2349 条），纠正工作量虚高近八成并识别审批跳过风险；跨 8 个项目空间回收核对 <strong>735 条需求工作项</strong>。</li>
           <li><strong>跨团队底软合并落地：</strong>独立负责某主机厂系列 <strong>11 个车型底软 Base 合并</strong>（按硬件收敛为 2 套 Base），拉通系统、软件、测试、硬件四方口径，4 个工作日产出 19 张核对表、144 行一致性判定与 61 条修正记录，待确认项由 <strong>21 条收敛至 2 条</strong>。</li>
           <li><strong>CAN/DBC 与问题单闭环：</strong>完成 CAN 矩阵与 DBC 报文级/信号级比对，定位 37 条未同步项；独立解析 J1939 DBC（58 报文/237 信号，中文覆盖 100%）并梳理 41 页 UDS 诊断 DID 映射；分析 10 条 ADAS 问题单，结合 CANoe 日志与 A2L/标定数据使 <strong>6 条落到可执行修复点</strong>（AEB 持续 Override、LCC 压线退出、动态标定失败等）。</li>
           <li><strong>自动化工具与方法沉淀：</strong>将报告工作流由 1 类扩至 2 类并自建取数与校验脚本（245 项校验 0 失败）；搭建每周定时运行的 AI 复盘与知识库沉淀工作流（已迭代至 v1.4），累计沉淀 <strong>30 余篇</strong>工程知识记录与交付手册。</li>
         </ul>
+        <button class="add-bullet-btn" type="button" onclick="addBullet('ft-bullets')">＋ 新增一条要点</button>
 
         <div class="photo-strip-label">
           <span>智驾台架与工程日常实拍（敏感屏幕与编号已打码）</span>
-          <span>点击放大预览</span>
+          <span>点击放大预览 · 编辑模式可换图</span>
         </div>
         <div class="photo-strip cols-4">
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ft_bench_can.jpg" data-caption="福瑞泰克｜PEAK PCAN-USB X6 多通道 CAN 诊断台架与直流电源联调实拍（诊断屏幕及标签已脱敏）">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-ft-1" data-group="intern" data-src="assets/ft_bench_can.jpg" data-caption="福瑞泰克｜PEAK PCAN-USB X6 多通道 CAN 诊断台架与直流电源联调实拍（诊断屏幕及标签已脱敏）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-ft-1')">📷 换图</button>
             <img src="assets/ft_bench_can.jpg" alt="PCAN-USB X6 智驾 CAN 诊断台架" loading="lazy">
             <div class="photo-caption">PCAN-USB X6 智驾 CAN 诊断台架</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ft_workstation.jpg" data-caption="福瑞泰克｜多屏工程工作站：CAN 矩阵核对、需求梳理与脚本自动化（屏幕及笔记内容已脱敏）">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-ft-2" data-group="intern" data-src="assets/ft_workstation.jpg" data-caption="福瑞泰克｜多屏工程工作站：CAN 矩阵核对、需求梳理与脚本自动化（屏幕及笔记内容已脱敏）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-ft-2')">📷 换图</button>
             <img src="assets/ft_workstation.jpg" alt="多屏工作站与需求分析日常" loading="lazy">
             <div class="photo-caption">多屏工作站 · 需求与矩阵核对</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ft_ecu_closeup.jpg" data-caption="福瑞泰克｜智驾雷达/域控硬件样件与 CAN 线束台架调试特写（器件条码已脱敏）">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-ft-3" data-group="intern" data-src="assets/ft_ecu_closeup.jpg" data-caption="福瑞泰克｜智驾雷达/域控硬件样件与 CAN 线束台架调试特写（器件条码已脱敏）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-ft-3')">📷 换图</button>
             <img src="assets/ft_ecu_closeup.jpg" alt="智驾硬件模块与 CAN 线束调试" loading="lazy">
             <div class="photo-caption">智驾硬件模块与 CAN 线束调试</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ft_samples.jpg" data-caption="福瑞泰克｜多版本智驾硬件样件盒与专用测试线束管理">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-ft-4" data-group="intern" data-src="assets/ft_samples.jpg" data-caption="福瑞泰克｜多版本智驾硬件样件盒与专用测试线束管理">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-ft-4')">📷 换图</button>
             <img src="assets/ft_samples.jpg" alt="智驾硬件样件盒与测试线束" loading="lazy">
             <div class="photo-caption">智驾硬件样件与测试线束</div>
           </div>
@@ -961,56 +1125,48 @@ button { font-family: inherit; }
           <div class="intern-company-row">
             <div class="company-badge hik">HIK</div>
             <div>
-              <h3 class="intern-company">海康威视 · 萤石网络（EZVIZ）</h3>
-              <div class="intern-role hik">测试工程师 · 质量运营部 / 硬件质量运营部（质量运营 IoT 1部 · 智能监控 3 组）</div>
+              <h3 class="intern-company" data-editable data-edit-id="hik-company">海康威视 · 萤石网络（EZVIZ）</h3>
+              <div class="intern-role hik" data-editable data-edit-id="hik-role">测试工程师 · 质量运营部 / 硬件质量运营部（质量运营 IoT 1部 · 智能监控 3 组）</div>
             </div>
           </div>
           <div class="intern-right-meta">
-            <span class="period-badge">2026.08 · 短期实习</span>
+            <span class="period-badge" data-editable data-edit-id="hik-period">2026.08 · 短期实习</span>
             <span class="privacy-note">🔒 证件号与资产码已脱敏</span>
           </div>
         </div>
 
         <div class="kpi-strip">
-          <div class="kpi-box">
-            <div class="kpi-num">智能摄像机 IPC</div>
-            <div class="kpi-lbl">音视频 / 云台 / 红外夜视测试</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-num">端 · 云 · App</div>
-            <div class="kpi-lbl">固件与萤石云联动闭环验证</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-num">7×24 稳定性</div>
-            <div class="kpi-lbl">弱网丢包 / 断网重连 / 冷启动</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-num">质量运营闭环</div>
-            <div class="kpi-lbl">用例执行 / 缺陷跟踪 / 回归验证</div>
-          </div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="hik-k1">智能摄像机 IPC</div><div class="kpi-lbl" data-editable data-edit-id="hik-l1">音视频 / 云台 / 红外夜视测试</div></div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="hik-k2">端 · 云 · App</div><div class="kpi-lbl" data-editable data-edit-id="hik-l2">固件与萤石云联动闭环验证</div></div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="hik-k3">7×24 稳定性</div><div class="kpi-lbl" data-editable data-edit-id="hik-l3">弱网丢包 / 断网重连 / 冷启动</div></div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="hik-k4">质量运营闭环</div><div class="kpi-lbl" data-editable data-edit-id="hik-l4">用例执行 / 缺陷跟踪 / 回归验证</div></div>
         </div>
 
-        <ul class="intern-bullets">
+        <ul class="intern-bullets" data-editable data-edit-id="hik-bullets">
           <li><strong>智能监控功能与端云联动测试：</strong>围绕消费级智能摄像机（IPC）开展硬件及交互功能测试，覆盖实时音视频预览、云台（PTZ）控制、双向语音对讲、ICR 红外夜视切换、SD 卡/云存储录像回放，以及设备固件与手机端 App 的联动闭环验证。</li>
           <li><strong>稳定性、弱网与异常容错验证：</strong>参与 7×24 小时长时间连续运行监控、弱网丢包/断网自动重连与频繁断电冷启动等可靠性场景验证，协助排查画面花屏卡顿、设备离线无法自恢复及存储循环覆盖异常。</li>
           <li><strong>测试用例执行与缺陷闭环跟踪：</strong>依据产品规格文档与测试大纲执行功能与边界测试用例，通过缺陷管理系统提交 Bug、复现异常场景并辅助抓取日志，协同硬件与嵌软工程师推进问题修复及版本回归。</li>
           <li><strong>质量运营体系与信息安全合规：</strong>系统接触消费级 IoT 硬件从研发验证到转产（PV/MP）的质量门禁、缺陷统计分析及严格的企业信息安全规范；因华东理工大学硕士入学报到衔接而为期较短，但有效补齐了消费级智能硬件的质量保障视角。</li>
         </ul>
+        <button class="add-bullet-btn" type="button" onclick="addBullet('hik-bullets')">＋ 新增一条要点</button>
 
         <div class="photo-strip-label">
           <span>入职实拍留档（已打码）与智能监控测试场景示意</span>
-          <span>点击放大预览</span>
+          <span>点击放大预览 · 编辑模式可随时替换为你的新照片</span>
         </div>
         <div class="photo-strip cols-3">
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/hikvision_ezviz.jpg" data-caption="海康威视 · 萤石网络｜硬件质量运营部（质量运营 IoT 1部 · 智能监控 3 组）测试工程师入职界面（证件号与资产编号已脱敏）">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-1" data-group="intern" data-src="assets/hikvision_ezviz.jpg" data-caption="海康威视 · 萤石网络｜硬件质量运营部（质量运营 IoT 1部 · 智能监控 3 组）测试工程师入职界面（证件号与资产编号已脱敏）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-hik-1')">📷 换图</button>
             <img src="assets/hikvision_ezviz.jpg" alt="海康威视萤石网络硬件质量运营部入职界面" loading="lazy">
             <div class="photo-caption">海康萤石 · 硬件质量运营部入职（脱敏）</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ezviz_camera_bench.jpg" data-caption="智能监控硬件测试场景示意｜面向 IPC 摄像机开展音视频流帧率、Wi-Fi 弱网重连与连续运行稳定性验证">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-2" data-group="intern" data-src="assets/ezviz_camera_bench.jpg" data-caption="智能监控硬件测试场景示意｜面向 IPC 摄像机开展音视频流帧率、Wi-Fi 弱网重连与连续运行稳定性验证">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-hik-2')">📷 换图</button>
             <img src="assets/ezviz_camera_bench.jpg" alt="智能监控摄像机硬件与弱网测试场景示意" loading="lazy">
             <div class="photo-caption">IPC 摄像机功能与稳定性测试（场景示意）</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/ezviz_iot_flow.jpg" data-caption="端-云-App 质量验证链路示意｜设备固件、云端服务、移动端预览与 7×24 可靠性门禁闭环">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-hik-3" data-group="intern" data-src="assets/ezviz_iot_flow.jpg" data-caption="端-云-App 质量验证链路示意｜设备固件、云端服务、移动端预览与 7×24 可靠性门禁闭环">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-hik-3')">📷 换图</button>
             <img src="assets/ezviz_iot_flow.jpg" alt="智能监控端云App质量验证链路示意" loading="lazy">
             <div class="photo-caption">端-云-App 联动与质量闭环（架构示意）</div>
           </div>
@@ -1023,68 +1179,63 @@ button { font-family: inherit; }
           <div class="intern-company-row">
             <div class="company-badge fpi">FPI</div>
             <div>
-              <h3 class="intern-company">聚光科技（杭州）股份有限公司</h3>
-              <div class="intern-role fpi">硬件选型工程师 · 供应链中心 / PCBA 制造部</div>
+              <h3 class="intern-company" data-editable data-edit-id="fpi-company">聚光科技（杭州）股份有限公司</h3>
+              <div class="intern-role fpi" data-editable data-edit-id="fpi-role">硬件选型工程师 · 供应链中心 / PCBA 制造部</div>
             </div>
           </div>
           <div class="intern-right-meta">
-            <span class="period-badge">2025.12 - 2026.02</span>
+            <span class="period-badge" data-editable data-edit-id="fpi-period">2025.12 - 2026.02</span>
             <span class="privacy-note">🔒 工号与内部单板编号已脱敏</span>
           </div>
         </div>
 
         <div class="kpi-strip">
-          <div class="kpi-box">
-            <div class="kpi-num">近千万</div>
-            <div class="kpi-lbl">DC-DC 单品类降本分析</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-num">1W - 240W</div>
-            <div class="kpi-lbl">四维电源国产化替代矩阵</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-num">最高 93%</div>
-            <div class="kpi-lbl">转换效率 / 纹波 / 隔离对标</div>
-          </div>
-          <div class="kpi-box">
-            <div class="kpi-num">16 款单板</div>
-            <div class="kpi-lbl">10 自动工装 + 6 手动实测</div>
-          </div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="fpi-k1">近千万</div><div class="kpi-lbl" data-editable data-edit-id="fpi-l1">DC-DC 单品类降本分析</div></div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="fpi-k2">1W - 240W</div><div class="kpi-lbl" data-editable data-edit-id="fpi-l2">四维电源国产化替代矩阵</div></div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="fpi-k3">最高 93%</div><div class="kpi-lbl" data-editable data-edit-id="fpi-l3">转换效率 / 纹波 / 隔离对标</div></div>
+          <div class="kpi-box"><div class="kpi-num" data-editable data-edit-id="fpi-k4">16 款单板</div><div class="kpi-lbl" data-editable data-edit-id="fpi-l4">10 自动工装 + 6 手动实测</div></div>
         </div>
 
-        <ul class="intern-bullets">
+        <ul class="intern-bullets" data-editable data-edit-id="fpi-bullets">
           <li><strong>DC-DC 电源模块国产化替代选型：</strong>针对金升阳（Mornsun）等主流品牌 1W–240W 功率段电源模块，从<strong>隔离电压、转换效率（最高 93%）、纹波、封装尺寸</strong>四维度建立评估矩阵，横向对比 EXPSU、华源等国产供应商的 Pin-to-Pin 替代方案。</li>
           <li><strong>跨部门评审与 BOM 落地：</strong>协同研发确认电路性能一致性与可靠性指标，联合采购完成定价审批与供应商开发评审；输出物料降本分析报告并推动替代方案进入正式 BOM，实现<strong>单品类降本近千万</strong>。</li>
           <li><strong>Sourcing 全流程方法沉淀：</strong>系统掌握从供应商筛选、技术对标、成本建模到定价审批与物料信息变更管理的全链路逻辑，建立由产品性能反推供应链优化的工作方法。</li>
           <li><strong>PCBA 制造部产线实操闭环：</strong>系统学习 DIP/SMT 焊接工艺、元器件极性识别、芯片烧录与 OA 在线库反冲料调拨；熟练使用 Rigol 示波器、优利德 3315 万用表、绝缘电阻摇表及自动测试治具，独立完成 <strong>10 款自动工装测试与 6 款手动单板测试</strong>。</li>
         </ul>
+        <button class="add-bullet-btn" type="button" onclick="addBullet('fpi-bullets')">＋ 新增一条要点</button>
 
         <div class="photo-strip-label">
           <span>供应链中心与 PCBA 产线测试实拍（工号与内部型号已打码）</span>
-          <span>点击放大预览</span>
+          <span>点击放大预览 · 编辑模式可换图</span>
         </div>
         <div class="photo-strip cols-3">
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_badge.jpg" data-caption="聚光科技｜供应链中心实习工牌（工号已脱敏）">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-fpi-1" data-group="intern" data-src="assets/fpi_badge.jpg" data-caption="聚光科技｜供应链中心实习工牌（工号已脱敏）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-fpi-1')">📷 换图</button>
             <img src="assets/fpi_badge.jpg" alt="聚光科技供应链中心工牌" loading="lazy">
             <div class="photo-caption">聚光科技 · 供应链中心工牌</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_test_fixture.jpg" data-caption="聚光科技｜PCBA 自动工装测试治具实操（内部型号标签已脱敏）">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-fpi-2" data-group="intern" data-src="assets/fpi_test_fixture.jpg" data-caption="聚光科技｜PCBA 自动工装测试治具实操（内部型号标签已脱敏）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-fpi-2')">📷 换图</button>
             <img src="assets/fpi_test_fixture.jpg" alt="PCBA 自动工装测试治具" loading="lazy">
             <div class="photo-caption">PCBA 自动工装测试治具</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_pcba_annotated.jpg" data-caption="聚光科技｜多层工业 PCBA 单板元器件识别与功能区块手写标注复盘">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-fpi-3" data-group="intern" data-src="assets/fpi_pcba_annotated.jpg" data-caption="聚光科技｜多层工业 PCBA 单板元器件识别与功能区块手写标注复盘">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-fpi-3')">📷 换图</button>
             <img src="assets/fpi_pcba_annotated.jpg" alt="PCBA 元器件识别标注图" loading="lazy">
             <div class="photo-caption">工业单板元器件识别标注</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_oscilloscope.jpg" data-caption="聚光科技｜普源精电 Rigol 示波器与信号发生器单板测试工位">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-fpi-4" data-group="intern" data-src="assets/fpi_oscilloscope.jpg" data-caption="聚光科技｜普源精电 Rigol 示波器与信号发生器单板测试工位">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-fpi-4')">📷 换图</button>
             <img src="assets/fpi_oscilloscope.jpg" alt="Rigol 示波器与信号发生器测试台" loading="lazy">
             <div class="photo-caption">Rigol 示波器与信号发生器测试台</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_smt_reels.jpg" data-caption="聚光科技｜SMT 贴片料架与电子物料编码规则归类实训（货架编号已脱敏）">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-fpi-5" data-group="intern" data-src="assets/fpi_smt_reels.jpg" data-caption="聚光科技｜SMT 贴片料架与电子物料编码规则归类实训（货架编号已脱敏）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-fpi-5')">📷 换图</button>
             <img src="assets/fpi_smt_reels.jpg" alt="SMT 贴片料架与物料管理" loading="lazy">
             <div class="photo-caption">SMT 贴片料架与物料归类</div>
           </div>
-          <div class="photo-tile lightbox-trigger" data-group="intern" data-src="assets/fpi_pcba_board.jpg" data-caption="聚光科技｜高密度工业控制 PCBA 单板结构与接口实拍">
+          <div class="photo-tile editable-img-host lightbox-trigger" data-img-id="img-fpi-6" data-group="intern" data-src="assets/fpi_pcba_board.jpg" data-caption="聚光科技｜高密度工业控制 PCBA 单板结构与接口实拍">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-fpi-6')">📷 换图</button>
             <img src="assets/fpi_pcba_board.jpg" alt="工业控制 PCBA 单板实拍" loading="lazy">
             <div class="photo-caption">高密度工业控制 PCBA 单板</div>
           </div>
@@ -1095,18 +1246,18 @@ button { font-family: inherit; }
   </section>
 
   <!-- ═══════════════ Projects Bento Section ═══════════════ -->
-  <section class="section" id="projects">
+  <section class="section" id="projects" data-chibi-section="projects">
     <div class="sec-head reveal">
       <div>
         <div class="sec-eyebrow">02 / Projects</div>
-        <h2 class="sec-title">核心项目与工程成果</h2>
-        <p class="sec-sub">从机器人仿真端云闭环、嵌入式硬件实物联调，到国家授权结构专利与 AI Agent 效率工具实践。</p>
+        <h2 class="sec-title" data-editable data-edit-id="sec-proj-title">核心项目与工程成果</h2>
+        <p class="sec-sub" data-editable data-edit-id="sec-proj-sub">从机器人仿真端云闭环、嵌入式硬件实物联调，到国家授权结构专利与 AI Agent 效率工具实践。</p>
       </div>
     </div>
 
     <div class="projects-grid">
 
-      <!-- Project 1: Robotic Arm Sorting -->
+      <!-- Project 1 -->
       <article class="bento-card proj-card reveal">
         <div class="proj-media">
           <svg viewBox="0 0 380 212" width="100%" style="max-width:390px;" xmlns="http://www.w3.org/2000/svg" aria-label="机械臂融合分拣系统端云架构图">
@@ -1128,12 +1279,10 @@ button { font-family: inherit; }
             <rect x="18" y="144" width="142" height="48" rx="8" fill="var(--accent-soft)" stroke="#2563EB"/>
             <text x="89" y="165" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563EB" font-family="sans-serif">MuJoCo 机械臂仿真</text>
             <text x="89" y="180" text-anchor="middle" font-size="8.8" fill="#2563EB" font-family="sans-serif">轨迹抓取与分拣执行闭环</text>
-
             <line x1="172" y1="78" x2="210" y2="78" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arr)"/>
             <line x1="210" y1="134" x2="172" y2="134" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arr)"/>
             <rect x="174" y="91" width="34" height="30" rx="6" fill="#2563EB"/>
             <text x="191" y="110" text-anchor="middle" font-size="8.8" font-weight="700" fill="#fff" font-family="monospace">MQTT</text>
-
             <rect x="212" y="6" width="162" height="200" rx="12" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
             <text x="224" y="25" font-size="10.5" font-weight="700" fill="#059669" font-family="sans-serif">云端监控与告警 (Cloud)</text>
             <rect x="224" y="38" width="138" height="44" rx="8" fill="var(--surface-subtle)"/>
@@ -1150,11 +1299,11 @@ button { font-family: inherit; }
         <div class="proj-body">
           <div>
             <div class="proj-meta-top">
-              <span class="proj-type">机器人仿真 + IoT 原型</span>
-              <span class="proj-date">2026.01 - 2026.06 · 作者</span>
+              <span class="proj-type" data-editable data-edit-id="p1-type">机器人仿真 + IoT 原型</span>
+              <span class="proj-date" data-editable data-edit-id="p1-date">2026.01 - 2026.06 · 作者</span>
             </div>
-            <h3 class="proj-name">机械臂融合分拣系统</h3>
-            <p class="proj-desc">
+            <h3 class="proj-name" data-editable data-edit-id="p1-name">机械臂融合分拣系统</h3>
+            <p class="proj-desc" data-editable data-edit-id="p1-desc">
               面向果品分拣场景设计“端侧自主执行 + 云端监控告警”物联网原型，基于 <strong>MuJoCo</strong> 完成机械臂仿真及本机端云链路验证。围绕品质判定、断网作业与远程监控拆解模块边界与验收标准；结合 <strong>YOLO 视觉检测</strong>与模拟乙醇信号实现分级判定，通过 <strong>MQTT</strong> 搭建持久队列、事件去重与命令校验容错机制。
             </p>
           </div>
@@ -1168,19 +1317,22 @@ button { font-family: inherit; }
         </div>
       </article>
 
-      <!-- Project 2: STM32 Graduation Project -->
+      <!-- Project 2 -->
       <article class="bento-card proj-card reveal">
         <div class="proj-media">
-          <img src="graduation_project.png" alt="基于 STM32 的宿舍电器控制系统 PCB 实物图" class="lightbox-trigger" data-group="project" data-src="graduation_project.png" data-caption="本科毕业设计｜基于 STM32 的宿舍电器控制系统实物板，OLED 实时显示温湿度、光照强度与烟雾浓度">
+          <div class="proj-img-box editable-img-host lightbox-trigger" data-img-id="img-proj-stm32" data-group="project" data-src="graduation_project.png" data-caption="本科毕业设计｜基于 STM32 的宿舍电器控制系统实物板，OLED 实时显示温湿度、光照强度与烟雾浓度">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-proj-stm32')">📷 换图</button>
+            <img src="graduation_project.png" alt="基于 STM32 的宿舍电器控制系统 PCB 实物图">
+          </div>
         </div>
         <div class="proj-body">
           <div>
             <div class="proj-meta-top">
-              <span class="proj-type">本科毕业设计 · 嵌入式硬件</span>
-              <span class="proj-date">2026.02 - 2026.05 · 独立作者</span>
+              <span class="proj-type" data-editable data-edit-id="p2-type">本科毕业设计 · 嵌入式硬件</span>
+              <span class="proj-date" data-editable data-edit-id="p2-date">2026.02 - 2026.05 · 独立作者</span>
             </div>
-            <h3 class="proj-name">基于单片机的宿舍电器控制系统</h3>
-            <p class="proj-desc">
+            <h3 class="proj-name" data-editable data-edit-id="p2-name">基于单片机的宿舍电器控制系统</h3>
+            <p class="proj-desc" data-editable data-edit-id="p2-desc">
               以 <strong>STM32</strong> 为主控芯片，集成温湿度、烟雾、光敏及红外传感器实现多维环境监测与 <strong>OLED</strong> 实时显示，通过 <strong>ESP8266</strong> 接入机智云 IoT 平台实现手机端远程控制与自动报警联动。独立覆盖硬件选型、焊板搭建、I²C/单总线驱动编程与软硬件联调全流程。
             </p>
           </div>
@@ -1194,20 +1346,26 @@ button { font-family: inherit; }
         </div>
       </article>
 
-      <!-- Project 3: Utility Model Patent -->
+      <!-- Project 3 -->
       <article class="bento-card proj-card reveal">
         <div class="proj-media">
-          <img src="doc_img_2.png" alt="农机起拔装置结构建模图" class="lightbox-trigger" data-group="project" data-src="doc_img_2.png" data-caption="国家实用新型专利（ZL 2024 2 2632739.6）｜螺纹调节组件与一键脱附吸盘结构设计图" style="background:#fff;padding:6px;">
-          <img src="patent_certificate_full.png" alt="国家实用新型专利授权证书" class="lightbox-trigger" data-group="project" data-src="patent_certificate_full.png" data-caption="国家知识产权局授权证书｜一种用于农业机械的起拔装置（ZL 2024 2 2632739.6，2025.09 授权）">
+          <div class="proj-img-box editable-img-host lightbox-trigger" data-img-id="img-proj-cad" data-group="project" data-src="doc_img_2.png" data-caption="国家实用新型专利（ZL 2024 2 2632739.6）｜螺纹调节组件与一键脱附吸盘结构设计图">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-proj-cad')">📷 换图</button>
+            <img src="doc_img_2.png" alt="农机起拔装置结构建模图" style="background:#fff;padding:6px;">
+          </div>
+          <div class="proj-img-box editable-img-host lightbox-trigger" data-img-id="img-proj-cert" data-group="project" data-src="patent_certificate_full.png" data-caption="国家知识产权局授权证书｜一种用于农业机械的起拔装置（ZL 2024 2 2632739.6，2025.09 授权）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-proj-cert')">📷 换图</button>
+            <img src="patent_certificate_full.png" alt="国家实用新型专利授权证书">
+          </div>
         </div>
         <div class="proj-body">
           <div>
             <div class="proj-meta-top">
-              <span class="proj-type">国家实用新型专利 · 已授权</span>
-              <span class="proj-date">2023.11 - 2024.10（2025.09 授权）</span>
+              <span class="proj-type" data-editable data-edit-id="p3-type">国家实用新型专利 · 已授权</span>
+              <span class="proj-date" data-editable data-edit-id="p3-date">2023.11 - 2024.10（2025.09 授权）</span>
             </div>
-            <h3 class="proj-name">一种用于农业机械的起拔装置</h3>
-            <p class="proj-desc">
+            <h3 class="proj-name" data-editable data-edit-id="p3-name">一种用于农业机械的起拔装置</h3>
+            <p class="proj-desc" data-editable data-edit-id="p3-desc">
               第三发明人（专利号 <strong>ZL 2024 2 2632739.6</strong>，公告号 CN 223313909 U）。深度负责螺纹调节组件与吸盘脱离机构的方案设计与参数验证，优化低位适配逻辑以兼容不同凹陷车身；创新吸盘一键脱落机制提升维修效率，橡胶缓冲底座消除接触留痕并降低安装强度。
             </p>
           </div>
@@ -1220,7 +1378,7 @@ button { font-family: inherit; }
         </div>
       </article>
 
-      <!-- Project 4: AI Agent Workflow & Open Source -->
+      <!-- Project 4 -->
       <article class="bento-card proj-card reveal">
         <div class="proj-media">
           <svg viewBox="0 0 380 190" width="100%" style="max-width:390px;" xmlns="http://www.w3.org/2000/svg" aria-label="AI Agent 自动化工作流">
@@ -1243,12 +1401,12 @@ button { font-family: inherit; }
         <div class="proj-body">
           <div>
             <div class="proj-meta-top">
-              <span class="proj-type">AI Agent 提效 & 开源项目</span>
-              <span class="proj-date">2026 · 持续迭代</span>
+              <span class="proj-type" data-editable data-edit-id="p4-type">AI Agent 提效 & 开源项目</span>
+              <span class="proj-date" data-editable data-edit-id="p4-date">2026 · 持续迭代</span>
             </div>
-            <h3 class="proj-name">Resume Crafter & 工程知识自动化流</h3>
-            <p class="proj-desc">
-              熟练运用 <strong>Codex、WorkBuddy、Figma + Agent</strong> 打造可复用效率流：开源 7 模块简历优化 Skill（`resume-crafter`），并在智驾实习中落地报告取数校验脚本（245 项校验零失败）及每周定时复盘工作流，实现事实约束下的高质量文档沉淀。
+            <h3 class="proj-name" data-editable data-edit-id="p4-name">Resume Crafter & 工程知识自动化流</h3>
+            <p class="proj-desc" data-editable data-edit-id="p4-desc">
+              熟练运用 <strong>Codex、WorkBuddy、Figma + Agent</strong> 打造可复用效率流：开源 7 模块简历优化 Skill（resume-crafter），并在智驾实习中落地报告取数校验脚本（245 项校验零失败）及每周定时复盘工作流，实现事实约束下的高质量文档沉淀。
             </p>
           </div>
           <div>
@@ -1269,12 +1427,12 @@ button { font-family: inherit; }
   </section>
 
   <!-- ═══════════════ Visual Engineering Proof Gallery ═══════════════ -->
-  <section class="section" id="gallery">
+  <section class="section" id="gallery" data-chibi-section="gallery">
     <div class="sec-head reveal">
       <div>
         <div class="sec-eyebrow">03 / Visual Proof</div>
-        <h2 class="sec-title">一线工程实拍图库</h2>
-        <p class="sec-sub">所有敏感屏幕、证件号、工号与内部型号均已完成脱敏打码处理，点击任意照片可全屏切换浏览。</p>
+        <h2 class="sec-title" data-editable data-edit-id="sec-gal-title">一线工程实拍与架构图库</h2>
+        <p class="sec-sub" data-editable data-edit-id="sec-gal-sub">所有敏感屏幕、证件号、工号与内部型号均已脱敏打码；点击顶部「✏️ 编辑」可随时一键替换、上传新图或隐藏任意卡片。</p>
       </div>
       <div class="filter-bar" role="tablist" aria-label="筛选实拍图库">
         <button class="filter-btn active" data-gallery-filter="all">全部 (14)</button>
@@ -1286,73 +1444,87 @@ button { font-family: inherit; }
     </div>
 
     <div class="gallery-grid reveal">
-      <div class="gallery-item lightbox-trigger" data-gcat="adas" data-src="assets/ft_bench_can.jpg" data-caption="福瑞泰克｜PEAK PCAN-USB X6 多通道 CAN 诊断台架联调（已脱敏）">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-1" data-gcat="adas" data-src="assets/ft_bench_can.jpg" data-caption="福瑞泰克｜PEAK PCAN-USB X6 多通道 CAN 诊断台架联调（已脱敏）">
         <span class="gallery-tag">智驾台架</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-1')">📷 换图</button>
         <img src="assets/ft_bench_can.jpg" alt="PCAN CAN 诊断台架" loading="lazy">
         <div class="photo-caption">PCAN-USB X6 智驾 CAN 诊断台架</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="adas" data-src="assets/ft_workstation.jpg" data-caption="福瑞泰克｜多屏工程工作站与需求梳理复盘（已脱敏）">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-2" data-gcat="adas" data-src="assets/ft_workstation.jpg" data-caption="福瑞泰克｜多屏工程工作站与需求梳理复盘（已脱敏）">
         <span class="gallery-tag">智驾台架</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-2')">📷 换图</button>
         <img src="assets/ft_workstation.jpg" alt="智驾多屏工作站" loading="lazy">
         <div class="photo-caption">多屏工作站与矩阵比对</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="adas" data-src="assets/ft_ecu_closeup.jpg" data-caption="福瑞泰克｜智驾雷达/域控硬件模块与 CAN 线束调试特写（已脱敏）">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-3" data-gcat="adas" data-src="assets/ft_ecu_closeup.jpg" data-caption="福瑞泰克｜智驾雷达/域控硬件模块与 CAN 线束调试特写（已脱敏）">
         <span class="gallery-tag">智驾台架</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-3')">📷 换图</button>
         <img src="assets/ft_ecu_closeup.jpg" alt="智驾硬件模块特写" loading="lazy">
         <div class="photo-caption">智驾硬件模块与线束调试</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="adas" data-src="assets/ft_samples.jpg" data-caption="福瑞泰克｜多版本智驾样件与测试线束管理">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-4" data-gcat="adas" data-src="assets/ft_samples.jpg" data-caption="福瑞泰克｜多版本智驾样件与测试线束管理">
         <span class="gallery-tag">智驾台架</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-4')">📷 换图</button>
         <img src="assets/ft_samples.jpg" alt="智驾硬件样件盒" loading="lazy">
         <div class="photo-caption">智驾硬件样件管理</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="quality" data-src="assets/hikvision_ezviz.jpg" data-caption="海康威视 · 萤石网络｜硬件质量运营部测试工程师入职界面（证件号与资产号已脱敏）">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-5" data-gcat="quality" data-src="assets/hikvision_ezviz.jpg" data-caption="海康威视 · 萤石网络｜硬件质量运营部测试工程师入职界面（证件号与资产号已脱敏）">
         <span class="gallery-tag">质量体系</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-5')">📷 换图</button>
         <img src="assets/hikvision_ezviz.jpg" alt="海康威视萤石网络质量运营部" loading="lazy">
         <div class="photo-caption">海康萤石 · 硬件质量运营部</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="quality" data-src="assets/ezviz_camera_bench.jpg" data-caption="海康萤石｜智能摄像机音视频流、弱网重连与稳定性测试场景示意">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-6" data-gcat="quality" data-src="assets/ezviz_camera_bench.jpg" data-caption="海康萤石｜智能摄像机音视频流、弱网重连与稳定性测试场景示意">
         <span class="gallery-tag">质量体系</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-6')">📷 换图</button>
         <img src="assets/ezviz_camera_bench.jpg" alt="智能监控摄像机硬件测试场景示意" loading="lazy">
         <div class="photo-caption">智能摄像机测试台（场景示意）</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="quality" data-src="assets/ezviz_iot_flow.jpg" data-caption="海康萤石｜智能监控端-云-App 联动与 7×24 稳定性验证链路示意">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-7" data-gcat="quality" data-src="assets/ezviz_iot_flow.jpg" data-caption="海康萤石｜智能监控端-云-App 联动与 7×24 稳定性验证链路示意">
         <span class="gallery-tag">质量体系</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-7')">📷 换图</button>
         <img src="assets/ezviz_iot_flow.jpg" alt="端云App质量验证链路示意" loading="lazy">
         <div class="photo-caption">端-云-App 质量闭环（示意）</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_badge.jpg" data-caption="聚光科技｜供应链中心实习工牌（工号已脱敏）">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-8" data-gcat="hardware" data-src="assets/fpi_badge.jpg" data-caption="聚光科技｜供应链中心实习工牌（工号已脱敏）">
         <span class="gallery-tag">硬件与产线</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-8')">📷 换图</button>
         <img src="assets/fpi_badge.jpg" alt="聚光科技供应链中心工牌" loading="lazy">
         <div class="photo-caption">聚光科技 · 供应链中心工牌</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_test_fixture.jpg" data-caption="聚光科技｜PCBA 自动工装测试治具实操（内部型号已脱敏）">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-9" data-gcat="hardware" data-src="assets/fpi_test_fixture.jpg" data-caption="聚光科技｜PCBA 自动工装测试治具实操（内部型号已脱敏）">
         <span class="gallery-tag">硬件与产线</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-9')">📷 换图</button>
         <img src="assets/fpi_test_fixture.jpg" alt="PCBA 自动工装测试治具" loading="lazy">
         <div class="photo-caption">PCBA 自动工装测试治具</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_pcba_annotated.jpg" data-caption="聚光科技｜多层工业 PCBA 单板元器件识别标注学习">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-10" data-gcat="hardware" data-src="assets/fpi_pcba_annotated.jpg" data-caption="聚光科技｜多层工业 PCBA 单板元器件识别标注学习">
         <span class="gallery-tag">硬件与产线</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-10')">📷 换图</button>
         <img src="assets/fpi_pcba_annotated.jpg" alt="PCBA 元器件标注图" loading="lazy">
         <div class="photo-caption">PCBA 元器件识别标注</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_oscilloscope.jpg" data-caption="聚光科技｜Rigol 示波器与信号发生器单板测试台">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-11" data-gcat="hardware" data-src="assets/fpi_oscilloscope.jpg" data-caption="聚光科技｜Rigol 示波器与信号发生器单板测试台">
         <span class="gallery-tag">硬件与产线</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-11')">📷 换图</button>
         <img src="assets/fpi_oscilloscope.jpg" alt="示波器测试台" loading="lazy">
         <div class="photo-caption">Rigol 示波器与信号发生器</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="hardware" data-src="assets/fpi_smt_reels.jpg" data-caption="聚光科技｜SMT 贴片料架与电子物料归类（货架码已脱敏）">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-12" data-gcat="hardware" data-src="assets/fpi_smt_reels.jpg" data-caption="聚光科技｜SMT 贴片料架与电子物料归类（货架码已脱敏）">
         <span class="gallery-tag">硬件与产线</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-12')">📷 换图</button>
         <img src="assets/fpi_smt_reels.jpg" alt="SMT 贴片料架" loading="lazy">
         <div class="photo-caption">SMT 贴片料架与物料编码</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="project" data-src="graduation_project.png" data-caption="本科毕业设计｜基于 STM32 的宿舍电器控制系统实物板">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-13" data-gcat="project" data-src="graduation_project.png" data-caption="本科毕业设计｜基于 STM32 的宿舍电器控制系统实物板">
         <span class="gallery-tag">项目与专利</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-13')">📷 换图</button>
         <img src="graduation_project.png" alt="STM32 毕业设计实物板" loading="lazy">
         <div class="photo-caption">STM32 毕业设计 PCB 实物</div>
       </div>
-      <div class="gallery-item lightbox-trigger" data-gcat="project" data-src="patent_certificate_full.png" data-caption="国家实用新型专利授权证书（ZL 2024 2 2632739.6）">
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-14" data-gcat="project" data-src="patent_certificate_full.png" data-caption="国家实用新型专利授权证书（ZL 2024 2 2632739.6）">
         <span class="gallery-tag">项目与专利</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-14')">📷 换图</button>
         <img src="patent_certificate_full.png" alt="实用新型专利证书" loading="lazy">
         <div class="photo-caption">国家实用新型专利授权证书</div>
       </div>
@@ -1360,28 +1532,25 @@ button { font-family: inherit; }
   </section>
 
   <!-- ═══════════════ Education & Skills Bento ═══════════════ -->
-  <section class="section" id="education">
+  <section class="section" id="education" data-chibi-section="education">
     <div class="sec-head reveal">
       <div>
         <div class="sec-eyebrow">04 / Education & Skills</div>
-        <h2 class="sec-title">教育背景与专业技能栈</h2>
+        <h2 class="sec-title" data-editable data-edit-id="sec-edu-title">教育背景与专业技能栈</h2>
       </div>
     </div>
 
     <div class="edu-skills-grid">
-      <!-- Master -->
       <div class="bento-card tile-edu reveal">
         <div class="edu-head">
           <div>
-            <span class="edu-school">华东理工大学</span>
-            <span class="edu-pill">211</span>
-            <span class="edu-pill">双一流</span>
-            <span class="edu-pill">硕士</span>
+            <span class="edu-school" data-editable data-edit-id="edu1-school">华东理工大学</span>
+            <span class="edu-pill">211</span><span class="edu-pill">双一流</span><span class="edu-pill">硕士</span>
           </div>
-          <span class="period-badge">2026.09 - 2029.06</span>
+          <span class="period-badge" data-editable data-edit-id="edu1-time">2026.09 - 2029.06</span>
         </div>
-        <div class="edu-sub">新一代电子信息技术（电子信息）</div>
-        <p class="edu-text">
+        <div class="edu-sub" data-editable data-edit-id="edu1-major">新一代电子信息技术（电子信息）</div>
+        <p class="edu-text" data-editable data-edit-id="edu1-desc">
           就读于<strong>精密智能运动控制与检测实验室</strong>，研究方向为以软硬结合为主的<strong>机械臂、机器狗 + AI</strong> 智能控制与检测系统。
         </p>
         <div class="tag-row">
@@ -1391,18 +1560,16 @@ button { font-family: inherit; }
         </div>
       </div>
 
-      <!-- Bachelor -->
       <div class="bento-card tile-edu reveal">
         <div class="edu-head">
           <div>
-            <span class="edu-school">河南大学</span>
-            <span class="edu-pill">双一流</span>
-            <span class="edu-pill">本科</span>
+            <span class="edu-school" data-editable data-edit-id="edu2-school">河南大学</span>
+            <span class="edu-pill">双一流</span><span class="edu-pill">本科</span>
           </div>
-          <span class="period-badge">2022.09 - 2026.06</span>
+          <span class="period-badge" data-editable data-edit-id="edu2-time">2022.09 - 2026.06</span>
         </div>
-        <div class="edu-sub">测控技术与仪器 · GPA 3.3（专业排名 30/100）</div>
-        <p class="edu-text">
+        <div class="edu-sub" data-editable data-edit-id="edu2-major">测控技术与仪器 · GPA 3.3（专业排名 30/100）</div>
+        <p class="edu-text" data-editable data-edit-id="edu2-desc">
           系统修读电子电路、自动控制、传感器与嵌入式核心课程，具备扎实的硬件原理分析与工程实验能力。
         </p>
         <div class="tag-row">
@@ -1414,68 +1581,54 @@ button { font-family: inherit; }
         </div>
       </div>
 
-      <!-- Skill 1 -->
       <div class="bento-card tile-skill reveal">
-        <div class="skill-icon-row"><span class="skill-cat">Hardware & Supply Chain</span></div>
-        <h3 class="skill-title">硬件电路、结构与供应链选型</h3>
-        <p class="skill-desc">使用立创 EDA 完成原理图绘制与多层 PCB 布线，SolidWorks 进行 3D 建模；熟悉 DC-DC/核心器件选型矩阵、BOM 降本与 PCBA 产线测试仪器。</p>
+        <span class="skill-cat">Hardware & Supply Chain</span>
+        <h3 class="skill-title" data-editable data-edit-id="sk1-title">硬件电路、结构与供应链选型</h3>
+        <p class="skill-desc" data-editable data-edit-id="sk1-desc">使用立创 EDA 完成原理图绘制与多层 PCB 布线，SolidWorks 进行 3D 建模；熟悉 DC-DC/核心器件选型矩阵、BOM 降本与 PCBA 产线测试仪器。</p>
         <div class="tag-row">
-          <span class="tag-pill hl">立创 EDA / PCB</span>
-          <span class="tag-pill hl">SolidWorks 3D</span>
-          <span class="tag-pill">BOM 降本分析</span>
-          <span class="tag-pill">Sourcing 全流程</span>
-          <span class="tag-pill">示波器 / 万用表</span>
+          <span class="tag-pill hl">立创 EDA / PCB</span><span class="tag-pill hl">SolidWorks 3D</span>
+          <span class="tag-pill">BOM 降本分析</span><span class="tag-pill">Sourcing 全流程</span><span class="tag-pill">示波器 / 万用表</span>
         </div>
       </div>
 
-      <!-- Skill 2 -->
       <div class="bento-card tile-skill reveal">
-        <div class="skill-icon-row"><span class="skill-cat">ADAS, Robotics & Embedded</span></div>
-        <h3 class="skill-title">智驾系统、机器人仿真与嵌入式</h3>
-        <p class="skill-desc">掌握 J1939 CAN 矩阵与 DBC 解析、UDS 诊断（DID/DTC）、AEB/LCC 功能逻辑；熟悉 MuJoCo、ManiSkill3、PyBullet、MATLAB 及 STM32/MQTT 开发。</p>
+        <span class="skill-cat">ADAS, Robotics & Embedded</span>
+        <h3 class="skill-title" data-editable data-edit-id="sk2-title">智驾系统、机器人仿真与嵌入式</h3>
+        <p class="skill-desc" data-editable data-edit-id="sk2-desc">掌握 J1939 CAN 矩阵与 DBC 解析、UDS 诊断（DID/DTC）、AEB/LCC 功能逻辑；熟悉 MuJoCo、ManiSkill3、PyBullet、MATLAB 及 STM32/MQTT 开发。</p>
         <div class="tag-row">
-          <span class="tag-pill hl">CAN / DBC / UDS</span>
-          <span class="tag-pill hl">MuJoCo / PyBullet</span>
-          <span class="tag-pill">ManiSkill3 / MATLAB</span>
-          <span class="tag-pill">STM32 / ROS2 / Linux</span>
+          <span class="tag-pill hl">CAN / DBC / UDS</span><span class="tag-pill hl">MuJoCo / PyBullet</span>
+          <span class="tag-pill">ManiSkill3 / MATLAB</span><span class="tag-pill">STM32 / ROS2 / Linux</span>
         </div>
       </div>
 
-      <!-- Skill 3 -->
       <div class="bento-card tile-skill reveal">
-        <div class="skill-icon-row"><span class="skill-cat">Product & Cross-Team Delivery</span></div>
-        <h3 class="skill-title">需求定义、跨团队协同与售前转化</h3>
-        <p class="skill-desc">擅长从杂乱业务数据中提炼 OEM 与用户真实诉求，拉通系统/软件/测试/硬件四方口径推动闭环，具备客户侧方案讲解与跨角色目标对齐能力。</p>
+        <span class="skill-cat">Product & Cross-Team Delivery</span>
+        <h3 class="skill-title" data-editable data-edit-id="sk3-title">需求定义、跨团队协同与售前转化</h3>
+        <p class="skill-desc" data-editable data-edit-id="sk3-desc">擅长从杂乱业务数据中提炼 OEM 与用户真实诉求，拉通系统/软件/测试/硬件四方口径推动闭环，具备客户侧方案讲解与跨角色目标对齐能力。</p>
         <div class="tag-row">
-          <span class="tag-pill hl">OEM 需求定义</span>
-          <span class="tag-pill hl">四方跨团队协同</span>
-          <span class="tag-pill">现象-层次-证据归因</span>
-          <span class="tag-pill">三源交叉核对</span>
+          <span class="tag-pill hl">OEM 需求定义</span><span class="tag-pill hl">四方跨团队协同</span>
+          <span class="tag-pill">现象-层次-证据归因</span><span class="tag-pill">三源交叉核对</span>
         </div>
       </div>
 
-      <!-- Skill 4 -->
       <div class="bento-card tile-skill reveal">
-        <div class="skill-icon-row"><span class="skill-cat">Programming, AI Agent & English</span></div>
-        <h3 class="skill-title">编程脚本、AI Agent 提效与外语</h3>
-        <p class="skill-desc">掌握 Python 编程与数据核对脚本开发；熟练使用 Codex、WorkBuddy 与 Figma + Agent 构建自动化工作流；英语 CET-4、考研英语 72。</p>
+        <span class="skill-cat">Programming, AI Agent & English</span>
+        <h3 class="skill-title" data-editable data-edit-id="sk4-title">编程脚本、AI Agent 提效与外语</h3>
+        <p class="skill-desc" data-editable data-edit-id="sk4-desc">掌握 Python 编程与数据核对脚本开发；熟练使用 Codex、WorkBuddy 与 Figma + Agent 构建自动化工作流；英语 CET-4、考研英语 72。</p>
         <div class="tag-row">
-          <span class="tag-pill hl">Python</span>
-          <span class="tag-pill hl">Codex / WorkBuddy</span>
-          <span class="tag-pill">Figma + Agent</span>
-          <span class="tag-pill">CET-4</span>
-          <span class="tag-pill hl">考研英语 72</span>
+          <span class="tag-pill hl">Python</span><span class="tag-pill hl">Codex / WorkBuddy</span>
+          <span class="tag-pill">Figma + Agent</span><span class="tag-pill">CET-4</span><span class="tag-pill hl">考研英语 72</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- ═══════════════ Honors & Campus Experience ═══════════════ -->
-  <section class="section" id="honors">
+  <section class="section" id="honors" data-chibi-section="honors">
     <div class="sec-head reveal">
       <div>
         <div class="sec-eyebrow">05 / Honors & Leadership</div>
-        <h2 class="sec-title">荣誉奖励与校园领导力</h2>
+        <h2 class="sec-title" data-editable data-edit-id="sec-hon-title">荣誉奖励与校园领导力</h2>
       </div>
     </div>
 
@@ -1483,36 +1636,12 @@ button { font-family: inherit; }
       <div class="bento-card honors-card reveal">
         <h3 style="font-size:1.1rem;font-weight:800;">🏆 奖项与认证</h3>
         <div class="honors-list">
-          <div class="honor-item">
-            <div class="honor-badge">国家级学科竞赛</div>
-            <div class="honor-name">“华为杯”全国大学生数学建模竞赛</div>
-            <div class="honor-sub">国家级三等奖</div>
-          </div>
-          <div class="honor-item">
-            <div class="honor-badge">国家知识产权</div>
-            <div class="honor-name">国家实用新型专利（第三发明人）</div>
-            <div class="honor-sub">ZL 2024 2 2632739.6 · 2025.09 授权</div>
-          </div>
-          <div class="honor-item">
-            <div class="honor-badge">省级学科竞赛</div>
-            <div class="honor-name">全国大学生数学竞赛</div>
-            <div class="honor-sub">省级三等奖</div>
-          </div>
-          <div class="honor-item">
-            <div class="honor-badge">体育特长认证</div>
-            <div class="honor-name">跆拳道国家二级运动员</div>
-            <div class="honor-sub">长期系统训练 · 强自律与抗压</div>
-          </div>
-          <div class="honor-item">
-            <div class="honor-badge">学业表彰</div>
-            <div class="honor-name">河南大学单项奖学金</div>
-            <div class="honor-sub">本科校级奖学金</div>
-          </div>
-          <div class="honor-item">
-            <div class="honor-badge">学生骨干</div>
-            <div class="honor-name">优秀班干部 & 优秀团员</div>
-            <div class="honor-sub">校级综合表彰</div>
-          </div>
+          <div class="honor-item"><div class="honor-badge">国家级学科竞赛</div><div class="honor-name" data-editable data-edit-id="h1">“华为杯”全国大学生数学建模竞赛</div><div class="honor-sub" data-editable data-edit-id="h1s">国家级三等奖</div></div>
+          <div class="honor-item"><div class="honor-badge">国家知识产权</div><div class="honor-name" data-editable data-edit-id="h2">国家实用新型专利（第三发明人）</div><div class="honor-sub" data-editable data-edit-id="h2s">ZL 2024 2 2632739.6 · 2025.09 授权</div></div>
+          <div class="honor-item"><div class="honor-badge">省级学科竞赛</div><div class="honor-name" data-editable data-edit-id="h3">全国大学生数学竞赛</div><div class="honor-sub" data-editable data-edit-id="h3s">省级三等奖</div></div>
+          <div class="honor-item"><div class="honor-badge">体育特长认证</div><div class="honor-name" data-editable data-edit-id="h4">跆拳道国家二级运动员</div><div class="honor-sub" data-editable data-edit-id="h4s">长期系统训练 · 强自律与抗压</div></div>
+          <div class="honor-item"><div class="honor-badge">学业表彰</div><div class="honor-name" data-editable data-edit-id="h5">河南大学单项奖学金</div><div class="honor-sub" data-editable data-edit-id="h5s">本科校级奖学金</div></div>
+          <div class="honor-item"><div class="honor-badge">学生骨干</div><div class="honor-name" data-editable data-edit-id="h6">优秀班干部 & 优秀团员</div><div class="honor-sub" data-editable data-edit-id="h6s">校级综合表彰</div></div>
         </div>
       </div>
 
@@ -1521,21 +1650,21 @@ button { font-family: inherit; }
         <div class="timeline">
           <div class="tl-item">
             <div class="tl-dot"></div>
-            <div class="tl-time">本科 · 两年任期</div>
-            <div class="tl-role">年级团支书</div>
-            <div class="tl-desc">连续两年统筹年级团务与思想建设，对接多班级事务与节点推进，培养了出色的组织统筹与多角色协同能力。</div>
+            <div class="tl-time" data-editable data-edit-id="c1-t">本科 · 两年任期</div>
+            <div class="tl-role" data-editable data-edit-id="c1-r">年级团支书</div>
+            <div class="tl-desc" data-editable data-edit-id="c1-d">连续两年统筹年级团务与思想建设，对接多班级事务与节点推进，培养了出色的组织统筹与多角色协同能力。</div>
           </div>
           <div class="tl-item">
             <div class="tl-dot"></div>
-            <div class="tl-time">本科 · 大二</div>
-            <div class="tl-role">校党委宣传部 · 组长</div>
-            <div class="tl-desc">负责<strong>新部员培训指导、内容策划、视频拍摄</strong>，并组织各部长与校外商家开展公关联系、活动策划及成本谈判；任内将<strong>“河南大学”官方抖音账号全网粉丝做到 50w+</strong>。</div>
+            <div class="tl-time" data-editable data-edit-id="c2-t">本科 · 大二</div>
+            <div class="tl-role" data-editable data-edit-id="c2-r">校党委宣传部 · 组长</div>
+            <div class="tl-desc" data-editable data-edit-id="c2-d">负责<strong>新部员培训指导、内容策划、视频拍摄</strong>，并组织各部长与校外商家开展公关联系、活动策划及成本谈判；任内将<strong>“河南大学”官方抖音账号全网粉丝做到 50w+</strong>。</div>
           </div>
           <div class="tl-item">
             <div class="tl-dot"></div>
-            <div class="tl-time">本科 · 大一</div>
-            <div class="tl-role">校党委宣传部 · 成员</div>
-            <div class="tl-desc">参与学校官方抖音及微信公众号运营，承担招生宣传、舆情处理及宣传视频策划拍摄，积累扎实的摄影摄像与新媒体运营经验。</div>
+            <div class="tl-time" data-editable data-edit-id="c3-t">本科 · 大一</div>
+            <div class="tl-role" data-editable data-edit-id="c3-r">校党委宣传部 · 成员</div>
+            <div class="tl-desc" data-editable data-edit-id="c3-d">参与学校官方抖音及微信公众号运营，承担招生宣传、舆情处理及宣传视频策划拍摄，积累扎实的摄影摄像与新媒体运营经验。</div>
           </div>
         </div>
       </div>
@@ -1543,16 +1672,16 @@ button { font-family: inherit; }
   </section>
 
   <!-- ═══════════════ Contact Banner ═══════════════ -->
-  <section id="contact" class="reveal">
+  <section id="contact" class="reveal" data-chibi-section="contact">
     <div class="bento-card contact-card">
-      <h2>期待与你一起把好产品落地</h2>
-      <p>
+      <h2 data-editable data-edit-id="contact-title">期待与你一起把好产品落地</h2>
+      <p data-editable data-edit-id="contact-desc">
         开放 <strong>硬件产品 · 技术支持 · 解决方案 · 售前工程师</strong> 方向交流与面试机会，欢迎随时通过邮件、电话或 GitHub 联系我。
       </p>
       <div class="contact-actions">
         <a href="resume.html" class="btn-primary">📄 打开 A4 简历 / 导出 PDF</a>
-        <a href="mailto:m19293630420@163.com" class="btn-ghost">✉️ m19293630420@163.com</a>
-        <a href="tel:19293630420" class="btn-ghost">📞 19293630420</a>
+        <a href="mailto:m19293630420@163.com" class="btn-ghost" data-editable data-edit-id="contact-mail">✉️ m19293630420@163.com</a>
+        <a href="tel:19293630420" class="btn-ghost" data-editable data-edit-id="contact-tel">📞 19293630420</a>
         <a href="https://github.com/zhhan0311" target="_blank" rel="noopener noreferrer" class="btn-ghost">💻 GitHub · zhhan0311</a>
       </div>
     </div>
@@ -1561,24 +1690,96 @@ button { font-family: inherit; }
 </main>
 
 <footer class="footer">
-  <p>© 2026 张涵 · 华东理工大学 · 杭州市 · 展示图片中的个人隐私及公司敏感信息均已脱敏处理</p>
+  <p data-editable data-edit-id="footer-text">© 2026 张涵 · 华东理工大学 · 杭州市 · 按 E 键或点顶部「✏️ 编辑」可随时修改文字与图片</p>
 </footer>
+
+<!-- ═══════════════ Interactive Anime Chibi Mascot ═══════════════ -->
+<aside class="chibi-widget" id="chibiWidget" aria-label="二次元互动小人">
+  <div class="chibi-bubble" id="chibiBubble">
+    嗨！我是二次元版张涵～点我可以互动，按 <strong>E</strong> 键还能直接改字换图哦 ✨
+  </div>
+  <div class="chibi-body-wrap" id="chibiBody" title="点击互动 / 按住拖拽移动">
+    <img class="chibi-img" id="chibiImg" src="assets/chibi_idle.png" alt="张涵二次元小人">
+  </div>
+  <div class="chibi-controls">
+    <button class="chibi-ctrl-btn" id="chibiNextQuote" type="button">💬 聊聊</button>
+    <button class="chibi-ctrl-btn" id="chibiPoseBtn" type="button">🎭 换动作</button>
+    <button class="chibi-ctrl-btn" id="chibiMinBtn" type="button">➖ 收起</button>
+  </div>
+  <button class="chibi-mini-fab" id="chibiRestoreBtn" type="button" title="唤醒二次元小人">
+    <img src="assets/chibi_wave.png" alt="展开二次元小人">
+  </button>
+</aside>
+
+<!-- ═══════════════ Bottom Visual Editor Dock ═══════════════ -->
+<div class="editor-dock" id="editorDock" role="region" aria-label="页面可视化编辑工具栏">
+  <span class="dock-label">✏️ 图文编辑中</span>
+  <button class="dock-btn primary" type="button" onclick="saveAllEdits()">💾 保存草稿</button>
+  <button class="dock-btn export" type="button" onclick="exportFullHTML()">📤 导出 index.html</button>
+  <button class="dock-btn" type="button" onclick="exportConfigJSON()">📦 导出配置</button>
+  <button class="dock-btn" type="button" onclick="document.getElementById('importJsonInput').click()">📥 导入配置</button>
+  <button class="dock-btn danger" type="button" onclick="resetAllEdits()">↩️ 重置</button>
+  <button class="dock-btn" type="button" onclick="toggleEditMode(false)">✅ 完成</button>
+  <input type="file" id="importJsonInput" accept="application/json" style="display:none">
+</div>
+
+<!-- ═══════════════ Image Replacement Modal ═══════════════ -->
+<div class="modal-backdrop" id="imgModalBackdrop">
+  <div class="img-modal" role="dialog" aria-modal="true" aria-label="更换图片">
+    <h3>
+      <span>📷 更换 / 编辑图片</span>
+      <button class="dock-btn" type="button" onclick="closeImgModal()">✕</button>
+    </h3>
+    <div class="modal-preview">
+      <img id="modalPreviewImg" src="" alt="预览">
+    </div>
+    <div class="drop-zone" id="imgDropZone" onclick="document.getElementById('imgFileInput').click()">
+      📁 点击选择本地图片，或把图片拖到这里（自动压缩优化）
+      <input type="file" id="imgFileInput" accept="image/*" style="display:none">
+    </div>
+    <div class="modal-field">
+      <label for="imgUrlInput">或填写相对路径 / 图片链接（如 assets/new_photo.jpg）</label>
+      <input type="text" id="imgUrlInput" placeholder="assets/xxx.jpg 或 https://...">
+    </div>
+    <div class="modal-field" id="captionFieldWrap">
+      <label for="imgCaptionInput">图片说明文字（同步更新卡片角标与放大说明）</label>
+      <input type="text" id="imgCaptionInput" placeholder="输入简短说明">
+    </div>
+    <div class="modal-actions">
+      <div style="display:flex;gap:6px;">
+        <button class="dock-btn danger" type="button" id="toggleHideImgBtn">👁️ 隐藏此图</button>
+        <button class="dock-btn" type="button" id="restoreOrigImgBtn">↩️ 恢复原图</button>
+      </div>
+      <div style="display:flex;gap:8px;">
+        <button class="dock-btn" type="button" onclick="closeImgModal()">取消</button>
+        <button class="dock-btn primary" type="button" onclick="applyImgModal()">确认应用</button>
+      </div>
+    </div>
+  </div>
+</div>
 
 <!-- ═══════════════ Fullscreen Lightbox ═══════════════ -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片放大预览">
   <button class="lb-btn lb-close" id="lbClose" aria-label="关闭">×</button>
   <button class="lb-btn lb-prev" id="lbPrev" aria-label="上一张">‹</button>
-  <div class="lightbox-stage">
-    <img id="lbImg" src="" alt="">
-  </div>
+  <img id="lbImg" src="" alt="">
   <div class="lightbox-caption" id="lbCaption"></div>
   <button class="lb-btn lb-next" id="lbNext" aria-label="下一张">›</button>
 </div>
 
-<div class="toast" id="toast">已复制到剪贴板</div>
+<div class="toast" id="toast">已保存</div>
 
 <script>
-// ── Theme Toggle (Light / Dark) ──
+// ═══════════════════════════════════════════════════
+// 1. Scroll Progress + Theme Toggle + Mobile Nav
+// ═══════════════════════════════════════════════════
+const scrollBar = document.getElementById('scrollProgress');
+window.addEventListener('scroll', () => {
+  const docH = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = docH > 0 ? (window.scrollY / docH) * 100 : 0;
+  scrollBar.style.width = pct.toFixed(1) + '%';
+}, { passive: true });
+
 const htmlEl = document.documentElement;
 const themeBtn = document.getElementById('themeToggle');
 const savedTheme = localStorage.getItem('zh-theme');
@@ -1587,50 +1788,257 @@ if (savedTheme === 'dark' || (!savedTheme && window.matchMedia('(prefers-color-s
   themeBtn.textContent = '☀️';
 }
 themeBtn.addEventListener('click', () => {
-  const isDark = htmlEl.getAttribute('data-theme') === 'dark';
-  const next = isDark ? 'light' : 'dark';
+  const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
   htmlEl.setAttribute('data-theme', next);
   localStorage.setItem('zh-theme', next);
   themeBtn.textContent = next === 'dark' ? '☀️' : '🌙';
+  chibiSay(next === 'dark' ? '切到暗黑极客模式啦！护眼又酷炫 🌙' : '回到明亮模式，清爽通透 ☀️', 'wave');
 });
 
-// ── Mobile Nav ──
 const mobileBtn = document.getElementById('mobileMenuBtn');
 const navLinks = document.getElementById('navLinks');
 mobileBtn.addEventListener('click', () => {
   navLinks.classList.toggle('show');
   mobileBtn.classList.toggle('open');
 });
-navLinks.querySelectorAll('a').forEach(a => {
-  a.addEventListener('click', () => {
-    navLinks.classList.remove('show');
-    mobileBtn.classList.remove('open');
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  navLinks.classList.remove('show');
+  mobileBtn.classList.remove('open');
+}));
+
+// ═══════════════════════════════════════════════════
+// 2. Kinetic Motion: Cursor Spotlight, 3D Tilt, Typing, Counters
+// ═══════════════════════════════════════════════════
+document.querySelectorAll('.bento-card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect();
+    card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+    card.style.setProperty('--my', (e.clientY - r.top) + 'px');
   });
 });
 
-// ── Scroll Spy Active Nav ──
-const sections = document.querySelectorAll('section[id]');
-const navAnchors = document.querySelectorAll('.nav-links a');
-const spy = new IntersectionObserver(entries => {
+// Subtle 3D Tilt (disabled in edit mode)
+document.querySelectorAll('.tilt-card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    if (document.body.classList.contains('edit-mode')) return;
+    const r = card.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width - 0.5;
+    const y = (e.clientY - r.top) / r.height - 0.5;
+    card.style.transform = `perspective(900px) rotateX(${(-y * 6).toFixed(2)}deg) rotateY(${(x * 6).toFixed(2)}deg) translateY(-3px)`;
+  });
+  card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+});
+
+// Rotating Typing Role Tag
+const typingEl = document.getElementById('typingRole');
+const typingPhrases = ['硬件产品 · 需求落地', '智驾 Tier 1 · 系统工程', '解决方案 · 技术售前', '机械臂 / 机器狗 + AI'];
+let tpIdx = 0, chIdx = 0, deleting = false;
+function tickTyping() {
+  if (!typingEl) return;
+  const word = typingPhrases[tpIdx];
+  if (!deleting) {
+    chIdx++;
+    typingEl.textContent = word.slice(0, chIdx);
+    if (chIdx === word.length) { deleting = true; setTimeout(tickTyping, 1800); return; }
+  } else {
+    chIdx--;
+    typingEl.textContent = word.slice(0, chIdx);
+    if (chIdx === 0) { deleting = false; tpIdx = (tpIdx + 1) % typingPhrases.length; }
+  }
+  setTimeout(tickTyping, deleting ? 45 : 85);
+}
+tickTyping();
+
+// Scroll Reveal & Rolling Number Counters
+const revealObs = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
-      navAnchors.forEach(a => {
-        a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+      entry.target.classList.add('visible');
+      entry.target.querySelectorAll('[data-count]').forEach(el => {
+        if (el.dataset.counted || document.body.classList.contains('edit-mode')) return;
+        el.dataset.counted = '1';
+        const target = parseInt(el.dataset.count, 10);
+        const suffix = el.dataset.suffix || '';
+        const dur = 950;
+        const start = performance.now();
+        function step(now) {
+          const p = Math.min(1, (now - start) / dur);
+          const eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = Math.round(target * eased) + suffix;
+          if (p < 1) requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
       });
     }
   });
-}, { rootMargin: '-35% 0px -55% 0px' });
-sections.forEach(s => spy.observe(s));
-
-// ── Scroll Reveal ──
-const revealObs = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) entry.target.classList.add('visible');
-  });
-}, { threshold: 0.06, rootMargin: '0px 0px -20px 0px' });
+}, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
 document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
 
-// ── Internship Filter Tabs ──
+// Avatar Real <-> Chibi Toggle
+const avatarRing = document.getElementById('avatarRing');
+const avatarImg = document.getElementById('avatarImg');
+const avatarFlipBtn = document.getElementById('avatarFlipBtn');
+let showingChibiAvatar = false;
+function flipProfileAvatar(e) {
+  if (document.body.classList.contains('edit-mode')) return;
+  if (e) e.stopPropagation();
+  showingChibiAvatar = !showingChibiAvatar;
+  avatarRing.classList.toggle('chibi-mode', showingChibiAvatar);
+  avatarImg.src = showingChibiAvatar ? avatarImg.dataset.chibiSrc : avatarImg.dataset.realSrc;
+  avatarFlipBtn.textContent = showingChibiAvatar ? '📸 真人照' : '✨ 二次元';
+  if (showingChibiAvatar) chibiSay('哈哈，这是我的 Q 版分身！是不是和本人很像？😄', 'wave');
+}
+avatarRing.addEventListener('click', flipProfileAvatar);
+avatarFlipBtn.addEventListener('click', flipProfileAvatar);
+
+// ═══════════════════════════════════════════════════
+// 3. Interactive Anime Chibi Mascot (我的二次元小人)
+// ═══════════════════════════════════════════════════
+const chibiWidget = document.getElementById('chibiWidget');
+const chibiBody = document.getElementById('chibiBody');
+const chibiImg = document.getElementById('chibiImg');
+const chibiBubble = document.getElementById('chibiBubble');
+const chibiPoses = {
+  idle: 'assets/chibi_idle.png',
+  wave: 'assets/chibi_wave.png',
+  think: 'assets/chibi_think.png'
+};
+const poseOrder = ['idle', 'wave', 'think'];
+let currentPose = 'idle';
+let bubbleTimer;
+
+const chibiQuotes = [
+  '嗨！我是张涵的二次元分身～目前在华东理工读硕，欢迎逛逛我的简历 ✨',
+  '小秘密：我还是跆拳道国家二级运动员，抗压和执行力拉满 🥋',
+  '在福瑞泰克用脚本做了 245 项自动校验 0 失败，效率翻倍 ⚡',
+  '聚光科技 DC-DC 电源模块国产化选型分析，单品类降本近千万 💡',
+  '本科在河南大学党委宣传部当组长，把官号抖音做到 50w+ 粉丝 🎬',
+  '按键盘 E 键或点顶部「✏️ 编辑」，文字和图片都能直接在线修改导出哦！',
+  '实验室在折腾机械臂和机器狗 + AI，软硬结合超有意思 🤖'
+];
+let quoteIdx = 0;
+
+function setChibiPose(pose) {
+  if (!chibiPoses[pose]) return;
+  currentPose = pose;
+  chibiImg.src = chibiPoses[pose];
+}
+
+function chibiSay(text, pose, duration = 5200) {
+  if (pose) setChibiPose(pose);
+  chibiBubble.innerHTML = text;
+  chibiBubble.classList.remove('hide');
+  clearTimeout(bubbleTimer);
+  bubbleTimer = setTimeout(() => chibiBubble.classList.add('hide'), duration);
+}
+
+function spawnParticles(x, y) {
+  const icons = ['✨', '⚡', '💙', '⭐', '🤖', '🎯'];
+  for (let i = 0; i < 6; i++) {
+    const p = document.createElement('span');
+    p.className = 'chibi-particle';
+    p.textContent = icons[Math.floor(Math.random() * icons.length)];
+    p.style.left = x + 'px';
+    p.style.top = y + 'px';
+    const angle = (Math.PI * 2 * i) / 6 + (Math.random() - 0.5) * 0.5;
+    const dist = 42 + Math.random() * 44;
+    p.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+    p.style.setProperty('--dy', (Math.sin(angle) * dist - 24) + 'px');
+    document.body.appendChild(p);
+    setTimeout(() => p.remove(), 920);
+  }
+}
+
+// Subtle cursor look parallax
+window.addEventListener('mousemove', e => {
+  if (chibiWidget.classList.contains('minimized')) return;
+  const r = chibiBody.getBoundingClientRect();
+  const cx = r.left + r.width / 2;
+  const cy = r.top + r.height / 2;
+  const dx = Math.max(-1, Math.min(1, (e.clientX - cx) / 500));
+  const dy = Math.max(-1, Math.min(1, (e.clientY - cy) / 500));
+  chibiImg.style.transform = `translate(${dx * 4}px, ${dy * 3}px) rotate(${dx * 3.5}deg)`;
+}, { passive: true });
+
+// Click + Drag handling on chibi
+let isDragging = false, dragMoved = false, dragOffX = 0, dragOffY = 0;
+chibiBody.addEventListener('pointerdown', e => {
+  isDragging = true; dragMoved = false;
+  const r = chibiWidget.getBoundingClientRect();
+  dragOffX = e.clientX - r.left;
+  dragOffY = e.clientY - r.top;
+  chibiBody.setPointerCapture(e.pointerId);
+});
+chibiBody.addEventListener('pointermove', e => {
+  if (!isDragging) return;
+  dragMoved = true;
+  const x = Math.max(8, Math.min(window.innerWidth - 130, e.clientX - dragOffX));
+  const y = Math.max(74, Math.min(window.innerHeight - 190, e.clientY - dragOffY));
+  chibiWidget.style.left = x + 'px';
+  chibiWidget.style.top = y + 'px';
+  chibiWidget.style.right = 'auto';
+  chibiWidget.style.bottom = 'auto';
+});
+chibiBody.addEventListener('pointerup', e => {
+  if (!isDragging) return;
+  isDragging = false;
+  if (!dragMoved) {
+    chibiBody.classList.remove('hop');
+    void chibiBody.offsetWidth;
+    chibiBody.classList.add('hop');
+    quoteIdx = (quoteIdx + 1) % chibiQuotes.length;
+    chibiSay(chibiQuotes[quoteIdx], 'wave');
+    spawnParticles(e.clientX, e.clientY - 20);
+    setTimeout(() => setChibiPose('idle'), 2600);
+  }
+});
+
+document.getElementById('chibiNextQuote').addEventListener('click', e => {
+  quoteIdx = (quoteIdx + 1) % chibiQuotes.length;
+  chibiSay(chibiQuotes[quoteIdx], 'wave');
+  spawnParticles(e.clientX, e.clientY - 20);
+});
+document.getElementById('chibiPoseBtn').addEventListener('click', () => {
+  const next = poseOrder[(poseOrder.indexOf(currentPose) + 1) % poseOrder.length];
+  const labels = { idle: '元气点赞待机态 👍', wave: '开心招手互动中 👋', think: '极客工程师思考态 🔧' };
+  chibiSay('切换姿态：' + labels[next], next, 3200);
+});
+document.getElementById('chibiMinBtn').addEventListener('click', () => {
+  chibiWidget.classList.add('minimized');
+});
+document.getElementById('chibiRestoreBtn').addEventListener('click', () => {
+  chibiWidget.classList.remove('minimized');
+  chibiSay('我回来啦！有什么可以帮你的吗？👋', 'wave');
+});
+
+// Contextual Section Scroll Spy + Chibi Auto-Reactions
+const sectionHints = {
+  internships: { pose: 'think', text: '这里是三段大厂实战：福瑞泰克智驾、海康萤石质量、聚光科技降本 🔧' },
+  projects: { pose: 'think', text: '机械臂仿真、STM32 实物板、授权专利和 AI 工作流都在这里！🤖' },
+  gallery: { pose: 'idle', text: '点击任意照片可全屏浏览，开「编辑模式」还能一键换图哦 📷' },
+  education: { pose: 'think', text: '华东理工 211 硕士 + 河南大学本科，硬件、仿真与 AI 工具链全覆盖 💡' },
+  contact: { pose: 'wave', text: '觉得合适的话，欢迎随时发邮件或直接导出 A4 PDF 简历联系我！✉️' }
+};
+const seenChibiSections = new Set();
+const navAnchors = document.querySelectorAll('.nav-links a');
+const sectionSpy = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.id;
+      if (id) navAnchors.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+      const key = entry.target.dataset.chibiSection;
+      if (key && sectionHints[key] && !seenChibiSections.has(key) && !chibiWidget.classList.contains('minimized')) {
+        seenChibiSections.add(key);
+        chibiSay(sectionHints[key].text, sectionHints[key].pose, 4600);
+      }
+    }
+  });
+}, { rootMargin: '-32% 0px -56% 0px' });
+document.querySelectorAll('section[data-chibi-section]').forEach(s => sectionSpy.observe(s));
+
+// ═══════════════════════════════════════════════════
+// 4. Filter Tabs & Lightbox
+// ═══════════════════════════════════════════════════
 document.querySelectorAll('[data-intern-filter]').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('[data-intern-filter]').forEach(b => b.classList.remove('active'));
@@ -1642,7 +2050,6 @@ document.querySelectorAll('[data-intern-filter]').forEach(btn => {
   });
 });
 
-// ── Gallery Filter Tabs ──
 document.querySelectorAll('[data-gallery-filter]').forEach(btn => {
   btn.addEventListener('click', () => {
     document.querySelectorAll('[data-gallery-filter]').forEach(b => b.classList.remove('active'));
@@ -1654,17 +2061,15 @@ document.querySelectorAll('[data-gallery-filter]').forEach(btn => {
   });
 });
 
-// ── Lightbox with Prev / Next & Keyboard ──
 const lightbox = document.getElementById('lightbox');
 const lbImg = document.getElementById('lbImg');
 const lbCaption = document.getElementById('lbCaption');
-const triggers = Array.from(document.querySelectorAll('.lightbox-trigger'));
-let currentItems = [];
-let currentIdx = 0;
+let currentItems = [], currentIdx = 0;
 
 function openLightbox(trigger) {
+  const all = Array.from(document.querySelectorAll('.lightbox-trigger'));
   const group = trigger.dataset.group || 'gallery';
-  currentItems = triggers.filter(t => (t.dataset.group || 'gallery') === group && !t.classList.contains('hidden'));
+  currentItems = all.filter(t => (t.dataset.group || 'gallery') === group && !t.classList.contains('hidden') && !t.classList.contains('item-hidden-user'));
   currentIdx = Math.max(0, currentItems.indexOf(trigger));
   renderLightbox();
   lightbox.classList.add('open');
@@ -1672,8 +2077,9 @@ function openLightbox(trigger) {
 function renderLightbox() {
   const item = currentItems[currentIdx];
   if (!item) return;
-  lbImg.src = item.dataset.src || item.getAttribute('src');
-  lbCaption.textContent = item.dataset.caption || item.getAttribute('alt') || '';
+  const innerImg = item.querySelector('img');
+  lbImg.src = item.dataset.src || (innerImg ? innerImg.src : '');
+  lbCaption.textContent = item.dataset.caption || (innerImg ? innerImg.alt : '');
 }
 function closeLightbox() { lightbox.classList.remove('open'); }
 function stepLightbox(dir) {
@@ -1681,28 +2087,356 @@ function stepLightbox(dir) {
   currentIdx = (currentIdx + dir + currentItems.length) % currentItems.length;
   renderLightbox();
 }
-
-triggers.forEach(t => t.addEventListener('click', () => openLightbox(t)));
+document.querySelectorAll('.lightbox-trigger').forEach(t => {
+  t.addEventListener('click', e => {
+    if (document.body.classList.contains('edit-mode')) {
+      if (t.dataset.imgId) openImgModal(e, t.dataset.imgId);
+      return;
+    }
+    openLightbox(t);
+  });
+});
 document.getElementById('lbClose').addEventListener('click', closeLightbox);
 document.getElementById('lbPrev').addEventListener('click', e => { e.stopPropagation(); stepLightbox(-1); });
 document.getElementById('lbNext').addEventListener('click', e => { e.stopPropagation(); stepLightbox(1); });
 lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
-document.addEventListener('keydown', e => {
-  if (!lightbox.classList.contains('open')) return;
-  if (e.key === 'Escape') closeLightbox();
-  if (e.key === 'ArrowLeft') stepLightbox(-1);
-  if (e.key === 'ArrowRight') stepLightbox(1);
+
+// ═══════════════════════════════════════════════════
+// 5. FULL VISUAL INLINE EDITOR (TEXT + IMAGE + EXPORT!)
+// ═══════════════════════════════════════════════════
+const STORE_KEY = 'zh-portfolio-cms-v3:' + location.pathname;
+const origImages = {};
+document.querySelectorAll('[data-img-id]').forEach(host => {
+  const id = host.dataset.imgId;
+  const img = host.querySelector('img');
+  origImages[id] = {
+    src: img ? img.getAttribute('src') : '',
+    caption: host.dataset.caption || '',
+    shortCaption: host.querySelector('.photo-caption')?.textContent || ''
+  };
 });
 
-// ── Copy Helper + Toast ──
+let editMode = false;
+const editToggleBtn = document.getElementById('editToggleBtn');
+
+function toggleEditMode(forceState) {
+  editMode = typeof forceState === 'boolean' ? forceState : !editMode;
+  document.body.classList.toggle('edit-mode', editMode);
+  editToggleBtn.classList.toggle('active', editMode);
+  editToggleBtn.textContent = editMode ? '✅ 退出编辑' : '✏️ 编辑';
+
+  document.querySelectorAll('[data-editable]').forEach(el => {
+    if (editMode) el.setAttribute('contenteditable', 'true');
+    else el.removeAttribute('contenteditable');
+  });
+
+  if (editMode) {
+    showToast('已进入编辑模式：直接点文字修改，点图片可上传换图');
+    chibiSay('编辑模式开启！改完文字或图片后，记得点底部「📤 导出 index.html」覆盖到仓库哦 ✏️', 'think', 6000);
+  }
+}
+editToggleBtn.addEventListener('click', () => toggleEditMode());
+
+function addBullet(editId) {
+  const ul = document.querySelector(`[data-edit-id="${editId}"]`);
+  if (!ul) return;
+  const li = document.createElement('li');
+  li.innerHTML = '<strong>新增亮点标题：</strong>点击这里输入你的具体职责、方法与量化成果。';
+  ul.appendChild(li);
+  showToast('已新增一条要点，直接点击编辑');
+}
+
+// ── Image Editor Modal ──
+const imgModalBackdrop = document.getElementById('imgModalBackdrop');
+const modalPreviewImg = document.getElementById('modalPreviewImg');
+const imgFileInput = document.getElementById('imgFileInput');
+const imgUrlInput = document.getElementById('imgUrlInput');
+const imgCaptionInput = document.getElementById('imgCaptionInput');
+const captionFieldWrap = document.getElementById('captionFieldWrap');
+const toggleHideImgBtn = document.getElementById('toggleHideImgBtn');
+const imgDropZone = document.getElementById('imgDropZone');
+let editingImgId = null;
+let stagedImgData = null;
+
+function openImgModal(e, imgId) {
+  if (e) e.stopPropagation();
+  if (!editMode) toggleEditMode(true);
+  editingImgId = imgId;
+  stagedImgData = null;
+  const host = document.querySelector(`[data-img-id="${imgId}"]`);
+  if (!host) return;
+  const img = host.querySelector('img');
+  const curSrc = img ? img.src : '';
+  modalPreviewImg.src = curSrc;
+  imgUrlInput.value = (img && !img.getAttribute('src').startsWith('data:')) ? img.getAttribute('src') : '';
+  const hasCap = host.hasAttribute('data-caption') || !!host.querySelector('.photo-caption');
+  captionFieldWrap.style.display = hasCap ? 'block' : 'none';
+  imgCaptionInput.value = host.querySelector('.photo-caption')?.textContent || host.dataset.caption || '';
+
+  const isAvatar = imgId === 'avatar-main';
+  toggleHideImgBtn.style.display = isAvatar ? 'none' : 'inline-flex';
+  toggleHideImgBtn.textContent = host.classList.contains('item-hidden-user') ? '👁️ 取消隐藏' : '🙈 隐藏此图';
+
+  imgModalBackdrop.classList.add('open');
+}
+function closeImgModal() {
+  imgModalBackdrop.classList.remove('open');
+  editingImgId = null;
+  stagedImgData = null;
+  imgFileInput.value = '';
+}
+
+function compressUploadedFile(file) {
+  if (!file || !file.type.startsWith('image/')) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    const tmp = new Image();
+    tmp.onload = () => {
+      const maxDim = 1400;
+      let w = tmp.width, h = tmp.height;
+      if (w > maxDim || h > maxDim) {
+        const scale = maxDim / Math.max(w, h);
+        w = Math.round(w * scale);
+        h = Math.round(h * scale);
+      }
+      const canvas = document.createElement('canvas');
+      canvas.width = w; canvas.height = h;
+      const ctx = canvas.getContext('2d');
+      ctx.drawImage(tmp, 0, 0, w, h);
+      const isPng = file.type === 'image/png';
+      stagedImgData = isPng ? canvas.toDataURL('image/png') : canvas.toDataURL('image/jpeg', 0.84);
+      modalPreviewImg.src = stagedImgData;
+      imgUrlInput.value = '';
+      showToast('图片已加载并压缩优化，点击「确认应用」生效');
+    };
+    tmp.src = ev.target.result;
+  };
+  reader.readAsDataURL(file);
+}
+
+imgFileInput.addEventListener('change', e => compressUploadedFile(e.target.files[0]));
+imgDropZone.addEventListener('dragover', e => { e.preventDefault(); imgDropZone.classList.add('dragover'); });
+imgDropZone.addEventListener('dragleave', () => imgDropZone.classList.remove('dragover'));
+imgDropZone.addEventListener('drop', e => {
+  e.preventDefault(); imgDropZone.classList.remove('dragover');
+  compressUploadedFile(e.dataTransfer.files[0]);
+});
+imgUrlInput.addEventListener('input', () => {
+  if (imgUrlInput.value.trim()) {
+    stagedImgData = null;
+    modalPreviewImg.src = imgUrlInput.value.trim();
+  }
+});
+
+toggleHideImgBtn.addEventListener('click', () => {
+  if (!editingImgId) return;
+  const host = document.querySelector(`[data-img-id="${editingImgId}"]`);
+  if (!host) return;
+  host.classList.toggle('item-hidden-user');
+  toggleHideImgBtn.textContent = host.classList.contains('item-hidden-user') ? '👁️ 取消隐藏' : '🙈 隐藏此图';
+  showToast(host.classList.contains('item-hidden-user') ? '已标记为隐藏（退出编辑后不可见）' : '已恢复显示');
+});
+
+document.getElementById('restoreOrigImgBtn').addEventListener('click', () => {
+  if (!editingImgId || !origImages[editingImgId]) return;
+  const orig = origImages[editingImgId];
+  stagedImgData = null;
+  imgUrlInput.value = orig.src;
+  modalPreviewImg.src = orig.src;
+  imgCaptionInput.value = orig.shortCaption || orig.caption;
+  showToast('已恢复默认图片，点击「确认应用」保存');
+});
+
+function applyImgModal() {
+  if (!editingImgId) return;
+  const host = document.querySelector(`[data-img-id="${editingImgId}"]`);
+  if (!host) return;
+  const img = host.querySelector('img');
+  const nextSrc = stagedImgData || imgUrlInput.value.trim();
+  if (nextSrc && img) {
+    img.setAttribute('src', nextSrc);
+    if (host.hasAttribute('data-src')) host.dataset.src = nextSrc;
+    if (editingImgId === 'avatar-main') {
+      if (showingChibiAvatar) img.dataset.chibiSrc = nextSrc;
+      else img.dataset.realSrc = nextSrc;
+    }
+  }
+  const cap = imgCaptionInput.value.trim();
+  if (cap) {
+    const capEl = host.querySelector('.photo-caption');
+    if (capEl) capEl.textContent = cap;
+    if (host.hasAttribute('data-caption')) host.dataset.caption = cap;
+  }
+  saveAllEdits(true);
+  closeImgModal();
+  showToast('图片已更新并自动保存草稿 ✅');
+}
+
+// ── Save / Load / Export HTML / Export JSON ──
+function collectState() {
+  const texts = {};
+  document.querySelectorAll('[data-editable]').forEach(el => {
+    const id = el.dataset.editId;
+    if (id) texts[id] = el.innerHTML;
+  });
+  const images = {};
+  document.querySelectorAll('[data-img-id]').forEach(host => {
+    const id = host.dataset.imgId;
+    const img = host.querySelector('img');
+    images[id] = {
+      src: img ? img.getAttribute('src') : '',
+      caption: host.dataset.caption || '',
+      shortCaption: host.querySelector('.photo-caption')?.textContent || '',
+      hidden: host.classList.contains('item-hidden-user')
+    };
+  });
+  return { version: 3, texts, images };
+}
+
+function applyState(state) {
+  if (!state) return;
+  if (state.texts) {
+    document.querySelectorAll('[data-editable]').forEach(el => {
+      const id = el.dataset.editId;
+      if (id && state.texts[id] !== undefined) el.innerHTML = state.texts[id];
+    });
+  }
+  if (state.images) {
+    document.querySelectorAll('[data-img-id]').forEach(host => {
+      const id = host.dataset.imgId;
+      const item = state.images[id];
+      if (!item) return;
+      const img = host.querySelector('img');
+      if (img && item.src) {
+        img.setAttribute('src', item.src);
+        if (host.hasAttribute('data-src')) host.dataset.src = item.src;
+        if (id === 'avatar-main') img.dataset.realSrc = item.src;
+      }
+      if (item.caption && host.hasAttribute('data-caption')) host.dataset.caption = item.caption;
+      const capEl = host.querySelector('.photo-caption');
+      if (capEl && item.shortCaption) capEl.textContent = item.shortCaption;
+      host.classList.toggle('item-hidden-user', !!item.hidden);
+    });
+  }
+}
+
+function saveAllEdits(silent) {
+  const state = collectState();
+  try {
+    localStorage.setItem(STORE_KEY, JSON.stringify(state));
+    if (!silent) showToast('草稿已保存到浏览器本地 💾');
+  } catch (err) {
+    showToast('图片总体积超出本地存储上限，请直接点「📤 导出 index.html」保存！');
+  }
+}
+
+function exportFullHTML() {
+  const wasEdit = editMode;
+  if (wasEdit) toggleEditMode(false);
+  // Reset avatar to real photo before snapshot
+  if (showingChibiAvatar) flipProfileAvatar();
+
+  const clone = document.documentElement.cloneNode(true);
+  clone.querySelectorAll('.reveal').forEach(el => el.classList.remove('visible'));
+  clone.querySelector('#scrollProgress')?.setAttribute('style', '');
+  clone.querySelector('#lightbox')?.classList.remove('open');
+  clone.querySelector('#imgModalBackdrop')?.classList.remove('open');
+  clone.querySelector('#toast')?.classList.remove('show');
+  clone.querySelector('#chibiWidget')?.removeAttribute('style');
+
+  const html = '<!DOCTYPE html>\n' + clone.outerHTML;
+  const blob = new Blob([html], { type: 'text/html;charset=utf-8' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'index.html';
+  a.click();
+  URL.revokeObjectURL(url);
+
+  if (wasEdit) toggleEditMode(true);
+  showToast('已导出最新 index.html！覆盖仓库文件推送即可上线 🚀');
+}
+
+function exportConfigJSON() {
+  const blob = new Blob([JSON.stringify(collectState(), null, 2)], { type: 'application/json' });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = 'portfolio-edits.json';
+  a.click();
+  URL.revokeObjectURL(url);
+  showToast('已导出编辑配置 JSON 📦');
+}
+
+document.getElementById('importJsonInput').addEventListener('change', e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = ev => {
+    try {
+      const data = JSON.parse(ev.target.result);
+      applyState(data);
+      saveAllEdits(true);
+      showToast('已成功导入配置并应用 ✅');
+    } catch {
+      showToast('配置文件格式无效');
+    }
+  };
+  reader.readAsText(file);
+  e.target.value = '';
+});
+
+function resetAllEdits() {
+  if (!confirm('确定清除所有本地保存的文字与图片修改并恢复默认吗？')) return;
+  localStorage.removeItem(STORE_KEY);
+  location.reload();
+}
+
+// Auto-restore saved state on load
+(function restoreOnLoad() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    if (raw) applyState(JSON.parse(raw));
+  } catch {}
+})();
+
+// Global Keyboard Shortcuts
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    if (imgModalBackdrop.classList.contains('open')) closeImgModal();
+    else if (lightbox.classList.contains('open')) closeLightbox();
+    return;
+  }
+  if (lightbox.classList.contains('open')) {
+    if (e.key === 'ArrowLeft') stepLightbox(-1);
+    if (e.key === 'ArrowRight') stepLightbox(1);
+    return;
+  }
+  if (e.key === 'e' && !e.ctrlKey && !e.metaKey && !e.altKey) {
+    const active = document.activeElement;
+    if (active?.tagName !== 'INPUT' && active?.tagName !== 'TEXTAREA' && !active?.isContentEditable) {
+      e.preventDefault();
+      toggleEditMode();
+    }
+  }
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's' && editMode) {
+    e.preventDefault();
+    saveAllEdits();
+  }
+});
+
+// Copy & Toast Helper
 let toastTimer;
-function copyText(text, msg) {
-  navigator.clipboard?.writeText(text).catch(() => {});
+function showToast(msg) {
   const toast = document.getElementById('toast');
-  toast.textContent = msg + '：' + text;
+  toast.textContent = msg;
   toast.classList.add('show');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+  toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+}
+function copyText(text, msg) {
+  navigator.clipboard?.writeText(text).catch(() => {});
+  showToast(msg + '：' + text);
 }
 </script>
 </body>
