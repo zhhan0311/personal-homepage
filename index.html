@@ -518,33 +518,142 @@ body.edit-mode .photo-tile.item-hidden-user { display: block; opacity: 0.35; fil
 }
 
 /* ═══════════════════════════════════════════════════
-   Projects Grid
+   Projects SOP Case Studies (STAR / 宝洁八大问结构)
    ═══════════════════════════════════════════════════ */
-.projects-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
-.proj-card { display: flex; flex-direction: column; }
-.proj-media {
-  background: var(--surface-subtle); border-bottom: 1px solid var(--border);
-  padding: 18px; height: 240px;
-  display: flex; align-items: center; justify-content: center; gap: 12px;
-  overflow: hidden; position: relative;
+.sop-stack { display: flex; flex-direction: column; gap: 22px; }
+.sop-card { padding: 30px 32px; }
+.sop-card.hidden { display: none; }
+.sop-top {
+  display: flex; justify-content: space-between; align-items: flex-start;
+  gap: 16px; flex-wrap: wrap; margin-bottom: 18px;
 }
-.proj-img-box { position: relative; height: 204px; display: flex; align-items: center; }
-.proj-img-box img {
-  max-height: 204px; width: auto; border-radius: 10px;
-  box-shadow: 0 6px 20px rgba(0,0,0,0.12); cursor: zoom-in;
-  transition: transform 0.28s;
+.sop-title-row { display: flex; align-items: center; gap: 13px; }
+.proj-badge {
+  width: 46px; height: 46px; border-radius: 14px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; font-size: 0.92rem; flex-shrink: 0;
+  font-family: var(--font-mono);
 }
-.proj-img-box img:hover { transform: scale(1.04); }
-.proj-body {
-  padding: 24px 26px 26px; flex: 1;
-  display: flex; flex-direction: column; justify-content: space-between;
+.proj-badge.blue { background: var(--accent-soft); color: var(--accent); }
+.proj-badge.violet { background: var(--violet-soft); color: var(--violet); }
+.proj-badge.emerald { background: var(--emerald-soft); color: var(--emerald); }
+.proj-badge.amber { background: var(--amber-soft); color: var(--amber); }
+.sop-name { font-size: 1.24rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
+.sop-role { font-size: 0.85rem; font-weight: 600; color: var(--accent); margin-top: 3px; }
+.sop-role.violet { color: var(--violet); }
+.sop-role.emerald { color: var(--emerald); }
+.sop-role.amber { color: var(--amber); }
+.sop-meta-right { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.sop-cat-pill {
+  font-size: 0.72rem; font-weight: 700; padding: 3px 10px; border-radius: 999px;
+  background: var(--accent-soft); color: var(--accent);
 }
-.proj-meta-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
-.proj-type { font-size: 0.72rem; font-weight: 700; color: var(--accent); text-transform: uppercase; letter-spacing: 0.08em; }
-.proj-date { font-family: var(--font-mono); font-size: 0.74rem; color: var(--text-muted); }
-.proj-name { font-size: 1.18rem; font-weight: 800; margin-bottom: 8px; letter-spacing: -0.02em; }
-.proj-desc { font-size: 0.87rem; color: var(--text-secondary); line-height: 1.72; margin-bottom: 14px; }
-.proj-desc strong { color: var(--text); }
+.sop-cat-pill.violet { background: var(--violet-soft); color: var(--violet); }
+.sop-cat-pill.emerald { background: var(--emerald-soft); color: var(--emerald); }
+.sop-cat-pill.amber { background: var(--amber-soft); color: var(--amber); }
+
+.sop-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px;
+  margin-bottom: 14px;
+}
+.sop-box {
+  padding: 15px 17px; border-radius: var(--radius-md);
+  background: var(--surface-subtle); border: 1px solid var(--border);
+  transition: border-color 0.2s, transform 0.2s;
+}
+.sop-box:hover { border-color: var(--border-strong); }
+.sop-label {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 0.75rem; font-weight: 800; letter-spacing: 0.04em;
+  color: var(--text); margin-bottom: 6px;
+}
+.sop-step-num {
+  font-family: var(--font-mono); font-size: 0.68rem; font-weight: 800;
+  padding: 1px 6px; border-radius: 6px;
+  background: var(--accent-soft); color: var(--accent);
+}
+.sop-box p {
+  font-size: 0.855rem; color: var(--text-secondary); line-height: 1.7;
+}
+.sop-box p strong { color: var(--text); font-weight: 600; }
+
+.sop-result-box {
+  padding: 18px 20px; border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--accent-soft) 0%, var(--emerald-soft) 100%);
+  border: 1.5px solid rgba(37, 99, 235, 0.24);
+  margin-bottom: 18px;
+}
+.sop-result-head {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 10px; flex-wrap: wrap; margin-bottom: 12px;
+}
+.sop-result-title {
+  display: inline-flex; align-items: center; gap: 7px;
+  font-size: 0.84rem; font-weight: 800; color: var(--accent);
+  letter-spacing: 0.03em;
+}
+.sop-result-badge {
+  font-size: 0.7rem; font-weight: 700; padding: 2px 9px; border-radius: 999px;
+  background: var(--emerald); color: #fff;
+}
+.sop-kpi-row {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+  margin-bottom: 12px;
+}
+.sop-kpi-item {
+  padding: 10px 12px; border-radius: 10px;
+  background: var(--surface-solid); border: 1px solid var(--border);
+}
+.sop-kpi-num {
+  font-family: var(--font-mono); font-size: 0.98rem; font-weight: 800; color: var(--text);
+  line-height: 1.25;
+}
+.sop-kpi-lbl { font-size: 0.72rem; color: var(--text-muted); margin-top: 2px; }
+.sop-result-text {
+  font-size: 0.875rem; color: var(--text); line-height: 1.72; font-weight: 500;
+}
+.sop-result-text strong { color: var(--accent); font-weight: 700; }
+
+.proj-gallery { display: grid; gap: 12px; margin-bottom: 14px; }
+.proj-gallery.cols-4 { grid-template-columns: repeat(4, 1fr); }
+.proj-gallery.cols-2 { grid-template-columns: repeat(2, 1fr); }
+.proj-photo-tile {
+  position: relative; display: flex; flex-direction: column;
+  border-radius: var(--radius-md); overflow: hidden;
+  border: 1px solid var(--border); background: var(--surface-subtle);
+  cursor: zoom-in; transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+.proj-photo-tile:hover {
+  transform: translateY(-2px); border-color: var(--accent); box-shadow: var(--shadow-hover);
+}
+.proj-photo-tile.item-hidden-user { display: none; }
+body.edit-mode .proj-photo-tile.item-hidden-user { display: flex; opacity: 0.35; filter: grayscale(0.8); }
+.proj-photo-stage {
+  height: 192px; width: 100%; padding: 8px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--surface-solid); overflow: hidden;
+}
+.proj-photo-stage.light-canvas { background: #FFFFFF; }
+.proj-photo-stage.dark-canvas { background: #101522; }
+.proj-photo-stage.full-bleed { padding: 0; }
+.proj-photo-stage img {
+  max-width: 100%; max-height: 100%; width: auto; height: auto;
+  object-fit: contain; border-radius: 6px;
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.proj-photo-stage.full-bleed img {
+  width: 100%; height: 100%; object-fit: cover; border-radius: 0;
+}
+.proj-photo-tile:hover .proj-photo-stage img { transform: scale(1.04); }
+.proj-photo-tile .photo-caption {
+  position: static; padding: 8px 11px; background: var(--surface-subtle);
+  color: var(--text-secondary); font-size: 0.74rem; font-weight: 600;
+  border-top: 1px solid var(--border); line-height: 1.38;
+}
+.sop-footer-row {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 12px; flex-wrap: wrap;
+}
 .tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
 .tag-pill {
   padding: 4px 10px; border-radius: 999px;
@@ -553,7 +662,7 @@ body.edit-mode .photo-tile.item-hidden-user { display: block; opacity: 0.35; fil
 }
 .tag-pill.hl { background: var(--accent-soft); color: var(--accent); border-color: transparent; font-weight: 600; }
 .proj-link {
-  display: inline-flex; align-items: center; gap: 6px; margin-top: 12px;
+  display: inline-flex; align-items: center; gap: 6px;
   font-size: 0.83rem; font-weight: 600; color: var(--accent);
 }
 .proj-link:hover { text-decoration: underline; }
@@ -858,10 +967,10 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
 @media (max-width: 1024px) {
   .tile-intro, .tile-profile, .tile-edu, .tile-skill { grid-column: span 12; }
   .tile-metric { grid-column: span 6; }
-  .kpi-strip { grid-template-columns: repeat(2, 1fr); }
-  .intern-bullets { grid-template-columns: 1fr; }
-  .photo-strip.cols-4 { grid-template-columns: repeat(2, 1fr); }
-  .projects-grid, .honors-campus-grid { grid-template-columns: 1fr; }
+  .kpi-strip, .sop-kpi-row { grid-template-columns: repeat(2, 1fr); }
+  .intern-bullets, .sop-grid { grid-template-columns: 1fr; }
+  .photo-strip.cols-4, .proj-gallery.cols-4 { grid-template-columns: repeat(2, 1fr); }
+  .honors-campus-grid { grid-template-columns: 1fr; }
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 768px) {
@@ -879,8 +988,8 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
   .mobile-menu-btn { display: inline-flex; }
   .hero-section { padding: 86px 0 24px; }
   .tile-intro { padding: 24px 20px; }
-  .intern-card { padding: 22px 18px; }
-  .photo-strip.cols-3 { grid-template-columns: repeat(2, 1fr); }
+  .intern-card, .sop-card { padding: 22px 18px; }
+  .photo-strip.cols-3, .proj-gallery.cols-2 { grid-template-columns: 1fr; }
   .honors-list { grid-template-columns: 1fr; }
   .chibi-widget { right: 12px; bottom: 14px; }
   .chibi-body-wrap { width: 92px; height: 132px; }
@@ -1245,180 +1354,609 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
     </div>
   </section>
 
-  <!-- ═══════════════ Projects Bento Section ═══════════════ -->
+  <!-- ═══════════════ Projects STAR/SOP Section (7 Case Studies) ═══════════════ -->
   <section class="section" id="projects" data-chibi-section="projects">
     <div class="sec-head reveal">
       <div>
-        <div class="sec-eyebrow">02 / Projects</div>
-        <h2 class="sec-title" data-editable data-edit-id="sec-proj-title">核心项目与工程成果</h2>
-        <p class="sec-sub" data-editable data-edit-id="sec-proj-sub">从机器人仿真端云闭环、嵌入式硬件实物联调，到国家授权结构专利与 AI Agent 效率工具实践。</p>
+        <div class="sec-eyebrow">02 / Projects · STAR SOP</div>
+        <h2 class="sec-title" data-editable data-edit-id="sec-proj-title">核心项目与竞赛成果（结构化 SOP）</h2>
+        <p class="sec-sub" data-editable data-edit-id="sec-proj-sub">全部 7 项工程、产品与竞赛案例均按「背景 → 目标 → 方法（软硬件）→ 过程（软硬件）→ 重点结果」结构化呈现，聚焦系统方案、软硬协同与可量化交付。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="筛选项目类别">
+        <button class="filter-btn active" data-proj-filter="all">全部 (7)</button>
+        <button class="filter-btn" data-proj-filter="product">AI 硬件与产品</button>
+        <button class="filter-btn" data-proj-filter="algo">具身与算法</button>
+        <button class="filter-btn" data-proj-filter="hardware">嵌入式与专利</button>
       </div>
     </div>
 
-    <div class="projects-grid">
+    <div class="sop-stack">
 
-      <!-- Project 1 -->
-      <article class="bento-card proj-card reveal">
-        <div class="proj-media">
-          <svg viewBox="0 0 380 212" width="100%" style="max-width:390px;" xmlns="http://www.w3.org/2000/svg" aria-label="机械臂融合分拣系统端云架构图">
-            <defs>
-              <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-                <path d="M 0 1 L 10 5 L 0 9 z" fill="#2563EB"/>
-              </marker>
-            </defs>
-            <rect x="6" y="6" width="166" height="200" rx="12" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
-            <text x="18" y="25" font-size="10.5" font-weight="700" fill="#2563EB" font-family="sans-serif">端侧自主执行 (Edge)</text>
-            <rect x="18" y="36" width="142" height="36" rx="8" fill="var(--surface-subtle)"/>
-            <text x="89" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">多模态融合感知</text>
-            <text x="89" y="65" text-anchor="middle" font-size="8.6" fill="var(--text-muted)" font-family="sans-serif">YOLO 视觉 + 模拟乙醇传感</text>
-            <line x1="89" y1="72" x2="89" y2="88" stroke="#2563EB" stroke-width="1.5" marker-end="url(#arr)"/>
-            <rect x="18" y="90" width="142" height="36" rx="8" fill="var(--surface-subtle)"/>
-            <text x="89" y="106" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">果品分级判定 · 断网自治</text>
-            <text x="89" y="119" text-anchor="middle" font-size="8.6" fill="var(--text-muted)" font-family="sans-serif">异常兜底 · 模块边界清晰</text>
-            <line x1="89" y1="126" x2="89" y2="142" stroke="#2563EB" stroke-width="1.5" marker-end="url(#arr)"/>
-            <rect x="18" y="144" width="142" height="48" rx="8" fill="var(--accent-soft)" stroke="#2563EB"/>
-            <text x="89" y="165" text-anchor="middle" font-size="10.5" font-weight="700" fill="#2563EB" font-family="sans-serif">MuJoCo 机械臂仿真</text>
-            <text x="89" y="180" text-anchor="middle" font-size="8.8" fill="#2563EB" font-family="sans-serif">轨迹抓取与分拣执行闭环</text>
-            <line x1="172" y1="78" x2="210" y2="78" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arr)"/>
-            <line x1="210" y1="134" x2="172" y2="134" stroke="#2563EB" stroke-width="1.6" marker-end="url(#arr)"/>
-            <rect x="174" y="91" width="34" height="30" rx="6" fill="#2563EB"/>
-            <text x="191" y="110" text-anchor="middle" font-size="8.8" font-weight="700" fill="#fff" font-family="monospace">MQTT</text>
-            <rect x="212" y="6" width="162" height="200" rx="12" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
-            <text x="224" y="25" font-size="10.5" font-weight="700" fill="#059669" font-family="sans-serif">云端监控与告警 (Cloud)</text>
-            <rect x="224" y="38" width="138" height="44" rx="8" fill="var(--surface-subtle)"/>
-            <text x="293" y="56" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">容错通信保障</text>
-            <text x="293" y="71" text-anchor="middle" font-size="8.6" fill="var(--text-muted)" font-family="sans-serif">持久队列 · 事件去重 · 校验</text>
-            <rect x="224" y="93" width="138" height="44" rx="8" fill="var(--surface-subtle)"/>
-            <text x="293" y="111" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">遥测与任务下发</text>
-            <text x="293" y="126" text-anchor="middle" font-size="8.6" fill="var(--text-muted)" font-family="sans-serif">状态反馈 · 远程策略控制</text>
-            <rect x="224" y="148" width="138" height="44" rx="8" fill="var(--emerald-soft)" stroke="#059669"/>
-            <text x="293" y="166" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669" font-family="sans-serif">监控告警看板</text>
-            <text x="293" y="181" text-anchor="middle" font-size="8.6" fill="#059669" font-family="sans-serif">本机端云全链路联调验证</text>
-          </svg>
-        </div>
-        <div class="proj-body">
-          <div>
-            <div class="proj-meta-top">
-              <span class="proj-type" data-editable data-edit-id="p1-type">机器人仿真 + IoT 原型</span>
-              <span class="proj-date" data-editable data-edit-id="p1-date">2026.01 - 2026.06 · 作者</span>
+      <!-- Project 1: PocketMate -->
+      <article class="bento-card sop-card reveal" data-pcat="product">
+        <div class="sop-top">
+          <div class="sop-title-row">
+            <div class="proj-badge blue">PM</div>
+            <div>
+              <h3 class="sop-name" data-editable data-edit-id="sp1-name">讨肯（PocketMate）· 掌上 AI Agent 协同硬件终端与多端伴侣</h3>
+              <div class="sop-role" data-editable data-edit-id="sp1-role">产品定义 & 软硬件系统架构 · V1.5.1 全链路交付</div>
             </div>
-            <h3 class="proj-name" data-editable data-edit-id="p1-name">机械臂融合分拣系统</h3>
-            <p class="proj-desc" data-editable data-edit-id="p1-desc">
-              面向果品分拣场景设计“端侧自主执行 + 云端监控告警”物联网原型，基于 <strong>MuJoCo</strong> 完成机械臂仿真及本机端云链路验证。围绕品质判定、断网作业与远程监控拆解模块边界与验收标准；结合 <strong>YOLO 视觉检测</strong>与模拟乙醇信号实现分级判定，通过 <strong>MQTT</strong> 搭建持久队列、事件去重与命令校验容错机制。
-            </p>
           </div>
+          <div class="sop-meta-right">
+            <span class="period-badge" data-editable data-edit-id="sp1-date">2026.10 - 2026.12</span>
+            <span class="sop-cat-pill" data-editable data-edit-id="sp1-type">AI 硬件终端 + 多端协同</span>
+          </div>
+        </div>
+
+        <div class="sop-grid">
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">01</span> 背景 · Background</div>
+            <p data-editable data-edit-id="sp1-bg">使用 Codex、Antigravity、Claude Code 等多款 AI Agent 执行长耗时任务时，离席无法随时感知进度、确认关键决策或查看额度余量；而手机远程桌面操作繁琐、极易误触高危命令，亟需一款专注“随时可看、单手确认、安全受控”的随身伴侣终端。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">02</span> 目标 · Goal</div>
+            <p data-editable data-edit-id="sp1-goal">确立<strong>“主机留凭证、掌上零打字”</strong>的核心边界：仅开放受控项目清单与低风险动作，高危写入和发布强制留在电脑端确认；聚合多平台任务进度与大模型余额，实现单手四键极速决策，并在弱网断线场景下保证零漏单、零重复执行。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">03</span> 方法（软硬件） · HW & SW Approach</div>
+            <p data-editable data-edit-id="sp1-method"><strong>硬件侧：</strong>定义掌上便携 ID 与三套尺寸比例方案，配备 320×240 彩屏、物理 A/B/C/D 四键与橙色防误触侧键；规划基于 ESP32-S3 的真机协议并先以 1:1 虚拟硬件屏完成交互验证。<br><strong>软件侧：</strong>采用“本机桥接 + 桌面托盘 + 国内云中继 + H5 / 安卓 / 微信小程序”分层架构，主机主动出站不暴露内网端口，敏感凭证全程不离主机。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">04</span> 过程（软硬件） · HW & SW Execution</div>
+            <p data-editable data-edit-id="sp1-process">历经五轮原型迭代至 V1.5.1，将复杂会话压缩为单屏单手四键决策范式与离线只读快照；横向接入 6 大主流 Agent 会话及 4 家大模型余额监控，建立严格递增序列号与断线自动补帧对账机制；开展四组自动化边界验收，并诚实标注真机外设联调留待实物样机实测闭环。</p>
+          </div>
+        </div>
+
+        <div class="sop-result-box">
+          <div class="sop-result-head">
+            <div class="sop-result-title"><span>🎯 05 结果（重点） · Key Results & Deliverables</span></div>
+            <span class="sop-result-badge">四组自动化边界验收通过</span>
+          </div>
+          <div class="sop-kpi-row">
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp1-k1">100% (13/13)</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp1-l1">异常与越权指令拦截率</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp1-k2">100 次 → 1 次</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp1-l2">高并发重复投递严格幂等</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp1-k3">20 次断线 0 漏单</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp1-l3">重连补帧与序列单调保障</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp1-k4">14.8 ms (P95)</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp1-l4">本机核心看板响应耗时</div></div>
+          </div>
+          <p class="sop-result-text" data-editable data-edit-id="sp1-result">
+            成功交付 V1.5.1 完整多端伴侣体系（Windows 托盘、手机 H5、安卓安装包、微信小程序与 320×240 虚拟硬件屏）及三套掌上工业设计方案；全链路验收达成 <strong>13/13 越权全拦截、100% 拒绝旧版本过期操作、20 次断网零漏单</strong>，验证了低打扰掌上 AI 硬件终端的产品闭环。
+          </p>
+        </div>
+
+        <div class="photo-strip-label">
+          <span>代表成果展示（点击全屏预览 · 编辑模式可换图）</span>
+          <span>ID 设计 · 尺寸对比 · 四键决策 · 320×240 虚拟屏</span>
+        </div>
+        <div class="proj-gallery cols-4">
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp1-1" data-group="project" data-src="assets/proj_pm_id.jpg" data-caption="讨肯 PocketMate｜掌上 AI Agent 硬件终端工业设计概念图（320×240 屏 + 物理 A/B/C/D 四键与防误触侧键）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp1-1')">📷 换图</button>
+            <div class="proj-photo-stage full-bleed"><img src="assets/proj_pm_id.jpg" alt="讨肯 PocketMate 工业设计概念图" loading="lazy"></div>
+            <div class="photo-caption">掌上终端 ID 概念与四键布局</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp1-2" data-group="project" data-src="assets/proj_pm_variants.jpg" data-caption="讨肯 PocketMate｜三套人机工程尺寸对比方案（小而厚 / 平衡款 / 大而薄）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp1-2')">📷 换图</button>
+            <div class="proj-photo-stage full-bleed"><img src="assets/proj_pm_variants.jpg" alt="讨肯三套尺寸形态对比" loading="lazy"></div>
+            <div class="photo-caption">三套掌上人机尺寸形态方案</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp1-3" data-group="project" data-src="assets/proj_pm_decision.png" data-caption="讨肯 PocketMate｜移动端单手决策详情页：进度感知与 A/B/C/D 四选项安全确认">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp1-3')">📷 换图</button>
+            <div class="proj-photo-stage dark-canvas"><img src="assets/proj_pm_decision.png" alt="移动端单手决策交互页" loading="lazy"></div>
+            <div class="photo-caption">移动端单手 A/B/C/D 决策页</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp1-4" data-group="project" data-src="assets/proj_pm_lcd.png" data-caption="讨肯 PocketMate｜1:1 虚拟硬件屏（320×240 LCD）真机协议与低延迟交互验证">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp1-4')">📷 换图</button>
+            <div class="proj-photo-stage dark-canvas"><img src="assets/proj_pm_lcd.png" alt="320×240 虚拟硬件屏验证" loading="lazy"></div>
+            <div class="photo-caption">320×240 虚拟硬件屏交互验证</div>
+          </div>
+        </div>
+        <div class="sop-footer-row">
           <div class="tag-row">
-            <span class="tag-pill hl">MuJoCo</span>
-            <span class="tag-pill hl">YOLO 视觉</span>
-            <span class="tag-pill">MQTT 容错</span>
-            <span class="tag-pill">端云协同</span>
-            <span class="tag-pill">Python</span>
+            <span class="tag-pill hl">AI 硬件产品定义</span>
+            <span class="tag-pill hl">ESP32-S3 规划</span>
+            <span class="tag-pill">安全权限边界</span>
+            <span class="tag-pill">多端协同</span>
+            <span class="tag-pill">幂等与断线重连</span>
           </div>
         </div>
       </article>
 
-      <!-- Project 2 -->
-      <article class="bento-card proj-card reveal">
-        <div class="proj-media">
-          <div class="proj-img-box editable-img-host lightbox-trigger" data-img-id="img-proj-stm32" data-group="project" data-src="graduation_project.png" data-caption="本科毕业设计｜基于 STM32 的宿舍电器控制系统实物板，OLED 实时显示温湿度、光照强度与烟雾浓度">
-            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-proj-stm32')">📷 换图</button>
-            <img src="graduation_project.png" alt="基于 STM32 的宿舍电器控制系统 PCB 实物图">
+      <!-- Project 2: 留一刻 Save a Moment (全国大学生软件创新大赛) -->
+      <article class="bento-card sop-card reveal" data-pcat="product">
+        <div class="sop-top">
+          <div class="sop-title-row">
+            <div class="proj-badge violet">AI+</div>
+            <div>
+              <h3 class="sop-name" data-editable data-edit-id="sp2-name">留一刻（Save a Moment）· AI＋健康多端情绪与穿戴伴侣</h3>
+              <div class="sop-role violet" data-editable data-edit-id="sp2-role">全国大学生软件创新大赛（AI＋健康赛道）· 产品架构与多端落地（v2.1.0）</div>
+            </div>
+          </div>
+          <div class="sop-meta-right">
+            <span class="period-badge" data-editable data-edit-id="sp2-date">2026.10 - 2026.12</span>
+            <span class="sop-cat-pill violet" data-editable data-edit-id="sp2-type">全国大学生软件创新大赛</span>
           </div>
         </div>
-        <div class="proj-body">
-          <div>
-            <div class="proj-meta-top">
-              <span class="proj-type" data-editable data-edit-id="p2-type">本科毕业设计 · 嵌入式硬件</span>
-              <span class="proj-date" data-editable data-edit-id="p2-date">2026.02 - 2026.05 · 独立作者</span>
+
+        <div class="sop-grid">
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">01</span> 背景 · Background</div>
+            <p data-editable data-edit-id="sp2-bg">面向高校学生与年轻职场人的心理健康与压力管理需求，现有方案存在三大断层：泛用 AI 不懂用户现实作息约束、倾诉真实困扰与个人隐私安全相互冲突、运动健康穿戴数据与日常情绪干预完全割裂。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">02</span> 目标 · Goal</div>
+            <p data-editable data-edit-id="sp2-goal">打造兼顾隐私安全、穿戴联动与轻量化陪伴的原生 AI+健康产品：实现<strong>“真实姓名与敏感信息永不出设备”</strong>，打通手机与智能手表的心率/久坐干预闭环，并确保中低端安卓机型也能流畅运行 3D 与 Live2D 陪伴交互。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">03</span> 方法（软硬件） · HW & SW Approach</div>
+            <p data-editable data-edit-id="sp2-method"><strong>硬件/穿戴侧：</strong>接入手机原生计步传感器并与 OPPO Watch 深度协同（圆屏久坐微行动、心率呼吸引导及 12 屏表盘工坊）；对 3D 陪伴模型贴图做无损重采样至 2K，并引入单实例渲染复用与省电降级策略。<br><strong>软件/隐私侧：</strong>构建端云隐私隔离边界（端侧加密存储真名，云端全程匿名代号），设计多同伴角色协作讨论、两阶段透明思考流、4 大原生健康/会前场景及断网 0 延迟心理安全护栏。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">04</span> 过程（软硬件） · HW & SW Execution</div>
+            <p data-editable data-edit-id="sp2-process">针对 3D 模型在中端机显存暴涨痛点，将资产体积由 <strong>67.11 MiB 压缩至 32.40 MiB</strong>，GPU 纹理显存由约 <strong>425 MiB 降至约 32 MiB</strong>，同时严格管控登录页 Live2D 与主舞台 3D 渲染互斥销毁以杜绝闪退；手表侧打通 4-6 节律呼吸动态心率回落（<strong>108 → 80 bpm</strong>）与 1 分钟肩颈微拉伸久坐清零闭环；从 v1.0 迭代至 v2.1.0，逐项闭环 9 项全页面交互审校问题。</p>
+          </div>
+        </div>
+
+        <div class="sop-result-box">
+          <div class="sop-result-head">
+            <div class="sop-result-title"><span>🎯 05 结果（重点） · Key Results & Deliverables</span></div>
+            <span class="sop-result-badge">v2.1.0 免配安装包 + 盲审通过</span>
+          </div>
+          <div class="sop-kpi-row">
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp2-k1">↓ 13× 显存</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp2-l1">GPU 纹理 425→32 MiB 零卡顿</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp2-k2">53 / 53 通过</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp2-l2">安卓端自动化单元测试全绿</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp2-k3">108→80 bpm</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp2-l3">手表 4-6 呼吸引导心率回落</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp2-k4">4 场景 · 双端</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp2-l4">10 屏 App + 12 屏手表表盘</div></div>
+          </div>
+          <p class="sop-result-text" data-editable data-edit-id="sp2-result">
+            完整交付<strong>全国大学生软件创新大赛（AI＋健康赛道）</strong>即装即用 v2.1.0 云端免配版安卓安装包、10 屏移动应用 + 12 屏穿戴表盘双端体验及全套产品需求交付手册；实现 <strong>3D 显存降幅约 13 倍、53/53 单元测试全通过、4 大原生 AI+健康场景贯通</strong>，并通过大赛匿名盲审与隐私安全合规核查。
+          </p>
+        </div>
+
+        <div class="photo-strip-label">
+          <span>代表成果展示（点击全屏预览 · 编辑模式可换图）</span>
+          <span>多端全览 · 3D 主舞台 · 透明思考流 · 穿戴表盘</span>
+        </div>
+        <div class="proj-gallery cols-4">
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp2-1" data-group="project" data-src="assets/proj_lyk_overview.png" data-caption="留一刻（全国大学生软件创新大赛）｜v2.1.0 手机 10 屏与手表穿戴双端产品全览">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp2-1')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_lyk_overview.png" alt="留一刻双端全览图" loading="lazy"></div>
+            <div class="photo-caption">v2.1.0 App 与穿戴双端全览</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp2-2" data-group="project" data-src="assets/proj_lyk_home.png" data-caption="留一刻｜低显存 3D 陪伴主舞台、原生步数看板与情绪签到首页">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp2-2')">📷 换图</button>
+            <div class="proj-photo-stage"><img src="assets/proj_lyk_home.png" alt="留一刻 3D 陪伴首页" loading="lazy"></div>
+            <div class="photo-caption">低显存 3D 陪伴主舞台首页</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp2-3" data-group="project" data-src="assets/proj_lyk_dialogue.png" data-caption="留一刻｜多同伴 Agent 协作讨论与两阶段透明思考流交互页面">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp2-3')">📷 换图</button>
+            <div class="proj-photo-stage"><img src="assets/proj_lyk_dialogue.png" alt="多同伴透明思考流对话页" loading="lazy"></div>
+            <div class="photo-caption">多同伴协作与透明思考流</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp2-4" data-group="project" data-src="assets/proj_lyk_watch.png" data-caption="留一刻｜OPPO Watch 穿戴协同页：心率 4-6 呼吸引导与 12 屏表盘工坊">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp2-4')">📷 换图</button>
+            <div class="proj-photo-stage"><img src="assets/proj_lyk_watch.png" alt="穿戴手表协同与表盘工坊" loading="lazy"></div>
+            <div class="photo-caption">穿戴心率呼吸与 12 屏表盘</div>
+          </div>
+        </div>
+        <div class="sop-footer-row">
+          <div class="tag-row">
+            <span class="tag-pill hl">全国大学生软件创新大赛</span>
+            <span class="tag-pill hl">AI＋健康</span>
+            <span class="tag-pill">端侧隐私隔离</span>
+            <span class="tag-pill">3D 渲染优化</span>
+            <span class="tag-pill">OPPO Watch 穿戴协同</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3: 端云协同离线机械臂视觉分拣系统 -->
+      <article class="bento-card sop-card reveal" data-pcat="algo">
+        <div class="sop-top">
+          <div class="sop-title-row">
+            <div class="proj-badge emerald">IoT</div>
+            <div>
+              <h3 class="sop-name" data-editable data-edit-id="sp3-name">端云协同离线机械臂视觉分拣系统（PiPER 六轴 + 双通道感知）</h3>
+              <div class="sop-role emerald" data-editable data-edit-id="sp3-role">物联网系统架构 & 机械臂仿真闭环 · 独立作者</div>
             </div>
-            <h3 class="proj-name" data-editable data-edit-id="p2-name">基于单片机的宿舍电器控制系统</h3>
-            <p class="proj-desc" data-editable data-edit-id="p2-desc">
-              以 <strong>STM32</strong> 为主控芯片，集成温湿度、烟雾、光敏及红外传感器实现多维环境监测与 <strong>OLED</strong> 实时显示，通过 <strong>ESP8266</strong> 接入机智云 IoT 平台实现手机端远程控制与自动报警联动。独立覆盖硬件选型、焊板搭建、I²C/单总线驱动编程与软硬件联调全流程。
+          </div>
+          <div class="sop-meta-right">
+            <span class="period-badge" data-editable data-edit-id="sp3-date">2026.01 - 2026.11</span>
+            <span class="sop-cat-pill emerald" data-editable data-edit-id="sp3-type">机器人仿真 + 工业 IoT</span>
+          </div>
+        </div>
+
+        <div class="sop-grid">
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">01</span> 背景 · Background</div>
+            <p data-editable data-edit-id="sp3-bg">传统果品视觉分拣仅能识别表面霉斑，容易漏检“外好内腐”的隐蔽坏果；同时工业现场网络波动频发，若抓取控制强依赖云端极易停线，而将统计告警与看板全堆在端侧又会拖慢实时运动节拍。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">02</span> 目标 · Goal</div>
+            <p data-editable data-edit-id="sp3-goal">实现<strong>“端侧把活干完、云端把账算清”</strong>：端侧在完全断网下独立完成视觉+气体双通道判废与六轴机械臂抓取落箱，云端负责独立遥测统计、在线阈值告警与远程幂等控制，断网恢复后数据零丢失自动补传。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">03</span> 方法（软硬件） · HW & SW Approach</div>
+            <p data-editable data-edit-id="sp3-method"><strong>硬件/仿真侧：</strong>在 MuJoCo 搭建 PiPER 六轴机械臂与三指夹爪工位；顶部相机结合微调 YOLOv11s 检测表面霉斑，辅以 4×3 乙醇气体阵列下降至 0.22 m 采样识别内部腐烂（超 50 ppm 判废），并引入接触、抬升、落箱三级几何校验。<br><strong>软件/通信侧：</strong>设计 6 主题双向 MQTT 协议与端侧离线持久队列；云端部署滑动窗口统计、在线规则引擎告警、唯一指令编号去重与六态执行回执。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">04</span> 过程（软硬件） · HW & SW Execution</div>
+            <p data-editable data-edit-id="sp3-process">完成合成数据微调视觉模型与乙醇阵列融合调优，精准检出表面无斑但乙醇读数达 <strong>64.8 ppm</strong> 的内部腐烂果品，验证双通道不可替代性；针对工业弱网痛点，主动构造彻底断网连续分拣、网络重发重复事件、重复下发控制指令以及低成功率触发/恢复告警等边界工况，跑通全链路自动化验收。</p>
+          </div>
+        </div>
+
+        <div class="sop-result-box">
+          <div class="sop-result-head">
+            <div class="sop-result-title"><span>🎯 05 结果（重点） · Key Results & Deliverables</span></div>
+            <span class="sop-result-badge">端云全链路 & 断网容错验收通过</span>
+          </div>
+          <div class="sop-kpi-row">
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp3-k1">mAP50 = 0.985</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp3-l1">表面瑕疵视觉检测精度</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp3-k2">100% (5/5)</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp3-l2">端云联合三级校验抓取成功率</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp3-k3">3.11 s / 次</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp3-l3">平均分拣节拍（最快 2.98 s）</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp3-k4">145 → 0 条</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp3-l4">断网缓存重连零丢失全补传</div></div>
+          </div>
+          <p class="sop-result-text" data-editable data-edit-id="sp3-result">
+            端云联合实测实现<strong>视觉 mAP50 = 0.985、抓取成功率 100%（5/5）、平均单次节拍 3.11 s</strong>；成功拦截 64.8 ppm 表面完好的隐蔽坏果；彻底断网期间离线缓存的 <strong>145 条遥测事件重连后零丢失全量补传</strong>，重复指令幂等仅执行一次，告警触发与自恢复闭环全部验收通过。
+          </p>
+        </div>
+
+        <div class="photo-strip-label">
+          <span>代表成果展示（点击全屏预览 · 编辑模式可换图）</span>
+          <span>抓取序列 · 视觉定位 · 4×3 乙醇矩阵 · 云端监控看板</span>
+        </div>
+        <div class="proj-gallery cols-4">
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp3-1" data-group="project" data-src="assets/proj_iot_grasp.png" data-caption="端云协同机械臂分拣｜PiPER 六轴机械臂检测、抓取、抬升到落箱的完整动作序列">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp3-1')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_iot_grasp.png" alt="PiPER 机械臂完整抓取序列" loading="lazy"></div>
+            <div class="photo-caption">PiPER 机械臂抓取分拣全序列</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp3-2" data-group="project" data-src="assets/proj_iot_vision.png" data-caption="端云协同机械臂分拣｜顶部视角 YOLOv11s 表面瑕疵视觉检测与定位结果（mAP50 = 0.985）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp3-2')">📷 换图</button>
+            <div class="proj-photo-stage dark-canvas"><img src="assets/proj_iot_vision.png" alt="顶部视觉检测结果" loading="lazy"></div>
+            <div class="photo-caption">YOLOv11s 表面瑕疵检测定位</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp3-3" data-group="project" data-src="assets/proj_iot_ethanol.png" data-caption="端云协同机械臂分拣｜4×3 乙醇气体阵列热力图：精准检出 64.8 ppm 外好内腐隐蔽坏果">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp3-3')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_iot_ethanol.png" alt="4×3 乙醇传感器阵列热力图" loading="lazy"></div>
+            <div class="photo-caption">4×3 乙醇热力图（64.8 ppm 判废）</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp3-4" data-group="project" data-src="assets/proj_iot_dashboard.jpg" data-caption="端云协同机械臂分拣｜云端物联网遥测统计、在线告警与远程幂等控制看板">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp3-4')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_iot_dashboard.jpg" alt="云端物联网监控告警看板" loading="lazy"></div>
+            <div class="photo-caption">云端遥测统计与告警控制看板</div>
+          </div>
+        </div>
+        <div class="sop-footer-row">
+          <div class="tag-row">
+            <span class="tag-pill hl">MuJoCo / PiPER 六轴</span>
+            <span class="tag-pill hl">视觉+乙醇双通道</span>
+            <span class="tag-pill">MQTT 断网自治</span>
+            <span class="tag-pill">三级几何校验</span>
+            <span class="tag-pill">端云闭环</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 4: OpenVLA 跨本体操作泛化与 LIBERO 评测复现 -->
+      <article class="bento-card sop-card reveal" data-pcat="algo">
+        <div class="sop-top">
+          <div class="sop-title-row">
+            <div class="proj-badge blue">VLA</div>
+            <div>
+              <h3 class="sop-name" data-editable data-edit-id="sp4-name">OpenVLA 视觉-语言-动作大模型单卡部署与 LIBERO 评测复现</h3>
+              <div class="sop-role" data-editable data-edit-id="sp4-role">具身智能 VLA 模型复现 & 跨本体泛化实证分析 · 课题汇报交付</div>
+            </div>
+          </div>
+          <div class="sop-meta-right">
+            <span class="period-badge" data-editable data-edit-id="sp4-date">2026.10</span>
+            <span class="sop-cat-pill" data-editable data-edit-id="sp4-type">具身智能 · 消费级单卡复现</span>
+          </div>
+        </div>
+
+        <div class="sop-grid">
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">01</span> 背景 · Background</div>
+            <p data-editable data-edit-id="sp4-bg">前沿 70 亿参数视觉-语言-动作（VLA）具身大模型通常依赖多卡数据中心集群进行评测，而在 16GB 显存的新一代消费级 Blackwell 架构单卡上，普遍存在底层加速算子不兼容、依赖冲突以及推理链路“静默失效”等工程落地门槛。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">02</span> 目标 · Goal</div>
+            <p data-editable data-edit-id="sp4-goal">在本地 16GB 单卡环境下打通 OpenVLA 7B 端到端推理与仿真评测链路，完成 LIBERO-Spatial 10 个任务 × 10 轮共 100 集零样本复现，在统计意义上对齐原论文基线并定量揭示不同空间约束下的泛化衰减规律。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">03</span> 方法（软硬件） · HW & SW Approach</div>
+            <p data-editable data-edit-id="sp4-method"><strong>硬件/算力侧：</strong>横向对比多款主流轻量 VLA 架构与显存开销，在 16GB 消费级显卡上采用框架原生缩放点积注意力替代无法编译的专用算子，并定量核查替换前后的动作数值偏差。<br><strong>软件/评测侧：</strong>将推理环境与 LIBERO 机器人仿真环境双隔离部署，按“开阔台面 / 相邻其上 / 遮挡狭窄”三档空间难度组织 100 集零样本对照实验与 95% 置信区间统计检验。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">04</span> 过程（软硬件） · HW & SW Execution</div>
+            <p data-editable data-edit-id="sp4-process">直面初期 10 项任务成功率恒为 <strong>0%</strong> 的静默故障，开展四阶段递进式根因排查：通过隔离探针定位出推理阶段追加特殊标记后未同步延长注意力掩码（长度错位 1 位）的深层隐患，并避开动态远程加载覆盖本地补丁的次生陷阱，以评测侧最小非侵入式修正并保留回滚方案一次性打通全链路；诚实披露算子替换最大动作偏差（约 2.3×10⁻²）。</p>
+          </div>
+        </div>
+
+        <div class="sop-result-box">
+          <div class="sop-result-head">
+            <div class="sop-result-title"><span>🎯 05 结果（重点） · Key Results & Deliverables</span></div>
+            <span class="sop-result-badge">95% CI 覆盖原论文 84.7% 基线</span>
+          </div>
+          <div class="sop-kpi-row">
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp4-k1">80.0% (80/100)</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp4-l1">LIBERO-Spatial 零样本总成功率</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp4-k2">[72.2%, 87.8%]</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp4-l2">95% 置信区间对齐原论文基线</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp4-k3">100%→80%→50%</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp4-l3">三档空间约束泛化衰减量化</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp4-k4">16GB 单卡 · 0 异常</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp4-l4">100 集完整闭环复现交付</div></div>
+          </div>
+          <p class="sop-result-text" data-editable data-edit-id="sp4-result">
+            在消费级 16GB 单卡上成功将成功率由 0% 静默故障恢复至 <strong>80.0%（80/100，0 异常）</strong>，95% 置信区间覆盖原论文 500 集基线（84.7%），统计意义复现成立；清晰揭示<strong>“开阔台面 100% → 相邻其上 80% → 遮挡狭窄 50%”</strong>的空间难度衰减规律，交付 6,413 字可复核实证报告、完整答辩 PPT 及全套 100 集原始评测归档。
+          </p>
+        </div>
+
+        <div class="photo-strip-label">
+          <span>代表成果展示（点击全屏预览 · 编辑模式可换图）</span>
+          <span>双视觉架构 · 仿真任务演示 · 10 任务成功率 · 三档空间衰减</span>
+        </div>
+        <div class="proj-gallery cols-4">
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp4-1" data-group="project" data-src="assets/proj_vla_arch.png" data-caption="OpenVLA 复现｜双视觉编码器与大语言模型协同输出离散机械臂动作的端到端系统架构">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp4-1')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_vla_arch.png" alt="OpenVLA 视觉语言动作架构图" loading="lazy"></div>
+            <div class="photo-caption">OpenVLA 双视觉-动作端到端架构</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp4-2" data-group="project" data-src="assets/proj_vla_libero.png" data-caption="OpenVLA 复现｜LIBERO-Spatial 仿真平台跨空间布局操作演示与对比">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp4-2')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_vla_libero.png" alt="LIBERO 仿真任务演示图" loading="lazy"></div>
+            <div class="photo-caption">LIBERO-Spatial 跨任务仿真演示</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp4-3" data-group="project" data-src="assets/proj_vla_tasks.png" data-caption="OpenVLA 复现｜10 项空间操作任务 100 集零样本评测成功率逐项分布（总计 80.0%）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp4-3')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_vla_tasks.png" alt="10 任务成功率分布图" loading="lazy"></div>
+            <div class="photo-caption">10 任务 100 集成功率分布（80%）</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp4-4" data-group="project" data-src="assets/proj_vla_groups.png" data-caption="OpenVLA 复现｜按“开阔台面 / 相邻其上 / 遮挡狭窄”分组揭示空间约束衰减规律（100%→80%→50%）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp4-4')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_vla_groups.png" alt="三档空间难度衰减对比图" loading="lazy"></div>
+            <div class="photo-caption">三档空间约束泛化衰减对比</div>
+          </div>
+        </div>
+        <div class="sop-footer-row">
+          <div class="tag-row">
+            <span class="tag-pill hl">OpenVLA 7B</span>
+            <span class="tag-pill hl">LIBERO-Spatial</span>
+            <span class="tag-pill">16GB 单卡部署</span>
+            <span class="tag-pill">系统排障根因定位</span>
+            <span class="tag-pill">统计显著性复现</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 5: 华为杯研究生数学建模竞赛 D 题 -->
+      <article class="bento-card sop-card reveal" data-pcat="algo">
+        <div class="sop-top">
+          <div class="sop-title-row">
+            <div class="proj-badge amber">数模</div>
+            <div>
+              <h3 class="sop-name" data-editable data-edit-id="sp5-name">山区洪涝灾害下无人机运输与通信协同优化（华为杯 D 题）</h3>
+              <div class="sop-role amber" data-editable data-edit-id="sp5-role">“华为杯”第二十三届中国研究生数学建模竞赛 · 国家级三等奖</div>
+            </div>
+          </div>
+          <div class="sop-meta-right">
+            <span class="period-badge" data-editable data-edit-id="sp5-date">2026 · 国家级三等奖</span>
+            <span class="sop-cat-pill amber" data-editable data-edit-id="sp5-type">复杂系统建模与运筹优化</span>
+          </div>
+        </div>
+
+        <div class="sop-grid">
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">01</span> 背景 · Background</div>
+            <p data-editable data-edit-id="sp5-bg">山区洪涝导致陆路中断、通信失联，需在 15 个受灾服务区（最远 8.11 km）、80 个不可拆分货箱（总重 758 kg，含医疗与首批物资硬时限）、三类异构 8 架运输机 + 14 组共享电池 + 2 架中继机与 30 m 高程地形遮挡下，同步保障物资精准投送与全程不断链通信。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">02</span> 目标 · Goal</div>
+            <p data-editable data-edit-id="sp5-goal">建立贯穿四问的统一物理计算底座：依次攻克单区最优装载组批、多区共享机队与电池周转调度、连续轨迹通信中继联合优化，以及在冻结既有任务下的多片区分区资源核算与多维稳健性验证。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">03</span> 方法（软硬件） · HW & SW Approach</div>
+            <p data-editable data-edit-id="sp5-method"><strong>物理/装备建模侧：</strong>统一刻画 30 m DEM 地形净空航线、幂律载荷-航程能耗、两阶段电池充电周转与双向视距/遮挡（附加 10 dB 损耗）无线链路预算，精准识别出中继瓶颈在接入端 6.27 km 而非回传端 19.83 km。<br><strong>运筹/决策算法侧：</strong>构建“二分最大载荷+字典序动态规划 → 构造筛选+混合整数规划调度 → 扫掠三角形连续通信判据+割平面联合优化 → 传递闭包不可分分量枚举+区间图着色资源核算”四级求解体系。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">04</span> 过程（软硬件） · HW & SW Execution</div>
+            <p data-editable data-edit-id="sp5-process">针对初期多点调度逾期问题，定位出瓶颈全部源于 C 型重型机串联排队，引入箱级重分配机制一举消除关键灾区逾期；针对连续通信与离散调度强耦合难题，用距离上界+扫掠三角形递归细分避免采样漏判，并以受控中继共享兼顾效率与分区弹性；搭建逐箱交付、资源电量复算、几何区间+双步长采样三级独立核验，完成安全余量边界、理论下界、遮挡加固与 2 万次权重扰动检验。</p>
+          </div>
+        </div>
+
+        <div class="sop-result-box">
+          <div class="sop-result-head">
+            <div class="sop-result-title"><span>🎯 05 结果（重点） · Key Results & Deliverables</span></div>
+            <span class="sop-result-badge">“华为杯”国家级三等奖</span>
+          </div>
+          <div class="sop-kpi-row">
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp5-k1">↓ 24.5% / 15.6%</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp5-l1">重分配与接口传导加权逾期降幅</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp5-k2">24 运 + 4 中继</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp5-l2">全硬时限协同（MILP 间隙 1%）</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp5-k3">237 区间 0 失联</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp5-l3">100% 几何核验 + 双步长零断链</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp5-k4">2 万次 100% 胜出</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp5-l4">二分推荐方案（缺口 4 vs 8 件）</div></div>
+          </div>
+          <p class="sop-result-text" data-editable data-edit-id="sp5-result">
+            全四问实现统一物理口径零冲突闭环：Q1 精确求得 <strong>18 架次 / 59.239 kWh</strong> 基准解；Q2 达成 24 架次全硬时限交付且箱级重分配使加权逾期直降 <strong>24.5%</strong>；Q3 实现 24 运输 + 4 中继协同，<strong>237 个通信区间 100% 几何核验通过且双步长采样零失联</strong>，联合逾期再降 <strong>15.6%</strong>；Q4 推荐二分片区方案（资源缺口减半至 4 件）在 2 万次权重扰动检验中 100% 稳健获胜，斩获<strong>“华为杯”第二十三届中国研究生数学建模竞赛国家级三等奖</strong>。
+          </p>
+        </div>
+
+        <div class="photo-strip-label">
+          <span>代表成果展示（点击全屏预览 · 编辑模式可换图）</span>
+          <span>DEM 地形航线 · 四联资源甘特图 · 运输中继协同 · 二分/三分分区对比</span>
+        </div>
+        <div class="proj-gallery cols-4">
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp5-1" data-group="project" data-src="assets/proj_uav_routes.png" data-caption="华为杯数模 D 题｜基于 30 m DEM 山区地形的 15 个灾区无人机运输航线与空间覆盖规划">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp5-1')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_uav_routes.png" alt="山区洪涝 DEM 无人机航线规划图" loading="lazy"></div>
+            <div class="photo-caption">30m DEM 山区运输航线规划</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp5-2" data-group="project" data-src="assets/proj_uav_resources.png" data-caption="华为杯数模 D 题｜异构机队、共享电池周转、充电位与服务区交付四联资源甘特图">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp5-2')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_uav_resources.png" alt="四联资源与电池周转甘特图" loading="lazy"></div>
+            <div class="photo-caption">机队与共享电池四联调度甘特图</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp5-3" data-group="project" data-src="assets/proj_uav_relay.png" data-caption="华为杯数模 D 题｜24 运输架次 + 4 中继架次连续轨迹通信协同时间线（237 区间 0 失联）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp5-3')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_uav_relay.png" alt="运输与通信中继联合时间线" loading="lazy"></div>
+            <div class="photo-caption">24 运输 + 4 中继零失联协同</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp5-4" data-group="project" data-src="assets/proj_uav_partition.png" data-caption="华为杯数模 D 题｜冻结任务下二分（缺口 4 件）与三分（缺口 8 件）片区规划及资源权衡对比">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp5-4')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="assets/proj_uav_partition.png" alt="二分与三分任务分区方案对比" loading="lazy"></div>
+            <div class="photo-caption">K=2 与 K=3 任务分区资源权衡</div>
+          </div>
+        </div>
+        <div class="sop-footer-row">
+          <div class="tag-row">
+            <span class="tag-pill hl">华为杯国家级三等奖</span>
+            <span class="tag-pill hl">无人机运筹优化</span>
+            <span class="tag-pill">30m DEM 地形建模</span>
+            <span class="tag-pill">无线链路预算</span>
+            <span class="tag-pill">三级独立核验</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 6: STM32 宿舍电器控制系统（毕业设计） -->
+      <article class="bento-card sop-card reveal" data-pcat="hardware">
+        <div class="sop-top">
+          <div class="sop-title-row">
+            <div class="proj-badge emerald">MCU</div>
+            <div>
+              <h3 class="sop-name" data-editable data-edit-id="sp6-name">基于单片机的宿舍电器智能安全控制系统</h3>
+              <div class="sop-role emerald" data-editable data-edit-id="sp6-role">本科毕业设计 · 嵌入式硬件与物联网全流程独立作者</div>
+            </div>
+          </div>
+          <div class="sop-meta-right">
+            <span class="period-badge" data-editable data-edit-id="sp6-date">2026.02 - 2026.05</span>
+            <span class="sop-cat-pill emerald" data-editable data-edit-id="sp6-type">嵌入式硬件实物联调</span>
+          </div>
+        </div>
+
+        <div class="sop-grid">
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">01</span> 背景 · Background</div>
+            <p data-editable data-edit-id="sp6-bg">高校宿舍常存在离寝忘关电器造成的待机能耗浪费以及异常烟雾、温升引发的安全隐患，传统排插缺乏环境感知、本地阈值预警与手机远程断电能力。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">02</span> 目标 · Goal</div>
+            <p data-editable data-edit-id="sp6-goal">低成本独立落地一套“本地实时监测 + 自动安全联锁 + 手机远程智控”的宿舍电器硬件终端，实现多维环境参数可视、超限声光告警断电与云端双向遥控。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">03</span> 方法（软硬件） · HW & SW Approach</div>
+            <p data-editable data-edit-id="sp6-method"><strong>硬件侧：</strong>以 STM32 为核心控制器，集成温湿度、烟雾、光敏与人体红外多源传感器、OLED 实时状态屏、继电器执行单元及 ESP8266 Wi-Fi 通信模块。<br><strong>软件侧：</strong>打通传感器采集与总线时序驱动、本地安全阈值自动联动策略，并接入机智云物联网平台实现手机端远程监测与开关控制。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">04</span> 过程（软硬件） · HW & SW Execution</div>
+            <p data-editable data-edit-id="sp6-process">独立完成从器件选型、电路原理规划、手工焊板组装到电源与接口逐级排查的全套硬件搭台；结合示波器与串口调试逐一解决多传感器采集时序冲突与无线配网稳定性问题，完成完整端云联调。</p>
+          </div>
+        </div>
+
+        <div class="sop-result-box">
+          <div class="sop-result-head">
+            <div class="sop-result-title"><span>🎯 05 结果（重点） · Key Results & Deliverables</span></div>
+            <span class="sop-result-badge">实物样机与端云闭环落地</span>
+          </div>
+          <div class="sop-kpi-row">
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp6-k1">4 类传感器</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp6-l1">温湿 / 烟雾 / 光敏 / 红外融合</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp6-k2">本地 + 云端</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp6-l2">OLED 实时显控 + 手机远程联动</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp6-k3">自动报警联锁</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp6-l3">烟雾超限声光预警与安全执行</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp6-k4">100% 独立交付</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp6-l4">选型 / 焊板 / 驱动 / 联调闭环</div></div>
+          </div>
+          <p class="sop-result-text" data-editable data-edit-id="sp6-result">
+            成功交付可稳定演示的 <strong>STM32 宿舍电器控制实物样机</strong>，实现温湿度、光照强度、烟雾浓度 OLED 实时显示、自动安全告警联动与手机 App 远程通断控制，验证了从底层硬件搭建到云端物联网交互的完整独立交付能力。
+          </p>
+        </div>
+
+        <div class="proj-gallery cols-2">
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp6-1" data-group="project" data-src="graduation_project.png" data-caption="本科毕业设计｜基于 STM32 的宿舍电器控制系统实物板，OLED 实时显示温湿度、光照强度与烟雾浓度">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp6-1')">📷 换图</button>
+            <div class="proj-photo-stage full-bleed"><img src="graduation_project.png" alt="STM32 宿舍电器控制系统实物板" loading="lazy"></div>
+            <div class="photo-caption">STM32 硬件实物板与 OLED 实时监测联调</div>
+          </div>
+          <div class="sop-box" style="display:flex;flex-direction:column;justify-content:center;gap:10px;background:var(--surface-solid);">
+            <div class="sop-label"><span class="sop-step-num">HW</span> 系统组成与安全联动逻辑</div>
+            <p data-editable data-edit-id="sp6-arch-note">
+              <strong>感知层：</strong>温湿度、烟雾、光敏及人体红外传感器实时采集宿舍环境状态。<br>
+              <strong>控制层：</strong>STM32 主控执行本地阈值判定与继电器安全联锁，异常立即触发声光告警。<br>
+              <strong>交互层：</strong>本地 OLED 屏实时显数，配合 ESP8266 接入机智云实现手机端远程查询与通断控制。
             </p>
           </div>
+        </div>
+        <div class="sop-footer-row">
           <div class="tag-row">
             <span class="tag-pill hl">STM32</span>
             <span class="tag-pill hl">ESP8266 / 机智云</span>
-            <span class="tag-pill">I²C / 单总线</span>
-            <span class="tag-pill">PCB 联调</span>
-            <span class="tag-pill">嵌入式 C</span>
+            <span class="tag-pill">多传感器融合</span>
+            <span class="tag-pill">硬件焊板与联调</span>
           </div>
         </div>
       </article>
 
-      <!-- Project 3 -->
-      <article class="bento-card proj-card reveal">
-        <div class="proj-media">
-          <div class="proj-img-box editable-img-host lightbox-trigger" data-img-id="img-proj-cad" data-group="project" data-src="doc_img_2.png" data-caption="国家实用新型专利（ZL 2024 2 2632739.6）｜螺纹调节组件与一键脱附吸盘结构设计图">
-            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-proj-cad')">📷 换图</button>
-            <img src="doc_img_2.png" alt="农机起拔装置结构建模图" style="background:#fff;padding:6px;">
+      <!-- Project 7: 国家实用新型专利 -->
+      <article class="bento-card sop-card reveal" data-pcat="hardware">
+        <div class="sop-top">
+          <div class="sop-title-row">
+            <div class="proj-badge amber">专利</div>
+            <div>
+              <h3 class="sop-name" data-editable data-edit-id="sp7-name">一种用于农业机械的起拔装置（国家实用新型专利）</h3>
+              <div class="sop-role amber" data-editable data-edit-id="sp7-role">第三发明人 · 专利号 ZL 2024 2 2632739.6（2025.09 授权）</div>
+            </div>
           </div>
-          <div class="proj-img-box editable-img-host lightbox-trigger" data-img-id="img-proj-cert" data-group="project" data-src="patent_certificate_full.png" data-caption="国家知识产权局授权证书｜一种用于农业机械的起拔装置（ZL 2024 2 2632739.6，2025.09 授权）">
-            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-proj-cert')">📷 换图</button>
-            <img src="patent_certificate_full.png" alt="国家实用新型专利授权证书">
+          <div class="sop-meta-right">
+            <span class="period-badge" data-editable data-edit-id="sp7-date">2023.11 - 2025.09</span>
+            <span class="sop-cat-pill amber" data-editable data-edit-id="sp7-type">机械结构设计 · 已授权</span>
           </div>
         </div>
-        <div class="proj-body">
-          <div>
-            <div class="proj-meta-top">
-              <span class="proj-type" data-editable data-edit-id="p3-type">国家实用新型专利 · 已授权</span>
-              <span class="proj-date" data-editable data-edit-id="p3-date">2023.11 - 2024.10（2025.09 授权）</span>
-            </div>
-            <h3 class="proj-name" data-editable data-edit-id="p3-name">一种用于农业机械的起拔装置</h3>
-            <p class="proj-desc" data-editable data-edit-id="p3-desc">
-              第三发明人（专利号 <strong>ZL 2024 2 2632739.6</strong>，公告号 CN 223313909 U）。深度负责螺纹调节组件与吸盘脱离机构的方案设计与参数验证，优化低位适配逻辑以兼容不同凹陷车身；创新吸盘一键脱落机制提升维修效率，橡胶缓冲底座消除接触留痕并降低安装强度。
-            </p>
+
+        <div class="sop-grid">
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">01</span> 背景 · Background</div>
+            <p data-editable data-edit-id="sp7-bg">农业机械在田间作业与维修中常出现车身金属凹陷变形，传统机械拉拔工具在低位凹陷处适配度差、易在车身表面留下二次划痕，且作业结束后吸盘拆卸费力，影响现场维修效率。</p>
           </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">02</span> 目标 · Goal</div>
+            <p data-editable data-edit-id="sp7-goal">设计一款结构紧凑、适应多种凹陷高度与角度、不伤车漆表面且支持作业后快速脱附的专用机械起拔装置，并完成工程建模与国家实用新型专利授权。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">03</span> 方法（软硬件） · HW & SW Approach</div>
+            <p data-editable data-edit-id="sp7-method"><strong>结构/硬件侧：</strong>深度设计螺纹微调高度组件、一键脱附吸盘机构与橡胶缓冲底座，通过多自由度支撑结构兼顾低位适配与车身表面防护。<br><strong>设计/验证侧：</strong>运用 SolidWorks 与工程 CAD 进行三维装配建模、行程干涉校核与关键受力参数验证。</p>
+          </div>
+          <div class="sop-box">
+            <div class="sop-label"><span class="sop-step-num">04</span> 过程（软硬件） · HW & SW Execution</div>
+            <p data-editable data-edit-id="sp7-process">围绕不同曲率与凹陷深度的农机钣金工况反复迭代螺纹调节行程与吸盘脱离拨杆结构，优化接触底座缓冲材料与装配公差，协助完成技术交底书撰写、附图规范化与审查意见答复。</p>
+          </div>
+        </div>
+
+        <div class="sop-result-box">
+          <div class="sop-result-head">
+            <div class="sop-result-title"><span>🎯 05 结果（重点） · Key Results & Deliverables</span></div>
+            <span class="sop-result-badge">国家知识产权局正式授权</span>
+          </div>
+          <div class="sop-kpi-row">
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp7-k1">正式授权</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp7-l1">2025.09 获国家实用新型专利</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp7-k2">一键脱附</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp7-l2">创新吸盘脱离机构提升效率</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp7-k3">零接触留痕</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp7-l3">橡胶缓冲底座防护车身表面</div></div>
+            <div class="sop-kpi-item"><div class="sop-kpi-num" data-editable data-edit-id="sp7-k4">低位宽适配</div><div class="sop-kpi-lbl" data-editable data-edit-id="sp7-l4">螺纹调节兼容多类凹陷工况</div></div>
+          </div>
+          <p class="sop-result-text" data-editable data-edit-id="sp7-result">
+            获国家知识产权局正式授权（专利号 <strong>ZL 2024 2 2632739.6</strong>，公告号 CN 223313909 U，第三发明人），有效解决农机低位凹陷拉拔适配难、吸盘拆卸慢及表面留痕问题，形成完整的机械结构创新与知识产权交付。
+          </p>
+        </div>
+
+        <div class="proj-gallery cols-2">
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp7-1" data-group="project" data-src="doc_img_2.png" data-caption="国家实用新型专利（ZL 2024 2 2632739.6）｜螺纹调节组件与一键脱附吸盘结构设计图">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp7-1')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="doc_img_2.png" alt="农机起拔装置结构建模图" loading="lazy"></div>
+            <div class="photo-caption">螺纹调节与一键脱附结构设计图</div>
+          </div>
+          <div class="proj-photo-tile editable-img-host lightbox-trigger" data-img-id="img-sp7-2" data-group="project" data-src="patent_certificate_full.png" data-caption="国家知识产权局授权证书｜一种用于农业机械的起拔装置（ZL 2024 2 2632739.6，2025.09 授权）">
+            <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'img-sp7-2')">📷 换图</button>
+            <div class="proj-photo-stage light-canvas"><img src="patent_certificate_full.png" alt="国家实用新型专利授权证书" loading="lazy"></div>
+            <div class="photo-caption">国家实用新型专利授权证书</div>
+          </div>
+        </div>
+        <div class="sop-footer-row">
           <div class="tag-row">
             <span class="tag-pill hl">ZL 2024 2 2632739.6</span>
             <span class="tag-pill">SolidWorks / CAD</span>
-            <span class="tag-pill">结构设计</span>
+            <span class="tag-pill">机械结构设计</span>
             <span class="tag-pill">参数验证</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- Project 4 -->
-      <article class="bento-card proj-card reveal">
-        <div class="proj-media">
-          <svg viewBox="0 0 380 190" width="100%" style="max-width:390px;" xmlns="http://www.w3.org/2000/svg" aria-label="AI Agent 自动化工作流">
-            <rect x="8" y="10" width="364" height="48" rx="10" fill="var(--accent-soft)" stroke="#2563EB"/>
-            <text x="190" y="31" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563EB" font-family="sans-serif">AI Agent 工程化与自动复盘工作流</text>
-            <text x="190" y="48" text-anchor="middle" font-size="9.2" fill="#2563EB" font-family="monospace">Codex · WorkBuddy · Figma + Agent · Resume Crafter</text>
-            <rect x="8" y="72" width="114" height="52" rx="9" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
-            <text x="65" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">多工作区聚合</text>
-            <text x="65" y="110" text-anchor="middle" font-size="8.4" fill="var(--text-muted)" font-family="sans-serif">定时扫描与去重</text>
-            <rect x="133" y="72" width="114" height="52" rx="9" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
-            <text x="190" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">245 项脚本校验</text>
-            <text x="190" y="110" text-anchor="middle" font-size="8.4" fill="var(--text-muted)" font-family="sans-serif">自动核对 · 0 失败</text>
-            <rect x="258" y="72" width="114" height="52" rx="9" fill="var(--surface-solid)" stroke="var(--border-strong)"/>
-            <text x="315" y="94" text-anchor="middle" font-size="10" font-weight="700" fill="var(--text)" font-family="sans-serif">7 模块简历 Skill</text>
-            <text x="315" y="110" text-anchor="middle" font-size="8.4" fill="var(--text-muted)" font-family="sans-serif">JD 差距 + 事实约束</text>
-            <rect x="8" y="138" width="364" height="40" rx="9" fill="var(--emerald-soft)" stroke="#059669"/>
-            <text x="190" y="162" text-anchor="middle" font-size="10" font-weight="700" fill="#059669" font-family="sans-serif">累计沉淀 30+ 篇工程知识记录 · 持续迭代自动化复盘流 v1.4</text>
-          </svg>
-        </div>
-        <div class="proj-body">
-          <div>
-            <div class="proj-meta-top">
-              <span class="proj-type" data-editable data-edit-id="p4-type">AI Agent 提效 & 开源项目</span>
-              <span class="proj-date" data-editable data-edit-id="p4-date">2026 · 持续迭代</span>
-            </div>
-            <h3 class="proj-name" data-editable data-edit-id="p4-name">Resume Crafter & 工程知识自动化流</h3>
-            <p class="proj-desc" data-editable data-edit-id="p4-desc">
-              熟练运用 <strong>Codex、WorkBuddy、Figma + Agent</strong> 打造可复用效率流：开源 7 模块简历优化 Skill（resume-crafter），并在智驾实习中落地报告取数校验脚本（245 项校验零失败）及每周定时复盘工作流，实现事实约束下的高质量文档沉淀。
-            </p>
-          </div>
-          <div>
-            <div class="tag-row">
-              <span class="tag-pill hl">Codex / WorkBuddy</span>
-              <span class="tag-pill">工作流自动化</span>
-              <span class="tag-pill">Agent Skill</span>
-              <span class="tag-pill">Figma + Agent</span>
-            </div>
-            <a href="https://github.com/zhhan0311/resume-crafter" target="_blank" rel="noopener noreferrer" class="proj-link">
-              查看 GitHub 开源仓库 →
-            </a>
           </div>
         </div>
       </article>
@@ -1435,7 +1973,7 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
         <p class="sec-sub" data-editable data-edit-id="sec-gal-sub">所有敏感屏幕、证件号、工号与内部型号均已脱敏打码；点击顶部「✏️ 编辑」可随时一键替换、上传新图或隐藏任意卡片。</p>
       </div>
       <div class="filter-bar" role="tablist" aria-label="筛选实拍图库">
-        <button class="filter-btn active" data-gallery-filter="all">全部 (14)</button>
+        <button class="filter-btn active" data-gallery-filter="all">全部 (19)</button>
         <button class="filter-btn" data-gallery-filter="adas">智驾台架</button>
         <button class="filter-btn" data-gallery-filter="hardware">硬件与产线</button>
         <button class="filter-btn" data-gallery-filter="quality">质量体系</button>
@@ -1527,6 +2065,36 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
         <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-14')">📷 换图</button>
         <img src="patent_certificate_full.png" alt="实用新型专利证书" loading="lazy">
         <div class="photo-caption">国家实用新型专利授权证书</div>
+      </div>
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-15" data-gcat="project" data-src="assets/proj_pm_id.jpg" data-caption="讨肯 PocketMate｜掌上 AI Agent 硬件终端工业设计方案">
+        <span class="gallery-tag">项目与专利</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-15')">📷 换图</button>
+        <img src="assets/proj_pm_id.jpg" alt="讨肯 PocketMate 工业设计" loading="lazy">
+        <div class="photo-caption">讨肯 PocketMate 硬件 ID 设计</div>
+      </div>
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-16" data-gcat="project" data-src="assets/proj_lyk_overview.png" data-caption="留一刻（全国大学生软件创新大赛）｜AI＋健康手机与手表双端产品全览">
+        <span class="gallery-tag">项目与专利</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-16')">📷 换图</button>
+        <img src="assets/proj_lyk_overview.png" alt="留一刻双端全览" loading="lazy">
+        <div class="photo-caption">留一刻 · 软创大赛双端全览</div>
+      </div>
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-17" data-gcat="project" data-src="assets/proj_iot_grasp.png" data-caption="端云协同机械臂分拣｜PiPER 六轴机械臂双通道分拣完整动作序列">
+        <span class="gallery-tag">项目与专利</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-17')">📷 换图</button>
+        <img src="assets/proj_iot_grasp.png" alt="PiPER 机械臂分拣序列" loading="lazy">
+        <div class="photo-caption">PiPER 机械臂端云分拣序列</div>
+      </div>
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-18" data-gcat="project" data-src="assets/proj_vla_libero.png" data-caption="OpenVLA 复现｜消费级 16GB 单卡 LIBERO-Spatial 跨任务泛化演示">
+        <span class="gallery-tag">项目与专利</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-18')">📷 换图</button>
+        <img src="assets/proj_vla_libero.png" alt="OpenVLA LIBERO 仿真演示" loading="lazy">
+        <div class="photo-caption">OpenVLA · LIBERO 仿真泛化</div>
+      </div>
+      <div class="gallery-item editable-img-host lightbox-trigger" data-img-id="gal-19" data-gcat="project" data-src="assets/proj_uav_routes.png" data-caption="华为杯数模 D 题｜山区洪涝 30m DEM 地形无人机运输与通信协同航线图">
+        <span class="gallery-tag">项目与专利</span>
+        <button class="img-edit-badge" type="button" onclick="openImgModal(event, 'gal-19')">📷 换图</button>
+        <img src="assets/proj_uav_routes.png" alt="华为杯无人机航线规划图" loading="lazy">
+        <div class="photo-caption">华为杯数模 · 山区无人机航线</div>
       </div>
     </div>
   </section>
@@ -1636,12 +2204,12 @@ body.edit-mode .editor-dock { transform: translateX(-50%) translateY(0); }
       <div class="bento-card honors-card reveal">
         <h3 style="font-size:1.1rem;font-weight:800;">🏆 奖项与认证</h3>
         <div class="honors-list">
-          <div class="honor-item"><div class="honor-badge">国家级学科竞赛</div><div class="honor-name" data-editable data-edit-id="h1">“华为杯”全国大学生数学建模竞赛</div><div class="honor-sub" data-editable data-edit-id="h1s">国家级三等奖</div></div>
+          <div class="honor-item"><div class="honor-badge">国家级学科竞赛 · 华为杯</div><div class="honor-name" data-editable data-edit-id="h1">“华为杯”第二十三届中国研究生数学建模竞赛</div><div class="honor-sub" data-editable data-edit-id="h1s">国家级三等奖 · D题《山区洪涝灾害下无人机运输与通信协同优化》</div></div>
+          <div class="honor-item"><div class="honor-badge">国家级学科竞赛 · 软创</div><div class="honor-name" data-editable data-edit-id="h7">全国大学生软件创新大赛（AI＋健康赛道）</div><div class="honor-sub" data-editable data-edit-id="h7s">参赛作品《留一刻 Save a Moment》· App + 手表双端交付（可在线补充奖项等级）</div></div>
           <div class="honor-item"><div class="honor-badge">国家知识产权</div><div class="honor-name" data-editable data-edit-id="h2">国家实用新型专利（第三发明人）</div><div class="honor-sub" data-editable data-edit-id="h2s">ZL 2024 2 2632739.6 · 2025.09 授权</div></div>
           <div class="honor-item"><div class="honor-badge">省级学科竞赛</div><div class="honor-name" data-editable data-edit-id="h3">全国大学生数学竞赛</div><div class="honor-sub" data-editable data-edit-id="h3s">省级三等奖</div></div>
           <div class="honor-item"><div class="honor-badge">体育特长认证</div><div class="honor-name" data-editable data-edit-id="h4">跆拳道国家二级运动员</div><div class="honor-sub" data-editable data-edit-id="h4s">长期系统训练 · 强自律与抗压</div></div>
-          <div class="honor-item"><div class="honor-badge">学业表彰</div><div class="honor-name" data-editable data-edit-id="h5">河南大学单项奖学金</div><div class="honor-sub" data-editable data-edit-id="h5s">本科校级奖学金</div></div>
-          <div class="honor-item"><div class="honor-badge">学生骨干</div><div class="honor-name" data-editable data-edit-id="h6">优秀班干部 & 优秀团员</div><div class="honor-sub" data-editable data-edit-id="h6s">校级综合表彰</div></div>
+          <div class="honor-item"><div class="honor-badge">学业与骨干表彰</div><div class="honor-name" data-editable data-edit-id="h5">河南大学单项奖学金 · 优秀班干部 & 优秀团员</div><div class="honor-sub" data-editable data-edit-id="h5s">本科校级学业与综合荣誉</div></div>
         </div>
       </div>
 
@@ -2014,7 +2582,7 @@ document.getElementById('chibiRestoreBtn').addEventListener('click', () => {
 // Contextual Section Scroll Spy + Chibi Auto-Reactions
 const sectionHints = {
   internships: { pose: 'think', text: '这里是三段大厂实战：福瑞泰克智驾、海康萤石质量、聚光科技降本 🔧' },
-  projects: { pose: 'think', text: '机械臂仿真、STM32 实物板、授权专利和 AI 工作流都在这里！🤖' },
+  projects: { pose: 'think', text: '7 大项目全按 STAR 结构拆解：PocketMate、留一刻、机械臂、OpenVLA、华为杯数模都在这里！🤖' },
   gallery: { pose: 'idle', text: '点击任意照片可全屏浏览，开「编辑模式」还能一键换图哦 📷' },
   education: { pose: 'think', text: '华东理工 211 硕士 + 河南大学本科，硬件、仿真与 AI 工具链全覆盖 💡' },
   contact: { pose: 'wave', text: '觉得合适的话，欢迎随时发邮件或直接导出 A4 PDF 简历联系我！✉️' }
@@ -2046,6 +2614,17 @@ document.querySelectorAll('[data-intern-filter]').forEach(btn => {
     const val = btn.dataset.internFilter;
     document.querySelectorAll('.intern-card').forEach(card => {
       card.classList.toggle('hidden', val !== 'all' && card.dataset.company !== val);
+    });
+  });
+});
+
+document.querySelectorAll('[data-proj-filter]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('[data-proj-filter]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const val = btn.dataset.projFilter;
+    document.querySelectorAll('.sop-card').forEach(card => {
+      card.classList.toggle('hidden', val !== 'all' && card.dataset.pcat !== val);
     });
   });
 });
@@ -2104,7 +2683,7 @@ lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightb
 // ═══════════════════════════════════════════════════
 // 5. FULL VISUAL INLINE EDITOR (TEXT + IMAGE + EXPORT!)
 // ═══════════════════════════════════════════════════
-const STORE_KEY = 'zh-portfolio-cms-v3:' + location.pathname;
+const STORE_KEY = 'zh-portfolio-cms-v4:' + location.pathname;
 const origImages = {};
 document.querySelectorAll('[data-img-id]').forEach(host => {
   const id = host.dataset.imgId;
