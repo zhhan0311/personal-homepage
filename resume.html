@@ -18,8 +18,8 @@ body {
   font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
   background: var(--bg-page);
   color: var(--text);
-  line-height: 1.46;
-  font-size: 12.2px;
+  line-height: 1.38;
+  font-size: 11.7px;
   -webkit-font-smoothing: antialiased;
 }
 .action-bar {
@@ -45,52 +45,52 @@ body {
   width: 210mm; min-height: 297mm;
   margin: 4px auto 32px;
   background: #FFFFFF;
-  padding: 10.5mm 13mm 9.5mm;
+  padding: 8.5mm 12.5mm 8mm;
   box-shadow: 0 8px 30px rgba(15, 23, 42, 0.10);
   border-radius: 4px;
 }
 .header {
-  display: grid; grid-template-columns: 82px 1fr; gap: 14px; align-items: center;
-  padding-bottom: 8px; border-bottom: 2px solid var(--primary); margin-bottom: 8px;
+  display: grid; grid-template-columns: 76px 1fr; gap: 12px; align-items: center;
+  padding-bottom: 7px; border-bottom: 2px solid var(--primary); margin-bottom: 6.5px;
 }
 .avatar {
-  width: 78px; height: 100px; border-radius: 4px; overflow: hidden; border: 1px solid var(--border);
+  width: 72px; height: 92px; border-radius: 4px; overflow: hidden; border: 1px solid var(--border);
 }
 .avatar img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
-.header-info h1 { font-size: 21px; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 4px; }
+.header-info h1 { font-size: 20px; font-weight: 700; letter-spacing: 0.06em; margin-bottom: 3px; }
 .meta-row {
-  display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 11.6px; color: var(--sub); margin-bottom: 2px;
+  display: flex; flex-wrap: wrap; gap: 3px 14px; font-size: 11.3px; color: var(--sub); margin-bottom: 1.5px;
 }
 .meta-row a { color: var(--primary); text-decoration: none; }
 .meta-row strong { color: var(--text); }
-.intent-line { font-size: 12px; color: var(--primary); font-weight: 700; margin-top: 2px; }
+.intent-line { font-size: 11.7px; color: var(--primary); font-weight: 700; margin-top: 2px; }
 
-.sec { margin-bottom: 7.5px; }
+.sec { margin-bottom: 6px; }
 .sec:last-child { margin-bottom: 0; }
 .sec-title {
-  font-size: 13.2px; font-weight: 700; color: var(--primary);
+  font-size: 12.8px; font-weight: 700; color: var(--primary);
   border-bottom: 1.4px solid var(--border);
-  padding-bottom: 2px; margin-bottom: 5px;
+  padding-bottom: 1.5px; margin-bottom: 4px;
   display: flex; align-items: center; gap: 6px;
 }
 .sec-title::before {
-  content: ''; width: 3.5px; height: 12px; border-radius: 2px; background: var(--primary);
+  content: ''; width: 3.5px; height: 11.5px; border-radius: 2px; background: var(--primary);
 }
 .row-head {
   display: flex; justify-content: space-between; align-items: baseline;
-  gap: 8px; flex-wrap: wrap; margin-bottom: 1.5px;
+  gap: 8px; flex-wrap: nowrap; margin-bottom: 1px;
 }
-.row-main { font-weight: 700; color: var(--text); font-size: 12.2px; }
-.row-sub { color: var(--primary); font-weight: 600; font-size: 11.7px; margin-left: 7px; }
-.row-time { color: var(--muted); font-size: 11.3px; font-family: 'Consolas', monospace; white-space: nowrap; }
+.row-main { font-weight: 700; color: var(--text); font-size: 11.8px; }
+.row-sub { color: var(--primary); font-weight: 600; font-size: 11.2px; margin-left: 6px; }
+.row-time { color: var(--muted); font-size: 11px; font-family: 'Consolas', monospace; white-space: nowrap; }
 
-.item { margin-bottom: 5.5px; }
+.item { margin-bottom: 4.5px; }
 .item:last-child { margin-bottom: 0; }
-.desc, .kv-line { font-size: 11.5px; color: var(--sub); text-align: justify; margin-bottom: 2px; }
+.desc, .kv-line { font-size: 11.1px; color: var(--sub); text-align: justify; margin-bottom: 1.5px; }
 .desc strong, .kv-line strong { color: var(--text); }
 
-ul.bullets { margin-left: 14px; margin-top: 1.5px; font-size: 11.4px; color: var(--sub); }
-ul.bullets li { margin-bottom: 1.5px; text-align: justify; }
+ul.bullets { margin-left: 14px; margin-top: 1px; font-size: 11.1px; color: var(--sub); }
+ul.bullets li { margin-bottom: 1.2px; text-align: justify; }
 ul.bullets li strong { color: var(--text); }
 
 @media (max-width: 820px) {
@@ -101,7 +101,7 @@ ul.bullets li strong { color: var(--text); }
 @media print {
   body { background: #FFFFFF; }
   .action-bar { display: none !important; }
-  .page { width: 210mm; min-height: 297mm; margin: 0; padding: 9.5mm 12.5mm 8.5mm; box-shadow: none; border-radius: 0; }
+  .page { width: 210mm; height: 297mm; margin: 0; padding: 8mm 12mm 7.5mm; box-shadow: none; border-radius: 0; overflow: hidden; }
 }
 </style>
 </head>
@@ -127,7 +127,7 @@ ul.bullets li strong { color: var(--text); }
         <span><strong>学历：</strong>硕士（2029.06 毕业）</span>
         <span><strong>个人网站：</strong><a href="https://zhhan0311.github.io/personal-homepage/">zhhan0311.github.io/personal-homepage</a></span>
       </div>
-      <div class="intent-line">求职意向：硬件产品 · 技术支持 · 解决方案 · 售前工程师</div>
+      <div class="intent-line">求职意向：硬件产品经理 · 具身智能产品经理（硬件需求与基线管理 / 选型决策 / 软硬协同）</div>
     </div>
   </header>
 
@@ -138,29 +138,41 @@ ul.bullets li strong { color: var(--text); }
         <div><span class="row-main">华东理工大学（211，双一流）</span><span class="row-sub">新一代电子信息技术 · 硕士</span></div>
         <span class="row-time">2026.09 - 2029.06</span>
       </div>
-      <div class="kv-line"><strong>实验室方向：</strong>精密智能运动控制与检测实验室，聚焦机械臂、机器狗 + AI 软硬结合系统。</div>
+      <div class="kv-line"><strong>实验室方向：</strong>精密智能运动控制与检测实验室，聚焦<strong>机械臂、机器狗 + AI</strong> 具身软硬结合系统（感知→决策→控制）。</div>
     </div>
     <div class="item">
       <div class="row-head">
         <div><span class="row-main">河南大学（双一流）</span><span class="row-sub">测控技术与仪器 · 本科 · GPA 3.3（30/100）</span></div>
         <span class="row-time">2022.09 - 2026.06</span>
       </div>
-      <div class="kv-line"><strong>主修课程：</strong>电气与电子线路（93）、数字电子技术（90）、现代控制（86）、AI 嵌入式系统、物联网工程。</div>
-      <div class="kv-line"><strong>校园经历：</strong>担任两年年级团支书；历任校党委宣传部成员与组长，负责新部员培训、内容策划、视频拍摄与校外商家公关谈判，推动“河南大学”官方抖音全网粉丝突破 <strong>50w+</strong>。</div>
+      <div class="kv-line"><strong>核心课程：</strong>电气与电子线路（93）、数字电子技术（90）、现代控制（86）、AI 嵌入式系统、物联网工程。</div>
+      <div class="kv-line"><strong>校园领导力：</strong>连续两年任年级团支书；任校党委宣传部组长，统筹内容策划、培训及对外商务谈判，推动官方抖音粉丝破 <strong>50w+</strong>。</div>
     </div>
   </section>
 
   <section class="sec">
-    <h2 class="sec-title">实习经历（客户及项目代号已脱敏）</h2>
+    <h2 class="sec-title">实习经历（已脱敏）</h2>
     <div class="item">
       <div class="row-head">
-        <div><span class="row-main">福瑞泰克智能系统有限公司（Freetech 智能驾驶）</span><span class="row-sub">系统工程师（ADAS 需求工程）</span></div>
+        <div><span class="row-main">福瑞泰克智能系统有限公司（Freetech 智能驾驶）</span><span class="row-sub">系统需求与基线工程实习生 · 商用车 Tier 1</span></div>
         <span class="row-time">2026.10 - 2027.03</span>
       </div>
       <ul class="bullets">
-        <li><strong>OEM 需求洞察与治理：</strong>拉通 3 个主机厂项目全量工单，剔除 1826 条目录节点重建有效口径（4175→2349 条），纠正工作量虚高近八成并识别审批风险；跨 8 个项目空间回收核对 735 条需求工作项。</li>
-        <li><strong>跨团队底软合并：</strong>独立承担某主机厂系列 11 个车型底软 Base 合并（收敛为 2 套 Base），统一系统、软件、测试、硬件四方口径，4 个工作日产出 19 张核对表、144 行一致性判定与 61 条修正，待确认项由 21 条收敛至 2 条。</li>
-        <li><strong>CAN/DBC 闭环与提效：</strong>比对矩阵与 DBC 定位 37 条未同步项，解析 J1939 DBC（58 报文/237 信号）及 41 页 UDS 诊断 DID 映射；分析 10 条 ADAS 问题单使 6 条落到修复点；自建报告校验脚本实现 <strong>245 项校验 0 失败</strong>，沉淀 30 余篇工程知识文档。</li>
+        <li><strong>多车型硬件平台与底软基线管理：</strong>负责某商用车系列 <strong>11 个定制车型的底软基线收敛</strong>，按硬件代际与芯片方案归口为 <strong>2 套标准 Base 基线</strong>；拉通系统、软件、硬件、测试对齐版本对照关系，沉淀《底软基线拉取导图》与一致性评审规范，推动定制成果向基线收敛。</li>
+        <li><strong>需求释放评审与跨团队排期推进：</strong>作为需求与系统侧接口人，协同组织<strong>需求释放评审会</strong>，拉齐项目、软开、硬件与测试进度；重构多主机厂有效需求追踪视图，提前暴露阻塞项与资源冲突，保障关键里程碑按期闭环。</li>
+        <li><strong>L2 智驾虚拟仪表原型设计与功能联动：</strong>基于 V5.2.1 仪表显示规范独立落地 <strong>7 寸可交互虚拟仪表盘原型</strong>，完整覆盖 AEB/FCW/LDW/ACC/LCC/TSR 等 14 项功能状态、弹窗优先级仲裁、蜂鸣报警与车速-限速自动联动，输出离线单文件评审包支撑跨团队快速验收。</li>
+        <li><strong>接口核对与现场问题归因：</strong>结合台架、CAN/DBC 与 UDS 诊断协议核对系统接口偏差；针对 AEB 持续接管、LCC 压线退出、动态标定失败等现场缺陷定位根因并推动修复，同步利用 AI 工具流沉淀自动化校验与工程知识库。</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="row-head">
+        <div><span class="row-main">聚光科技（杭州）股份有限公司</span><span class="row-sub">硬件选型工程师 · 供应链中心 / PCBA 制造部</span></div>
+        <span class="row-time">2025.12 - 2026.02</span>
+      </div>
+      <ul class="bullets">
+        <li><strong>标准化硬件选型评估与 BOM 降本：</strong>针对 1W–240W 工业级 DC-DC 电源国产化替代，从成本、隔离可靠性、转换效率（最高 93%）、纹波与封装尺寸建立量化评估矩阵，协同研发与采购推动 Pin-to-Pin 替代入正式 BOM，实现<strong>单品类降本近千万</strong>。</li>
+        <li><strong>工业制造与产线验证闭环：</strong>深入 PCBA 制造部掌握 DIP/SMT 工艺、芯片烧录与物料变更流转，使用示波器、万用表与自动测试治具独立完成 <strong>16 款工业单板实测</strong>（10 自动 + 6 手动），理解实验室调通到批量稳定运行的工程差距。</li>
       </ul>
     </div>
 
@@ -170,59 +182,55 @@ ul.bullets li strong { color: var(--text); }
         <span class="row-time">2026.08</span>
       </div>
       <ul class="bullets">
-        <li><strong>智能监控功能与稳定性测试：</strong>归属质量运营 IoT 1部 · 智能监控 3 组，围绕消费级智能摄像机（IPC）参与音视频预览、云台（PTZ）、双向语音、ICR 红外夜视及端-云-App 联动黑盒测试，协助开展 7×24 连续运行、弱网断连重连及断电冷启动等可靠性验证。</li>
-        <li><strong>缺陷闭环与质量运营规范：</strong>依据测试大纲执行用例并跟进缺陷提单、日志抓取与版本回归，熟悉消费级 IoT 硬件转产质量门禁及企业信息安全合规体系（因华东理工大学硕士入学报到时间衔接结束）。</li>
-      </ul>
-    </div>
-
-    <div class="item">
-      <div class="row-head">
-        <div><span class="row-main">聚光科技（杭州）股份有限公司</span><span class="row-sub">硬件选型工程师（供应链中心 / PCBA 制造部）</span></div>
-        <span class="row-time">2025.12 - 2026.02</span>
-      </div>
-      <ul class="bullets">
-        <li><strong>DC-DC 电源模块国产化替代：</strong>针对金升阳等主流品牌 1W–240W 电源模块，从隔离电压、转换效率（最高 93%）、纹波、封装尺寸四维度建立评估矩阵，横向对比 EXPSU、华源等国产 Pin-to-Pin 方案，协同研发与采购推动进入正式 BOM，实现<strong>单品类降本近千万</strong>。</li>
-        <li><strong>Sourcing 与产线测试闭环：</strong>掌握供应商筛选、成本建模与物料变更全流程；同期在 PCBA 制造部完成 DIP/SMT 工艺、芯片烧录、OA 反冲料调拨，使用示波器/万用表/自动治具独立完成 <strong>16 款单板测试</strong>（10 自动 + 6 手动）。</li>
+        <li><strong>智能硬件质量门禁与可靠性验证：</strong>围绕智能云台摄像机（IPC）开展整机硬件拆解排查、音视频/云台/夜视与端-云-App 联动测试及 7×24 弱网冷启动稳定性验证，补齐硬件转产（PV/MP）质量保障与缺陷闭环视角（因硕研入学衔接结束）。</li>
       </ul>
     </div>
   </section>
 
   <section class="sec">
-    <h2 class="sec-title">项目经历</h2>
+    <h2 class="sec-title">核心软硬件与具身项目</h2>
     <div class="item">
       <div class="row-head">
-        <div><span class="row-main">机械臂融合分拣系统</span><span class="row-sub">作者</span></div>
-        <span class="row-time">2026.01 - 2026.06</span>
+        <div><span class="row-main">讨肯（PocketMate）· 掌上 AI 语音协同硬件终端</span><span class="row-sub">产品定义 & EVT 负责人（R4.1 + V1.8）</span></div>
+        <span class="row-time">2026.10 - 2026.12</span>
       </div>
-      <div class="desc">面向果品分拣场景构建端侧自治、云端监控告警的物联网原型，基于 <strong>MuJoCo</strong> 完成机械臂仿真与端云链路验证；拆解品质判定、断网作业与看板需求，结合 <strong>YOLO 视觉</strong>与模拟乙醇信号设计分级规则，通过 <strong>MQTT</strong> 实现持久队列、事件去重与命令校验容错机制。</div>
+      <div class="desc">从 0 到 1 完成随身 AI 硬件 PRD 定义、国产现货 BOM 选型、<strong>4 层沉金 PCB 设计（ESP32-S3 + 4G + 双硅麦 + 2.4 寸屏）</strong>与参数化 3D 外壳（76×103×15.2 mm）；多轮审板消除声孔遮挡与插座顶壳隐患，通过立创 EDA / 华秋 DFM / KiCad 四重 <strong>0 DRC 门禁放行打样</strong>，并交付 V1.8 双通道防啸叫语音翻译及多端伴侣（越权 100% 拦截、断线零漏单）。</div>
     </div>
 
     <div class="item">
       <div class="row-head">
-        <div><span class="row-main">基于单片机的宿舍电器控制系统（毕业设计）</span><span class="row-sub">独立作者</span></div>
-        <span class="row-time">2026.02 - 2026.05</span>
+        <div><span class="row-main">端云协同离线机械臂视觉分拣系统（PiPER 六轴 + 双通道感知）</span><span class="row-sub">系统架构与仿真闭环 · 独立作者</span></div>
+        <span class="row-time">2026.01 - 2026.11</span>
       </div>
-      <div class="desc">采用 <strong>STM32</strong> 主控集成温湿度、烟雾、光敏及红外传感器实现多维监测与 OLED 显示，经 <strong>ESP8266</strong> 接入机智云 IoT 实现手机远程监控与自动报警联动；独立完成硬件选型、PCB 焊板、I²C/单总线驱动与软硬件联调。</div>
+      <div class="desc">面向工业弱网与隐蔽坏果痛点，基于 <strong>MuJoCo</strong> 搭建六轴机械臂仿真工位，融合顶部视觉（mAP50=0.985）与 4×3 乙醇气体阵列检出 64.8 ppm 外好内腐目标；以双向 MQTT 离线持久队列保障断网自治与重连 145 条事件零丢补传，实测抓取成功率 <strong>100%（均值 3.11 s）</strong>。</div>
     </div>
 
     <div class="item">
       <div class="row-head">
-        <div><span class="row-main">一种用于农业机械的起拔装置（实用新型专利 · ZL 2024 2 2632739.6）</span><span class="row-sub">第三发明人</span></div>
-        <span class="row-time">2023.11 - 2024.10</span>
+        <div><span class="row-main">OpenVLA 具身大模型单卡复现 & 山区洪涝无人机协同优化（华为杯 D 题）</span><span class="row-sub">具身实证与运筹建模</span></div>
+        <span class="row-time">2026</span>
       </div>
-      <div class="desc">获国家实用新型专利授权（2025.09），深度负责螺纹调节组件与一键脱附吸盘方案设计及参数验证，优化低位适配逻辑并以橡胶缓冲底座消除接触留痕、提升维修效率。</div>
+      <div class="desc">消费级 16GB 单卡攻克 OpenVLA 推理掩码错位故障，完成 LIBERO-Spatial 100 集零样本复现（<strong>80.0% 成功率</strong>对齐原论文基线，量化三档空间衰减）；“华为杯”D 题构建 30m DEM 地形与无线链路预算统一物理底座，实现 24 运 + 4 中继 <strong>237 区间零失联</strong>与逾期直降 24.5%，获国家级三等奖。</div>
+    </div>
+
+    <div class="item">
+      <div class="row-head">
+        <div><span class="row-main">留一刻 AI＋健康多端伴侣（软创大赛） & 农机起拔装置（实用新型专利）</span><span class="row-sub">多端产品落地 / 第三发明人</span></div>
+        <span class="row-time">2024 - 2026</span>
+      </div>
+      <div class="desc">软创大赛落地手机 10 屏 + OPPO Watch 12 屏表盘情绪健康闭环，3D 纹理显存压降约 13 倍（53/53 单测全过）；另独立完成 STM32 物联网硬件实物毕设，并获国家实用新型专利授权（<strong>ZL 2024 2 2632739.6</strong>，负责结构与一键脱附设计）。</div>
     </div>
   </section>
 
   <section class="sec">
     <h2 class="sec-title">专业技能与荣誉奖励</h2>
-    <div class="kv-line"><strong>专业技能：</strong>立创 EDA（原理图与多层 PCB 布线）；MATLAB、MuJoCo、ManiSkill3、PyBullet 仿真建模；SolidWorks 3D 建模；Python 编程；熟练使用 Codex、WorkBuddy 等 Agent 工具；了解 Linux、ROS2；掌握 CAN/DBC、UDS 诊断协议。<strong>外语：</strong>CET-4，考研英语 72。</div>
-    <div class="kv-line"><strong>荣誉奖励：</strong>“华为杯”第二十三届中国研究生数学建模竞赛<strong>国家级三等奖</strong>（D题：山区洪涝无人机运输与通信协同优化）；全国大学生软件创新大赛（AI＋健康赛道·作品《留一刻》）；国家实用新型专利（三作）；全国大学生数学竞赛<strong>省级三等奖</strong>；跆拳道国家二级运动员；河南大学单项奖学金；优秀班干部；优秀团员。</div>
+    <div class="kv-line"><strong>硬件与产品能力：</strong>硬件 PRD 与基线管理；熟悉样机→EVT→DVT→PVT→MP 阶段与工业级可靠性要求；立创 EDA / KiCad（4 层 PCB）、华秋 DFM、SolidWorks 3D 建模；传感器/电源/域控选型与 BOM 降本；CAN/DBC、UDS 诊断；MuJoCo/PyBullet 机器人仿真；Figma、Claude/Codex AI 工具赋能；Python。<strong>外语：</strong>CET-4，考研英语 72。</div>
+    <div class="kv-line"><strong>荣誉奖励：</strong>“华为杯”第二十三届中国研究生数学建模竞赛<strong>国家级三等奖</strong>；全国大学生软件创新大赛（AI＋健康赛道·作品《留一刻》）；国家实用新型专利（三作）；全国大学生数学竞赛<strong>省级三等奖</strong>；跆拳道国家二级运动员；河南大学单项奖学金；优秀班干部与优秀团员。</div>
   </section>
 
   <section class="sec">
-    <h2 class="sec-title">自我总结</h2>
-    <div class="desc">电子信息工科背景，具备硬件原理层面的产品方案评估能力；兼具 Tier 1 智驾系统需求协同、消费级 IoT 质量体系实践与元器件国产化降本经验（单品类降本近千万）；两年团支书及宣传部组长经历，擅长多角色协作与目标对齐，能从用户/客户视角将需求转化为可落地的技术与产品方案。</div>
+    <h2 class="sec-title">个人优势总结</h2>
+    <div class="desc">工科测控与电子信息复合背景，具备<strong>将复杂业务场景与算法指标翻译为硬件可执行规格</strong>的底层理解；兼具 Tier 1 智驾基线治理与需求评审排期、工业硬件标准化选型降本（近千万）、PCBA 产线与质量门禁以及自研 4 层 PCB 硬件 EVT 落地全链条实战，兼具强跨团队推动力与 Owner 意识。</div>
   </section>
 </main>
 
